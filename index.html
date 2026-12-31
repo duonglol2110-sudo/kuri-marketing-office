@@ -405,7 +405,7 @@
 </main>
 
 <div class="lightbox" id="lightbox" onclick="this.classList.remove('open')">
-  <img id="lightboxImg" src="" alt="Preview" />
+  <img id="lightboxImg" alt="Preview" />
 </div>
 <div class="toast" id="toast"></div>
 
@@ -535,6 +535,8 @@ async function boot() {
 }
 
 async function checkLocalBridge() {
+  // Only probe local 8899 bridge when served locally (avoids HTTPS->loopback PNA console error on GitHub Pages)
+  if (!["127.0.0.1", "localhost"].includes(location.hostname)) return;
   try {
     const ctrl = new AbortController();
     setTimeout(() => ctrl.abort(), 1400);
@@ -542,7 +544,7 @@ async function checkLocalBridge() {
     if (r.ok) {
       LOCAL_ONLINE = true;
       const badge = document.getElementById("modeBadge");
-      badge.innerHTML = `<span class="live-dot"></span> Cloud + Local Live (8899)`;
+      badge.innerHTML = `<span class="live-dot"></span> Local Live (8899)`;
       badge.style.background = "#DBEAFE";
       badge.style.color = "#1E3A8A";
     }
@@ -830,20 +832,20 @@ function drawFurniture(t) {
   ctx.restore();
 
   // Studio Kuri Mascot Poster & Clapperboard + Video Timeline Monitor
-  roundRect(38, 344, 152, 34, 8);
+  roundRect(34, 344, 184, 34, 8);
   ctx.fillStyle = NIGHT_MODE ? "#3B1D2E" : "#FCEBEF";
   ctx.fill();
   ctx.strokeStyle = "#A73147"; ctx.lineWidth = 1.5; ctx.stroke();
   ctx.fillStyle = NIGHT_MODE ? "#FBCFE8" : "#A73147";
-  ctx.font = "800 10px 'Be Vietnam Pro'"; ctx.textAlign = "center";
-  ctx.fillText("🎀 BRAND LOCK: LINH VẬT KURI", 114, 365);
+  ctx.font = "800 9.5px 'Be Vietnam Pro'"; ctx.textAlign = "center";
+  ctx.fillText("🎀 BRAND LOCK: LINH VẬT KURI", 126, 365);
 
-  roundRect(228, 344, 198, 34, 8);
+  roundRect(230, 344, 240, 34, 8);
   ctx.fillStyle = NIGHT_MODE ? "#241942" : "#EDE9FE";
   ctx.fill();
   ctx.strokeStyle = "#7C3AED"; ctx.lineWidth = 1.5; ctx.stroke();
   ctx.fillStyle = NIGHT_MODE ? "#DDD6FE" : "#5B21B6";
-  ctx.fillText("🎬 VIDEO CLOUD: GEMINI + COLAB GPU", 327, 365);
+  ctx.fillText("🎬 VIDEO CLOUD: GEMINI + COLAB GPU", 350, 365);
 
   // Studio Seeding Radar Dish pulse
   const radPulse = (t * 26) % 24;
@@ -868,14 +870,14 @@ function drawFurniture(t) {
   ctx.fillText("☕ CAFE", 885, 242);
 
   // CEO Executive Desk (Bottom Right — Gold Trim!)
-  roundRect(674, 502, 236, 92, 14);
+  roundRect(658, 502, 268, 92, 14);
   ctx.fillStyle = NIGHT_MODE ? "#2B2210" : "#FFF4CC";
   ctx.fill();
   ctx.lineWidth = 3; ctx.strokeStyle = "#E59A00"; ctx.stroke();
   ctx.fillStyle = NIGHT_MODE ? "#FDE68A" : "#7C2D12";
-  ctx.font = "900 12.5px 'Be Vietnam Pro'"; ctx.textAlign = "center";
+  ctx.font = "900 11.2px 'Be Vietnam Pro'"; ctx.textAlign = "center";
   ctx.fillText("👑 BÀN CHỦ TỊCH — DƯƠNG NGUYỄN (CEO)", 792, 530);
-  ctx.font = "600 10.5px 'Be Vietnam Pro'";
+  ctx.font = "600 10px 'Be Vietnam Pro'";
   ctx.fillStyle = NIGHT_MODE ? "#CBD5E1" : "#92400E";
   ctx.fillText("Cổng 1: Chốt chủ đề tuần · Cổng 2: Duyệt bài & Video", 792, 552);
   ctx.fillText("Buffer MCP (25 tools) · Google Sheets 22:00", 792, 571);
@@ -1001,9 +1003,13 @@ function drawCharacter(a, emp, t) {
 }
 
 function drawSpeechBubble(x, y, text, accent) {
-  const shortTxt = text.length > 52 ? text.slice(0, 50) + "…" : text;
-  ctx.font = "700 10.5px 'Be Vietnam Pro', sans-serif";
-  const tw = Math.min(230, ctx.measureText(shortTxt).width + 20);
+  ctx.font = "700 10px 'Be Vietnam Pro', sans-serif";
+  let shortTxt = String(text || "").replace(/\s+/g, " ").trim();
+  const maxInner = 216;
+  while (shortTxt.length > 8 && ctx.measureText(shortTxt).width > maxInner) {
+    shortTxt = shortTxt.slice(0, -2) + "…";
+  }
+  const tw = ctx.measureText(shortTxt).width + 20;
   const bx = Math.max(12, Math.min(CW - tw - 12, x - tw / 2));
   const by = Math.max(10, y - 24);
   ctx.save();
@@ -1053,6 +1059,11 @@ canvas.addEventListener("click", (ev) => {
 function esc(s) {
   return String(s ?? "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
 }
+function mdRich(s) {
+  return esc(s)
+    .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+    .replace(/`([^`]+)`/g, "<code style='background:rgba(10,82,168,0.09);padding:1px 5px;border-radius:4px;font-family:JetBrains Mono,monospace;font-size:11px'>$1</code>");
+}
 function copyText(txt, label = "nội dung") {
   navigator.clipboard.writeText(txt).then(() => showToast(`✅ Đã copy ${label}!`));
 }
@@ -1077,21 +1088,21 @@ function renderInspector(stage, empId) {
     html += `
       <div class="card">
         <h3>🔍 5 Tín Hiệu Thị Trường Nóng Nhất (${esc(DATA.package_date)}) <span class="tag pass">ĐÃ XONG</span></h3>
-        <p>${esc(pl.stage1_research.summary)}</p>
+        <p>${mdRich(pl.stage1_research.summary)}</p>
       </div>
       <div class="card">
         <h3>📊 Từ Khóa SEO & Săn Khách (Dato)</h3>
-        <p>${esc(pl.stage1_research.seo_keywords)}</p>
+        <p>${mdRich(pl.stage1_research.seo_keywords)}</p>
       </div>`;
   } else if (stage === 2) {
     html += `
       <div class="card">
         <h3>💡 Kế Hoạch Nội Dung 3 Khung Giờ + Ý Tưởng Video <span class="tag pass">CỔNG 1</span></h3>
-        <p>${esc(pl.stage2_strategy.plan)}</p>
+        <p>${mdRich(pl.stage2_strategy.plan)}</p>
       </div>
       <div class="card">
         <h3>🔥 Phản Biện Nâng Cấp Hook (Khử Mùi AI)</h3>
-        <p>${esc(pl.stage2_strategy.critique_hook)}</p>
+        <p>${mdRich(pl.stage2_strategy.critique_hook)}</p>
       </div>`;
   } else if (stage === 3) {
     const posts = pl.stage3_content_design.posts || [];
