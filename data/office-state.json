@@ -1,7 +1,7 @@
 {
   "version": "5.0-cloud-2d-office",
   "zero_token_notice": "WebApp thuần HTML5 Canvas + JSON tĩnh (0 Token LLM khi mở xem 24/7)",
-  "updated_at_vn": "2027-01-01 01:30 GMT+7",
+  "updated_at_vn": "2027-01-01 02:39 GMT+7",
   "package_date": "2026-12-31",
   "weekday": "Thứ 5",
   "brand": {
@@ -338,7 +338,7 @@
         "radar": {
           "name": "[Page Kuri] Radar 5 Fanpage Đúng Chủ Đề",
           "sources": 5,
-          "leads_new": 27,
+          "leads_new": 29,
           "leads_sent": 2
         }
       },
@@ -465,10 +465,15 @@
       },
       "buffer_status": {
         "mcp_tools": 25,
-        "channels_connected": 0,
+        "channels_connected": 3,
         "free_limit": 3,
         "ideas_ready": 5,
-        "templates_ready": 1
+        "templates_ready": 10,
+        "channel_names": [
+          "tiktok: kurige21",
+          "facebook: Đại sứ Kuri",
+          "threads: kurige21"
+        ]
       },
       "schedule": [
         {
