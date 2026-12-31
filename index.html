@@ -7,6 +7,14 @@
 <link rel="icon" type="image/jpeg" href="assets/kuri_avatar.jpg" id="favIcon" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+  }
+}
+</script>
 <style>
   :root {
     --bg: #F3EDE2;
@@ -169,6 +177,84 @@
     display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
   }
   .floor-head h2 { font-size: 14px; font-weight: 900; display: flex; align-items: center; gap: 8px; }
+
+  /* === TRUE 3D WEBGL OFFICE STAGE === */
+  .stage3d-wrap {
+    position: relative;
+    width: 100%;
+    height: 545px;
+    background: #EFE6D5;
+    overflow: hidden;
+  }
+  body.night .stage3d-wrap { background: #0B1222; }
+  .stage3d-wrap canvas { display: block; width: 100%; height: 100%; cursor: grab; }
+  .stage3d-wrap canvas:active { cursor: grabbing; }
+  .labels3d-layer { position: absolute; inset: 0; pointer-events: none; overflow: hidden; z-index: 8; }
+  .tag3d {
+    position: absolute; top: 0; left: 0; pointer-events: auto; cursor: pointer;
+    display: flex; flex-direction: column; align-items: center;
+    background: rgba(11, 37, 74, 0.9); color: #FFF; padding: 3px 9px; border-radius: 10px;
+    border: 1.5px solid rgba(255,255,255,.28); box-shadow: 0 6px 16px rgba(0,0,0,.22);
+    font-size: 10.5px; line-height: 1.25; white-space: nowrap; transition: border-color .15s, background .15s;
+  }
+  .tag3d.active { background: #F9C54B; color: #0B254A; border-color: #FFF; box-shadow: 0 0 0 3px rgba(249,197,75,.45); }
+  .tag3d.st-revision { border-color: #FB923C; background: rgba(154, 52, 18, 0.94); color: #FFF; }
+  .tag3d .t3-top { font-weight: 800; }
+  .tag3d .t3-sub { font-size: 9.2px; opacity: .88; font-weight: 700; }
+  .cam-hud {
+    position: absolute; top: 12px; left: 12px; z-index: 12;
+    display: flex; gap: 6px; flex-wrap: wrap;
+  }
+  .cam-btn {
+    border: 1px solid rgba(255,255,255,.32); background: rgba(11, 37, 74, 0.82);
+    color: #F8FAFC; backdrop-filter: blur(6px); border-radius: 9px;
+    padding: 5px 10px; font-family: inherit; font-size: 11px; font-weight: 800; cursor: pointer;
+  }
+  .cam-btn:hover { background: var(--gold); color: var(--navy-deep); }
+  .cam-hint {
+    position: absolute; bottom: 10px; right: 12px; z-index: 12;
+    background: rgba(11, 37, 74, 0.78); color: #E2E8F0; padding: 4px 10px;
+    border-radius: 999px; font-size: 10.5px; font-weight: 700; pointer-events: none;
+  }
+
+  /* === MULTIMODAL ATTACHMENT BAR & THUMBS === */
+  .attach-bar {
+    display: flex; gap: 6px; flex-wrap: wrap; align-items: center; margin-top: 7px;
+  }
+  .attach-chip {
+    display: inline-flex; align-items: center; gap: 6px; padding: 4px 8px;
+    background: var(--surface); border: 1.5px solid var(--border); border-radius: 9px; font-size: 11px; font-weight: 700;
+  }
+  .attach-chip img, .attach-chip video {
+    width: 30px; height: 30px; border-radius: 6px; object-fit: cover; cursor: zoom-in;
+  }
+  .attach-preview-grid { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 6px; }
+  .attach-preview-grid img { width: 64px; height: 64px; object-fit: cover; border-radius: 8px; border: 1.5px solid var(--border); cursor: zoom-in; }
+  .attach-preview-grid video { width: 96px; height: 64px; border-radius: 8px; border: 1.5px solid var(--border); background: #000; }
+
+  /* === AESTHETIC MOODBOARD & PROMPT GALLERY === */
+  .plat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px; margin-bottom: 16px; }
+  .plat-card {
+    background: var(--surface); border: 1.5px solid var(--border); border-radius: 15px;
+    padding: 12px 13px; display: flex; flex-direction: column; gap: 5px; box-shadow: var(--shadow);
+    text-decoration: none; color: var(--text); transition: transform .15s, border-color .15s;
+  }
+  .plat-card:hover { transform: translateY(-2px); border-color: var(--navy); }
+  .mb-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 15px; }
+  .mb-card {
+    background: var(--surface); border: 1.5px solid var(--border); border-radius: 18px;
+    overflow: hidden; box-shadow: var(--shadow); display: flex; flex-direction: column;
+  }
+  .mb-thumb-wrap { position: relative; background: #0F172A; height: 225px; overflow: hidden; cursor: zoom-in; }
+  .mb-thumb-wrap img { width: 100%; height: 100%; object-fit: cover; transition: transform .25s; }
+  .mb-card:hover .mb-thumb-wrap img { transform: scale(1.03); }
+  .mb-src-pill {
+    position: absolute; top: 10px; left: 10px; background: rgba(11,37,74,.86); color: #F9C54B;
+    font-size: 10.5px; font-weight: 800; padding: 3px 9px; border-radius: 999px;
+  }
+  .mb-body { padding: 13px 14px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+  .pal-dots { display: flex; gap: 4px; align-items: center; }
+  .pal-dot { width: 14px; height: 14px; border-radius: 50%; border: 1px solid rgba(0,0,0,.18); }
 
   /* RICH ARCHITECTURAL FLOORPLAN WITH ANIMATED SVG HANDOFF CABLES */
   .architectural-stage {
@@ -456,11 +542,12 @@
 
 <div class="subbar">
   <nav class="nav-tabs">
-    <button class="nav-tab active" onclick="switchTab('office', this)">🏢 Văn Phòng & Giao Việc Live</button>
-    <button class="nav-tab" onclick="switchTab('image-studio', this)">🎨 Siêu Studio Ảnh (4 Bước)</button>
-    <button class="nav-tab" onclick="switchTab('video-studio', this)">🎬 Siêu Studio Video (Frame.io)</button>
-    <button class="nav-tab" onclick="switchTab('qa-chat', this)">🛡️ Phản Biện Vera & Phòng Họp</button>
-    <button class="nav-tab" onclick="switchTab('ops', this)">📊 Buffer 3/3, Seeding & 00–05</button>
+    <button class="nav-tab active" onclick="switchTab('office', this)">🏢 Văn Phòng 3D Live</button>
+    <button class="nav-tab" onclick="switchTab('image-studio', this)">🎨 Siêu Studio Ảnh</button>
+    <button class="nav-tab" onclick="switchTab('video-studio', this)">🎬 Siêu Studio Video</button>
+    <button class="nav-tab" onclick="switchTab('moodboard', this)">✨ Thư Viện Gu & Prompt</button>
+    <button class="nav-tab" onclick="switchTab('qa-chat', this)">🛡️ Phản Biện & Phòng Họp</button>
+    <button class="nav-tab" onclick="switchTab('ops', this)">📊 Buffer 3/3 & 00–05</button>
   </nav>
   <div class="mission-bar">
     <span style="font-size:11.5px;font-weight:800;color:var(--muted)">🎯 Chiến dịch đang theo dõi:</span>
@@ -491,41 +578,37 @@
   </div>
 
   <!-- ========================================================= -->
-  <!-- TAB 1: UNIFIED 2.5D STUDIO OFFICE + REAL TASK HANDOFFS    -->
+  <!-- TAB 1: TRUE INTERACTIVE 3D WEBGL OFFICE + LIVE HANDOFFS   -->
   <!-- ========================================================= -->
   <section id="tab-office" class="view active">
     <div class="office-grid">
       <div class="studio-floor-card">
         <div class="floor-head">
-          <h2>🏢 Sơ Đồ Phòng Ban Sống 2.5D — Ai Giao Cho Ai · Tiến Độ % Thực Tế</h2>
-          <span style="font-size:11.5px;color:var(--muted)" id="floorSubtitle">Bấm vào bất kỳ bàn làm việc nào để xem sản phẩm, chấm sao, duyệt hoặc bắt làm lại!</span>
-        </div>
-        <div class="architectural-stage" id="archStage">
-          <svg class="handoff-svg" id="handoffSvg"></svg>
-          <div class="zones-layout">
-            <div class="zone-room z-research">
-              <div class="zone-title"><span>🔍 Phòng Research & Dữ Liệu</span><span>2 bàn</span></div>
-              <div id="zone-research"></div>
-            </div>
-            <div class="zone-room z-studio">
-              <div class="zone-title"><span>🎨 Siêu Studio Content · Ảnh · Video</span><span>4 bàn</span></div>
-              <div id="zone-studio"></div>
-            </div>
-            <div class="zone-room z-command">
-              <div class="zone-title"><span>🛡️ Kiểm Định Vera · CMO & CEO</span><span>2 bàn + CEO</span></div>
-              <div id="zone-command"></div>
-              <div class="ceo-pod">
-                <div style="font-size:12.5px;font-weight:900">👑 Bàn Chủ Tịch — Dương Nguyễn (CEO)</div>
-                <div style="font-size:11px;margin-top:3px;line-height:1.45">Ra lệnh giao việc trực tiếp · Chấm điểm · Yêu cầu làm lại nếu chưa hài lòng · Duyệt đẩy Buffer 3/3 kênh.</div>
-                <div style="display:flex;gap:6px;margin-top:8px;flex-wrap:wrap">
-                  <button class="btn btn-navy btn-sm" onclick="openMissionModal()">⚡ Giao việc mới</button>
-                  <button class="btn btn-crimson btn-sm" onclick="switchTab('image-studio', document.querySelectorAll('.nav-tab')[1])">🎨 Mở Studio Ảnh</button>
-                </div>
-              </div>
-            </div>
+          <h2>🏢 Văn Phòng 3D Tương Tác Trực Tiếp (Three.js · 0 Token · 8 Nhân Sự AI)</h2>
+          <div style="display:flex;gap:6px;flex-wrap:wrap">
+            <button class="btn btn-gold btn-sm" id="btn3dReplay" onclick="toggle3dReplay()">▶️ 8 Bot Phối Hợp 3D</button>
+            <button class="btn btn-outline btn-sm" onclick="toggleBoardDrawer()">📋 Bảng tiến độ chi tiết</button>
           </div>
         </div>
+        <div class="stage3d-wrap" id="stage3dContainer">
+          <div class="cam-hud">
+            <button class="cam-btn" onclick="setCam3D('overview')">🎥 Toàn cảnh 3D</button>
+            <button class="cam-btn" onclick="setCam3D('research')">🔍 Research</button>
+            <button class="cam-btn" onclick="setCam3D('studio')">🎬 Siêu Studio</button>
+            <button class="cam-btn" onclick="setCam3D('ceo')">👑 Bàn CEO</button>
+          </div>
+          <div class="labels3d-layer" id="labels3dLayer"></div>
+          <div class="cam-hint">🖱️ Kéo để xoay 360° · Cuộn để Zoom · Bấm trực tiếp vào nhân vật 3D để giao việc & góp ý!</div>
+        </div>
         <div class="chain-strip" id="chainStrip"></div>
+        <!-- Collapsible full 8-desk Handoff Matrix underneath 3D World -->
+        <div id="deskMatrixWrap" style="display:none;padding:14px 16px;border-top:1.5px solid var(--border);background:var(--surface-soft)">
+          <div class="zones-layout">
+            <div class="zone-room z-research"><div class="zone-title"><span>🔍 Research & Dữ Liệu</span></div><div id="zone-research"></div></div>
+            <div class="zone-room z-studio"><div class="zone-title"><span>🎨 Siêu Studio Ảnh & Video</span></div><div id="zone-studio"></div></div>
+            <div class="zone-room z-command"><div class="zone-title"><span>🛡️ Vera QA & CMO Mana</span></div><div id="zone-command"></div></div>
+          </div>
+        </div>
       </div>
 
       <!-- RIGHT: LIVE TASK INSPECTOR, STAR RATING & CEO REVISION LOOP -->
@@ -580,9 +663,14 @@
           <button class="btn btn-navy btn-sm" onclick="pushStudioPostToBuffer()">🚀 Đẩy lên Buffer ngay</button>
         </div>
         <div class="box" style="border-color:var(--orange)">
-          <h3 style="color:var(--orange)">✏️ Không hài lòng hình ảnh này? Góp ý bắt Vega thiết kế lại!</h3>
-          <textarea id="imgRevNote" class="inp" rows="3" placeholder="VD: Cho Linh vật Kuri lớn hơn 20%, nền sáng ấm hơn, bỏ bớt chữ thừa ở góc phải..."></textarea>
-          <button class="btn btn-crimson btn-sm" style="margin-top:8px" onclick="sendImageRevision()">↩️ Gửi yêu cầu sửa ảnh tới @Media & @Vera</button>
+          <h3 style="color:var(--orange)">✏️ Không hài lòng hình ảnh này? Góp ý + Kèm Ảnh/Link Mẫu bắt Vega sửa!</h3>
+          <textarea id="imgRevNote" class="inp" rows="2" placeholder="VD: Cho Linh vật Kuri lớn hơn 20%, học bố cục & ánh sáng giống ảnh mẫu đính kèm..."></textarea>
+          <div class="attach-bar">
+            <label class="btn btn-outline btn-sm" style="cursor:pointer">📎 Tải ảnh/video mẫu<input type="file" accept="image/*,video/*" style="display:none" onchange="uploadAttachment(this, 'imgRev')" /></label>
+            <input id="imgRevLink" class="inp" style="flex:1;min-width:170px;padding:5px 9px" placeholder="🔗 Dán link mẫu (MeiGen / Pinterest / Freepik...)" />
+          </div>
+          <div id="imgRevAtts" class="attach-bar"></div>
+          <button class="btn btn-crimson btn-sm" style="margin-top:8px" onclick="sendImageRevision()">↩️ Gửi góp ý + mẫu tới @Media & @Vera</button>
         </div>
       </div>
     </div>
@@ -622,11 +710,16 @@
         <div class="studio-floor-card" style="padding:16px">
           <h3 style="font-size:13.5px;font-weight:900;color:var(--crimson);margin-bottom:8px">⏱️ Phản Biện & Góp Ý Video Theo Mốc Giây (Chuẩn v2 · Frame.io)</h3>
           <div id="videoCommentsList" style="display:flex;flex-direction:column;gap:6px;margin-bottom:10px"></div>
-          <div style="display:grid;grid-template-columns:115px 1fr auto;gap:8px;align-items:center">
+          <div style="display:grid;grid-template-columns:100px 1fr auto;gap:8px;align-items:center">
             <input id="vcTime" class="inp" value="0:08" placeholder="VD: 0:12" />
-            <input id="vcNote" class="inp" placeholder="Góp ý sửa cảnh tại mốc giây này (gửi thẳng @Media & @Vera)..." />
+            <input id="vcNote" class="inp" placeholder="Góp ý sửa cảnh tại mốc giây này..." />
             <button class="btn btn-crimson btn-sm" onclick="submitVideoComment()">📌 Chấm mốc sửa</button>
           </div>
+          <div class="attach-bar">
+            <label class="btn btn-outline btn-sm" style="cursor:pointer">📎 Kèm ảnh/video mẫu cho cảnh này<input type="file" accept="image/*,video/*" style="display:none" onchange="uploadAttachment(this, 'vidCmt')" /></label>
+            <input id="vcLink" class="inp" style="flex:1;min-width:180px;padding:5px 9px" placeholder="🔗 Link video tham chiếu (TikTok / Dreamina / Skillry...)" />
+          </div>
+          <div id="vidCmtAtts" class="attach-bar"></div>
         </div>
       </div>
     </div>
@@ -646,7 +739,37 @@
   </section>
 
   <!-- ========================================================= -->
-  <!-- TAB 4: VERA QA CRITIQUE & LIVE OPENMAUSBOT WAR ROOM       -->
+  <!-- TAB 4: AESTHETIC MOODBOARD, TASTE VAULT & PROMPT LIBRARY  -->
+  <!-- ========================================================= -->
+  <section id="tab-moodboard" class="view">
+    <div class="studio-floor-card" style="padding:18px;margin-bottom:16px">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px">
+        <div>
+          <h2 style="font-size:16.5px;font-weight:900;color:var(--navy)">✨ Thư Viện Ý Tưởng, Gu Thẩm Mỹ & Prompt Mẫu (MeiGen · Dreamina · Pinterest · Freepik · Skillry · Cosmos)</h2>
+          <p style="font-size:12px;color:var(--muted);margin-top:3px">Tìm cảm hứng hình ảnh, video & prompt chuẩn gu chỉ trong 1 chạm — lưu vào Kho Gu nội bộ và bấm <strong>“📌 Giao mẫu cho Team”</strong> để @Media & @Content thiết kế chuẩn thẩm mỹ!</p>
+        </div>
+        <button class="btn btn-gold" onclick="openAddMoodModal()">➕ Lưu Mẫu Ảnh / Video / Prompt Vào Kho Gu</button>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px">
+        <input id="mbSearchQuery" class="inp" style="flex:1;min-width:260px" value="chibi anime education poster pastel aesthetic" placeholder="Nhập từ khóa ý tưởng cần tìm cảm hứng (VD: poster tiếng anh tiểu học, anime study aesthetic, kinetic motion)..." />
+        <button class="btn btn-violet btn-sm" onclick="searchPlatform('meigen')">✨ Tìm trên MeiGen.ai</button>
+        <button class="btn btn-crimson btn-sm" onclick="searchPlatform('pinterest')">📌 Tìm Pinterest</button>
+        <button class="btn btn-navy btn-sm" onclick="searchPlatform('freepik')">🎨 Tìm Freepik</button>
+        <button class="btn btn-mint btn-sm" onclick="searchPlatform('dreamina')">🎬 Mở Dreamina</button>
+        <button class="btn btn-outline btn-sm" onclick="searchPlatform('cosmos')">🪐 Tìm Cosmos.so</button>
+      </div>
+      <div class="plat-grid" id="platformCards"></div>
+    </div>
+
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px">
+      <div style="display:flex;gap:6px;flex-wrap:wrap" id="mbFilterPills"></div>
+      <span style="font-size:12px;color:var(--muted)" id="mbCountLbl"></span>
+    </div>
+    <div class="mb-grid" id="moodboardGrid"></div>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- TAB 5: VERA QA CRITIQUE & LIVE OPENMAUSBOT WAR ROOM       -->
   <!-- ========================================================= -->
   <section id="tab-qa-chat" class="view">
     <div class="two-col">
@@ -663,6 +786,11 @@
         <h2 style="font-size:15px;font-weight:900;color:var(--navy)">💬 Phòng Họp Live 8 Bot (OpenMausBot War Room)</h2>
         <div class="chat-box" id="chatBox"></div>
         <div id="mentionPills" style="display:flex;gap:5px;flex-wrap:wrap"></div>
+        <div class="attach-bar">
+          <label class="btn btn-outline btn-sm" style="cursor:pointer">📎 Đính ảnh / video mẫu<input type="file" accept="image/*,video/*" style="display:none" onchange="uploadAttachment(this, 'chat')" /></label>
+          <input id="chatLink" class="inp" style="flex:1;min-width:170px;padding:5px 9px" placeholder="🔗 Dán link tham chiếu (TikTok / MeiGen / Pinterest...)" />
+        </div>
+        <div id="chatAtts" class="attach-bar"></div>
         <div style="display:flex;gap:8px">
           <input id="chatInp" class="inp" placeholder="Gửi chỉ đạo trực tiếp vào Phòng Họp Marketing Team..." onkeydown="if(event.key==='Enter')sendTeamChat()" />
           <button class="btn btn-navy" onclick="sendTeamChat()">📨 Gửi ngay</button>
@@ -732,9 +860,49 @@
         <option>Đa sản phẩm Galaxy Education (Mã Đại sứ 16244)</option>
       </select>
     </div>
+    <div>
+      <label style="font-size:11.5px;font-weight:800">📎 Đính kèm Ảnh / Video Mẫu tham chiếu (giúp @Media & @Content hiểu chính xác gu của bạn!)</label>
+      <div class="attach-bar">
+        <label class="btn btn-outline btn-sm" style="cursor:pointer">🖼️ Tải ảnh / video từ máy<input type="file" accept="image/*,video/*" multiple style="display:none" onchange="uploadAttachment(this, 'mission')" /></label>
+        <input id="mRefLinks" class="inp" style="flex:1;padding:6px 10px" placeholder="🔗 Dán link tham chiếu (TikTok, MeiGen, Pinterest, Dreamina — cách nhau bằng dấu phẩy)" />
+      </div>
+      <div id="missionAtts" class="attach-bar"></div>
+    </div>
     <div style="display:flex;justify-content:flex-end;gap:8px;margin-top:6px">
       <button class="btn btn-outline" onclick="closeMissionModal()">Hủy</button>
-      <button class="btn btn-gold" onclick="submitNewMission()">🚀 Giao Việc Ngay Cho 8 Bot</button>
+      <button class="btn btn-gold" onclick="submitNewMission()">🚀 Giao Việc + Mẫu Cho 8 Bot</button>
+    </div>
+  </div>
+</div>
+
+<!-- ADD TO MOODBOARD MODAL -->
+<div class="modal-bg" id="moodModal">
+  <div class="modal-card">
+    <div style="display:flex;justify-content:space-between;align-items:center">
+      <h2>✨ Lưu Mẫu Hình Ảnh / Video / Prompt Vào Kho Gu Của Team</h2>
+      <button class="btn btn-outline btn-sm" onclick="closeAddMoodModal()">✕</button>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+      <div><label style="font-size:11.5px;font-weight:800">Tên mẫu *</label><input id="mbNewTitle" class="inp" placeholder="VD: Poster Kuri Phong Cách Ghibli Nắng Sáng" /></div>
+      <div><label style="font-size:11.5px;font-weight:800">Nhóm chủ đề</label>
+        <select id="mbNewCat" class="inp"><option>Anime & Kuri</option><option>Poster Giáo Dục</option><option>Video Hoạt Hình</option><option>Motion & UI</option><option>Gu CEO Lưu</option></select>
+      </div>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+      <div><label style="font-size:11.5px;font-weight:800">Nguồn (MeiGen / Pinterest / Dreamina...)</label><input id="mbNewSrc" class="inp" value="MeiGen · CEO Chọn" /></div>
+      <div><label style="font-size:11.5px;font-weight:800">Link nguồn gốc</label><input id="mbNewUrl" class="inp" placeholder="https://www.meigen.ai/..." /></div>
+    </div>
+    <div>
+      <label style="font-size:11.5px;font-weight:800">Tải ảnh minh họa cho mẫu này (tùy chọn)</label>
+      <div class="attach-bar">
+        <label class="btn btn-outline btn-sm" style="cursor:pointer">🖼️ Chọn ảnh mẫu từ máy<input type="file" accept="image/*" style="display:none" onchange="uploadAttachment(this, 'mood')" /></label>
+        <span id="moodUploadLbl" style="font-size:11.5px;color:var(--muted)">Chưa chọn file</span>
+      </div>
+    </div>
+    <div><label style="font-size:11.5px;font-weight:800">Prompt mẫu / Ghi chú thẩm mỹ cho cả team</label><textarea id="mbNewPrompt" class="inp" rows="3" placeholder="Dán prompt từ MeiGen / Dreamina / Skillry hoặc mô tả gu màu sắc, ánh sáng, bố cục..."></textarea></div>
+    <div style="display:flex;justify-content:flex-end;gap:8px">
+      <button class="btn btn-outline" onclick="closeAddMoodModal()">Hủy</button>
+      <button class="btn btn-gold" onclick="saveNewMoodItem()">💾 Lưu vào Thư Viện Gu</button>
     </div>
   </div>
 </div>
@@ -753,6 +921,9 @@ let COMPARE_MODE = false;
 let SELECTED_SCENE_IDX = 0;
 let SELECTED_RATING = 5;
 let CURRENT_JOURNAL = "00_DASHBOARD.md";
+let MB_CATEGORY = "Tất cả";
+let OFFICE3D = null;
+const ATT_BUCKETS = { mission: [], taskRev: [], imgRev: [], vidCmt: [], chat: [], mood: [] };
 
 const BOT_META = {
   riko: { nick: "Riko", name: "Research", role: "Nghiên cứu & Đào Insight", emoji: "🔍", color: "#0D9488", zone: "research" },
@@ -807,7 +978,7 @@ function switchTab(id, btn) {
   document.getElementById("tab-" + id).classList.add("active");
   document.querySelectorAll(".nav-tab").forEach(b => b.classList.remove("active"));
   if (btn) btn.classList.add("active");
-  if (id === "office") setTimeout(drawHandoffLines, 60);
+  if (id === "office" && OFFICE3D) setTimeout(() => OFFICE3D.resize(), 80);
 }
 
 async function refreshAll(forceBuf = false) {
@@ -867,6 +1038,7 @@ function renderAll() {
   if (!isEditing) {
     renderImageStudio();
     renderVideoStudio();
+    renderMoodboard();
     renderOps();
   }
   renderQaAndChat();
@@ -957,45 +1129,26 @@ function renderOffice() {
       </button>`;
   }).join("");
 
+  if (OFFICE3D) OFFICE3D.updateTasks(botTaskMap);
   renderTaskInspector();
-  setTimeout(drawHandoffLines, 80);
 }
 
-// Draw real animated SVG Bezier handoff paths between desks (Riko->Sora->Kuri->Vega->Vera->Mana!)
-function drawHandoffLines() {
-  const stage = document.getElementById("archStage");
-  const svg = document.getElementById("handoffSvg");
-  if (!stage || !svg) return;
-  const sr = stage.getBoundingClientRect();
-  if (sr.width < 100) return;
-  svg.setAttribute("viewBox", `0 0 ${sr.width} ${sr.height}`);
-
-  const pairs = [
-    ["riko", "sora", "#0D9488"],
-    ["sora", "kuri", "#D97706"],
-    ["kuri", "vega", "#A73147"],
-    ["vega", "vera", "#7C3AED"],
-    ["kite", "dato", "#EA580C"],
-    ["vera", "mana", "#DC2626"],
-  ];
-  let defs = `<defs><marker id="arr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0A52A8"/></marker></defs>`;
-  let paths = "";
-  for (const [a, b, col] of pairs) {
-    const ea = document.getElementById("desk-" + a);
-    const eb = document.getElementById("desk-" + b);
-    if (!ea || !eb) continue;
-    const ra = ea.getBoundingClientRect(), rb = eb.getBoundingClientRect();
-    const x1 = ra.left - sr.left + ra.width * 0.85, y1 = ra.top - sr.top + ra.height * 0.5;
-    const x2 = rb.left - sr.left + rb.width * 0.15, y2 = rb.top - sr.top + rb.height * 0.5;
-    const mx = (x1 + x2) / 2;
-    paths += `<path class="flow-path" d="M ${x1} ${y1} C ${mx} ${y1}, ${mx} ${y2}, ${x2} ${y2}" stroke="${col}" opacity="0.52" marker-end="url(#arr)" />`;
-  }
-  svg.innerHTML = defs + paths;
+function toggleBoardDrawer() {
+  const w = document.getElementById("deskMatrixWrap");
+  w.style.display = w.style.display === "none" ? "block" : "none";
 }
-window.addEventListener("resize", () => setTimeout(drawHandoffLines, 120));
+function setCam3D(preset) { if (OFFICE3D) OFFICE3D.setCameraPreset(preset); }
+function toggle3dReplay() {
+  if (!OFFICE3D) return;
+  const on = OFFICE3D.toggleReplay();
+  const btn = document.getElementById("btn3dReplay");
+  btn.textContent = on ? "⏸️ Dừng phối hợp 3D" : "▶️ 8 Bot Phối Hợp 3D";
+  btn.className = on ? "btn btn-crimson btn-sm" : "btn btn-gold btn-sm";
+}
 
 function selectTask(taskId, botId) {
   SELECTED_TASK_ID = taskId;
+  if (OFFICE3D && botId) OFFICE3D.selectBot(botId, false);
   renderOffice();
 }
 
@@ -1026,9 +1179,28 @@ function renderTaskInspector() {
     studioJump = `<details style="margin-top:8px"><summary style="cursor:pointer;font-size:11.5px;font-weight:800;color:var(--navy)">📄 Xem bản Kế hoạch & Phản biện của Sora</summary><p style="margin-top:6px;font-size:11.5px">${fmtMd(STATE.studio.latest_critique || STATE.studio.latest_plan)}</p></details>`;
   }
 
+  const renderAttMedia = (atts, rlinks) => {
+    let h = "";
+    if ((atts || []).length) {
+      h += `<div class="attach-preview-grid">` + atts.map(a =>
+        a.kind === "video"
+          ? `<video src="${esc(assetUrl(a.url))}" controls muted></video>`
+          : `<img src="${esc(assetUrl(a.url))}" title="${esc(a.name)}" onclick="openLightbox(this.src)" />`
+      ).join("") + `</div>`;
+    }
+    if ((rlinks || []).length) {
+      h += `<div style="margin-top:4px;display:flex;gap:5px;flex-wrap:wrap">` + rlinks.map(l =>
+        `<a href="${esc(l)}" target="_blank" style="font-size:10.5px;color:var(--navy);font-weight:700">🔗 ${esc(l.slice(0,38))}…</a>`
+      ).join("") + `</div>`;
+    }
+    return h;
+  };
+
   const fbHtml = (t.feedbacks || []).length
-    ? (t.feedbacks || []).map(f => `<div style="padding:7px 9px;background:var(--surface);border-radius:9px;border:1px solid var(--border);margin-top:5px;font-size:11.5px"><strong>${esc(f.by)}</strong> <span style="color:var(--muted)">(${esc(f.at)} · ${esc(f.version || '')})</span><br/>${esc(f.note)}</div>`).join("")
+    ? (t.feedbacks || []).map(f => `<div style="padding:7px 9px;background:var(--surface);border-radius:9px;border:1px solid var(--border);margin-top:5px;font-size:11.5px"><strong>${esc(f.by)}</strong> <span style="color:var(--muted)">(${esc(f.at)} · ${esc(f.version || '')})</span><br/>${esc(f.note)}${renderAttMedia(f.attachments, f.ref_links)}</div>`).join("")
     : `<div style="font-size:11.5px;color:var(--muted)">Chưa có ghi chú chỉnh sửa nào cho công đoạn này.</div>`;
+
+  const missionRefs = renderAttMedia(m?.attachments, m?.ref_links);
 
   document.getElementById("inBody").innerHTML = `
     <div class="box">
@@ -1038,6 +1210,7 @@ function renderTaskInspector() {
         📥 Nhận lệnh từ: <strong>${esc(fromNick)}</strong> &nbsp;➜&nbsp; 📤 Bàn giao cho: <strong>${esc(nextNick)}</strong><br/>
         📦 Gói bàn giao: <em>${esc(t.handoff_label)}</em>
       </div>
+      ${missionRefs ? `<div style="margin-top:6px;padding-top:6px;border-top:1px dashed var(--border)"><div style="font-size:10.5px;font-weight:800;color:var(--muted)">📎 Tư liệu mẫu CEO đã đính kèm:</div>${missionRefs}</div>` : ""}
     </div>
 
     <div class="box">
@@ -1047,17 +1220,22 @@ function renderTaskInspector() {
     </div>
 
     <div class="box" style="border-color:var(--gold)">
-      <h3>⭐ Đánh giá của CEO & Góp ý (Không hài lòng → Bắt làm lại!)</h3>
+      <h3>⭐ Đánh giá CEO & Góp ý (Hỗ trợ Ảnh · Video · Link mẫu!)</h3>
       <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px">
         <span style="font-size:11.5px;font-weight:700">Chấm điểm công đoạn:</span>
         <div class="stars" id="starRow">
           ${[1,2,3,4,5].map(n => `<button class="star-btn ${n <= SELECTED_RATING ? 'on' : ''}" onclick="setRating(${n})">⭐</button>`).join("")}
         </div>
       </div>
-      <textarea id="ceoRevNote" class="inp" rows="3" placeholder="Nếu chưa hài lòng, nhập rõ điểm cần sửa (VD: Hook còn dài, đổi góc ảnh Kuri rõ hơn)... Hệ thống sẽ lập tức đẩy lại cho @${esc(meta.name)} & @Vera làm lại v${(t.version||1)+1}!"></textarea>
+      <textarea id="ceoRevNote" class="inp" rows="2" placeholder="Nhập góp ý sửa bài (VD: Làm theo bố cục & ánh sáng ảnh mẫu đính kèm)..."></textarea>
+      <div class="attach-bar">
+        <label class="btn btn-outline btn-sm" style="cursor:pointer">📎 Tải ảnh / video mẫu<input type="file" accept="image/*,video/*" multiple style="display:none" onchange="uploadAttachment(this, 'taskRev')" /></label>
+        <input id="ceoRevLink" class="inp" style="flex:1;min-width:150px;padding:5px 8px" placeholder="🔗 Dán link mẫu (TikTok/MeiGen/Pinterest)" />
+      </div>
+      <div id="taskRevAtts" class="attach-bar"></div>
       <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:9px">
         <button class="btn btn-mint btn-sm" onclick="approveCurrentTask('${esc(t.id)}')">✅ Duyệt bước này (PASS)</button>
-        <button class="btn btn-crimson btn-sm" onclick="rejectAndRevise('${esc(t.id)}')">✏️ Không hài lòng — Bắt làm lại</button>
+        <button class="btn btn-crimson btn-sm" onclick="rejectAndRevise('${esc(t.id)}')">✏️ Bắt làm lại + Gửi mẫu</button>
       </div>
     </div>
 
@@ -1066,6 +1244,7 @@ function renderTaskInspector() {
       ${fbHtml}
     </div>
   `;
+  renderBucketChips("taskRev", "taskRevAtts");
 }
 
 function setRating(n) {
@@ -1085,12 +1264,19 @@ async function approveCurrentTask(taskId) {
 async function rejectAndRevise(taskId) {
   if (!IS_LOCAL) return showToast("☁️ Mở http://127.0.0.1:8899/ trên máy để gửi lệnh làm lại trực tiếp vào OpenMausBot!");
   const note = (document.getElementById("ceoRevNote")?.value || "").trim();
-  if (!note) return showToast("Nhập góp ý cụ thể trước khi bấm bắt làm lại nhé!");
+  const link = (document.getElementById("ceoRevLink")?.value || "").trim();
+  const atts = ATT_BUCKETS.taskRev.slice();
+  const refLinks = link ? link.split(",").map(s => s.trim()).filter(Boolean) : [];
+  if (!note && !atts.length && !refLinks.length) return showToast("Nhập góp ý hoặc đính kèm ảnh/video/link mẫu trước khi gửi!");
   const r = await fetch("/api/missions/feedback", {
     method: "POST", headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ missionId: ACTIVE_MISSION_ID, taskId, note, rating: SELECTED_RATING }),
+    body: JSON.stringify({ missionId: ACTIVE_MISSION_ID, taskId, note, rating: SELECTED_RATING, attachments: atts, refLinks }),
   }).then(x => x.json());
-  if (r.ok) { showToast(`🔄 Đã chuyển ${taskId} sang ĐANG SỬA (v${r.task.version}) & gửi lệnh trực tiếp tới OpenMausBot!`); refreshAll(false); }
+  if (r.ok) {
+    ATT_BUCKETS.taskRev = [];
+    showToast(`🔄 Đã chuyển ${taskId} sang ĐANG SỬA (v${r.task.version}) kèm ${atts.length} file mẫu & gửi tới OpenMausBot!`);
+    refreshAll(false);
+  }
 }
 
 // === TAB 2: IMAGE SUPER STUDIO (4 STAGES + COMPARE + BUFFER 3/3) ===
@@ -1167,13 +1353,22 @@ async function pushStudioPostToBuffer() {
 async function sendImageRevision() {
   if (!IS_LOCAL) return showToast("☁️ Mở bản Local để gửi lệnh sửa ảnh tới OpenMausBot!");
   const note = document.getElementById("imgRevNote").value.trim();
-  if (!note) return showToast("Nhập góp ý chỉnh sửa hình ảnh trước nhé!");
+  const link = (document.getElementById("imgRevLink")?.value || "").trim();
+  const atts = ATT_BUCKETS.imgRev.slice();
+  const refLinks = link ? link.split(",").map(s => s.trim()).filter(Boolean) : [];
+  if (!note && !atts.length && !refLinks.length) return showToast("Nhập góp ý hoặc đính ảnh mẫu trước khi gửi!");
   const proj = STATE.studio.image_projects[SELECTED_IMG_IDX];
   const r = await fetch("/api/missions/feedback", {
     method: "POST", headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ missionId: ACTIVE_MISSION_ID, taskId: "T4", note: `[Khung ${proj.slot}] ${note}`, rating: 3 }),
+    body: JSON.stringify({ missionId: ACTIVE_MISSION_ID, taskId: "T4", note: `[Khung ${proj.slot}] ${note || 'Thiết kế lại theo ảnh/link mẫu đính kèm'}`, rating: 3, attachments: atts, refLinks }),
   }).then(x => x.json());
-  if (r.ok) { document.getElementById("imgRevNote").value = ""; showToast("↩️ Đã gửi yêu cầu sửa ảnh trực tiếp tới @Media (Vega) & @Vera!"); refreshAll(false); }
+  if (r.ok) {
+    document.getElementById("imgRevNote").value = "";
+    if (document.getElementById("imgRevLink")) document.getElementById("imgRevLink").value = "";
+    ATT_BUCKETS.imgRev = []; renderBucketChips("imgRev", "imgRevAtts");
+    showToast("↩️ Đã gửi yêu cầu sửa ảnh + file mẫu trực tiếp tới @Media (Vega) & @Vera!");
+    refreshAll(false);
+  }
 }
 
 // === TAB 3: VIDEO SUPER STUDIO (FRAME.IO + MULTI-TRACK TIMELINE) ===
@@ -1252,12 +1447,169 @@ async function submitVideoComment() {
   if (!IS_LOCAL) return showToast("☁️ Mở bản Local (127.0.0.1:8899) để lưu mốc góp ý & gửi thẳng @Media!");
   const at = document.getElementById("vcTime").value.trim();
   const note = document.getElementById("vcNote").value.trim();
-  if (!note) return showToast("Nhập góp ý tại mốc giây này trước nhé!");
+  const link = (document.getElementById("vcLink")?.value || "").trim();
+  const atts = ATT_BUCKETS.vidCmt.slice();
+  const refLinks = link ? link.split(",").map(s => s.trim()).filter(Boolean) : [];
+  if (!note && !atts.length && !refLinks.length) return showToast("Nhập góp ý hoặc đính video/ảnh mẫu tại mốc giây này!");
   const r = await fetch("/api/video/comment", {
     method: "POST", headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ missionId: ACTIVE_MISSION_ID, at, note, status: "SỬA" }),
+    body: JSON.stringify({ missionId: ACTIVE_MISSION_ID, at, note, status: "SỬA", attachments: atts, refLinks }),
   }).then(x => x.json());
-  if (r.ok) { document.getElementById("vcNote").value = ""; showToast(`📌 Đã lưu góp ý mốc [${at}] & báo ngay cho @Media + @Vera!`); refreshAll(false); }
+  if (r.ok) {
+    document.getElementById("vcNote").value = "";
+    if (document.getElementById("vcLink")) document.getElementById("vcLink").value = "";
+    ATT_BUCKETS.vidCmt = []; renderBucketChips("vidCmt", "vidCmtAtts");
+    showToast(`📌 Đã lưu góp ý mốc [${at}] kèm mẫu tham chiếu & báo @Media + @Vera!`);
+    refreshAll(false);
+  }
+}
+
+// === MULTIMODAL FILE UPLOAD HELPER (IMAGE & VIDEO UP TO 25MB) ===
+async function uploadAttachment(inputEl, bucket) {
+  if (!IS_LOCAL) return showToast("☁️ Tính năng tải ảnh/video mẫu lên máy chạy ở bản Local Live (http://127.0.0.1:8899/)!");
+  const files = Array.from(inputEl.files || []);
+  if (!files.length) return;
+  for (const f of files) {
+    if (f.size > 24 * 1024 * 1024) { showToast(`⚠️ File ${f.name} lớn hơn 24MB!`); continue; }
+    const b64 = await new Promise((res, rej) => {
+      const fr = new FileReader();
+      fr.onload = () => res(fr.result);
+      fr.onerror = rej;
+      fr.readAsDataURL(f);
+    });
+    showToast(`⏳ Đang tải lên ${f.name}...`);
+    const r = await fetch("/api/uploads", {
+      method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ filename: f.name, mime: f.type, data_base64: b64 }),
+    }).then(x => x.json());
+    if (r.ok && r.file) {
+      if (bucket === "mood") {
+        ATT_BUCKETS.mood = [r.file];
+        document.getElementById("moodUploadLbl").textContent = `✅ ${r.file.name} (${r.file.size_kb} KB)`;
+      } else {
+        ATT_BUCKETS[bucket].push(r.file);
+        const targetMap = { mission: "missionAtts", taskRev: "taskRevAtts", imgRev: "imgRevAtts", vidCmt: "vidCmtAtts", chat: "chatAtts" };
+        renderBucketChips(bucket, targetMap[bucket]);
+      }
+      showToast(`📎 Đã đính kèm mẫu: ${r.file.name}`);
+    } else {
+      showToast("Lỗi tải file: " + (r.error || ""));
+    }
+  }
+  inputEl.value = "";
+}
+
+function renderBucketChips(bucket, elId) {
+  const el = document.getElementById(elId);
+  if (!el) return;
+  el.innerHTML = (ATT_BUCKETS[bucket] || []).map((a, idx) => `
+    <span class="attach-chip">
+      ${a.kind === "video" ? `<video src="${esc(assetUrl(a.url))}" muted></video>` : `<img src="${esc(assetUrl(a.url))}" onclick="openLightbox(this.src)" />`}
+      <span>${esc(a.name.slice(0, 18))}</span>
+      <button style="border:none;background:none;cursor:pointer;color:var(--crimson);font-weight:900" onclick="removeBucketAtt('${bucket}',${idx},'${elId}')">✕</button>
+    </span>`).join("");
+}
+function removeBucketAtt(bucket, idx, elId) {
+  ATT_BUCKETS[bucket].splice(idx, 1);
+  renderBucketChips(bucket, elId);
+}
+
+// === TAB 4: AESTHETIC MOODBOARD & MULTI-PLATFORM TASTE HUB ===
+function renderMoodboard() {
+  const mb = STATE.moodboard;
+  if (!mb) return;
+  const plats = mb.platforms || [];
+  document.getElementById("platformCards").innerHTML = plats.map(p => `
+    <a class="plat-card" href="${esc(p.url)}" target="_blank" style="border-top:4px solid ${esc(p.color)}">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <strong style="font-size:13.5px">${p.icon} ${esc(p.name)}</strong>
+        <span style="font-size:10px;font-weight:800;color:${esc(p.color)}">${esc(p.tag)}</span>
+      </div>
+      <div style="font-size:11.2px;color:var(--muted);line-height:1.45">${esc(p.desc)}</div>
+    </a>`).join("");
+
+  const items = mb.items || [];
+  const cats = ["Tất cả", ...Array.from(new Set(items.map(i => i.category)))];
+  document.getElementById("mbFilterPills").innerHTML = cats.map(c =>
+    `<button class="btn btn-sm ${c === MB_CATEGORY ? 'btn-navy' : 'btn-outline'}" onclick="MB_CATEGORY='${esc(c)}';renderMoodboard()">${esc(c)}</button>`
+  ).join("");
+
+  const filtered = MB_CATEGORY === "Tất cả" ? items : items.filter(i => i.category === MB_CATEGORY);
+  document.getElementById("mbCountLbl").textContent = `Hiển thị ${filtered.length} mẫu thẩm mỹ & prompt chuẩn gu`;
+  document.getElementById("moodboardGrid").innerHTML = filtered.map((it, idx) => `
+    <div class="mb-card">
+      <div class="mb-thumb-wrap" onclick="openLightbox('${esc(assetUrl(it.thumb))}')">
+        <img src="${esc(assetUrl(it.thumb))}" alt="${esc(it.title)}" />
+        <span class="mb-src-pill">${esc(it.source)}</span>
+      </div>
+      <div class="mb-body">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:6px">
+          <span class="st-badge b-done">${esc(it.category)}</span>
+          <div class="pal-dots">${(it.palette || []).map(c => `<span class="pal-dot" style="background:${esc(c)}" title="${esc(c)}"></span>`).join("")}</div>
+        </div>
+        <strong style="font-size:13.5px;line-height:1.35">${esc(it.title)}</strong>
+        <div style="font-size:11.5px;color:var(--muted);line-height:1.45">💡 ${esc(it.why_good)}</div>
+        <div class="code-dark" style="max-height:76px;overflow:auto;font-size:10.5px">${esc(it.prompt)}</div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:auto;padding-top:6px">
+          <button class="btn btn-outline btn-sm" onclick="copyMoodPrompt('${esc(it.id)}')">📋 Copy Prompt</button>
+          <button class="btn btn-gold btn-sm" onclick="sendMoodToTeam('${esc(it.id)}')">📌 Giao mẫu cho Team</button>
+          ${it.ref_url ? `<a class="btn btn-outline btn-sm" href="${esc(it.ref_url)}" target="_blank">↗ Nguồn</a>` : ""}
+        </div>
+      </div>
+    </div>`).join("");
+}
+
+function searchPlatform(pid) {
+  const q = encodeURIComponent((document.getElementById("mbSearchQuery")?.value || "anime education poster").trim());
+  const p = (STATE.moodboard?.platforms || []).find(x => x.id === pid);
+  if (!p) return;
+  const url = (p.search_tpl || p.url).replace("{q}", q);
+  window.open(url, "_blank");
+}
+function copyMoodPrompt(id) {
+  const it = (STATE.moodboard?.items || []).find(x => x.id === id);
+  if (it) navigator.clipboard.writeText(it.prompt).then(() => showToast(`✅ Đã copy Prompt mẫu: ${it.title}`));
+}
+async function sendMoodToTeam(id) {
+  const it = (STATE.moodboard?.items || []).find(x => x.id === id);
+  if (!it) return;
+  if (!IS_LOCAL) {
+    navigator.clipboard.writeText(it.prompt);
+    return showToast("☁️ Đã copy Prompt mẫu! Mở bản Local (127.0.0.1:8899) để gửi thẳng tới @Media & @Content.");
+  }
+  const r = await fetch("/api/moodboard/send-to-team", {
+    method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ item: it }),
+  }).then(x => x.json());
+  if (r.ok) showToast(`📌 Đã gửi mẫu "${it.title}" thẳng tới @Media, @Content & @Vera trong OpenMausBot!`);
+}
+function openAddMoodModal() { document.getElementById("moodModal").classList.add("open"); }
+function closeAddMoodModal() { document.getElementById("moodModal").classList.remove("open"); }
+async function saveNewMoodItem() {
+  if (!IS_LOCAL) return showToast("☁️ Mở bản Local (127.0.0.1:8899) để lưu thêm mẫu vào Kho Gu!");
+  const title = document.getElementById("mbNewTitle").value.trim();
+  if (!title) return showToast("Nhập tên mẫu trước nhé!");
+  const thumb = ATT_BUCKETS.mood[0]?.url || "";
+  const r = await fetch("/api/moodboard/add", {
+    method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      title,
+      category: document.getElementById("mbNewCat").value,
+      source: document.getElementById("mbNewSrc").value,
+      ref_url: document.getElementById("mbNewUrl").value,
+      prompt: document.getElementById("mbNewPrompt").value,
+      thumb,
+    }),
+  }).then(x => x.json());
+  if (r.ok) {
+    closeAddMoodModal();
+    document.getElementById("mbNewTitle").value = "";
+    document.getElementById("mbNewPrompt").value = "";
+    ATT_BUCKETS.mood = [];
+    document.getElementById("moodUploadLbl").textContent = "Chưa chọn file";
+    showToast("✨ Đã lưu mẫu vào Thư Viện Gu Thẩm Mỹ của Team!");
+    refreshAll(false);
+  }
 }
 
 // === TAB 4: VERA QA & OPENMAUSBOT WAR ROOM ===
@@ -1296,10 +1648,19 @@ function addMention(name) { const i = document.getElementById("chatInp"); i.valu
 async function sendTeamChat() {
   if (!IS_LOCAL) return showToast("☁️ Mở bản Local (127.0.0.1:8899) để gửi lệnh trực tiếp tới 8 Bot!");
   const i = document.getElementById("chatInp");
-  const text = i.value.trim(); if (!text) return;
+  const text = i.value.trim();
+  const link = (document.getElementById("chatLink")?.value || "").trim();
+  const atts = ATT_BUCKETS.chat.slice();
+  const refLinks = link ? link.split(",").map(s => s.trim()).filter(Boolean) : [];
+  if (!text && !atts.length && !refLinks.length) return;
   i.value = "";
-  const r = await fetch("/api/chat/send", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ text }) }).then(x => x.json());
-  if (r.ok) { showToast("📨 Đã gửi vào Phòng Họp Marketing Team!"); setTimeout(() => refreshAll(false), 1800); }
+  if (document.getElementById("chatLink")) document.getElementById("chatLink").value = "";
+  ATT_BUCKETS.chat = []; renderBucketChips("chat", "chatAtts");
+  const r = await fetch("/api/chat/send", {
+    method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ text, attachments: atts, refLinks }),
+  }).then(x => x.json());
+  if (r.ok) { showToast("📨 Đã gửi chỉ đạo + tư liệu mẫu vào Phòng Họp Marketing Team!"); setTimeout(() => refreshAll(false), 1800); }
 }
 
 // === TAB 5: BUFFER 3/3, SEEDING, DATO 22H & BULLET JOURNAL ===
@@ -1380,17 +1741,22 @@ async function submitNewMission() {
   if (!IS_LOCAL) return showToast("☁️ Mở http://127.0.0.1:8899/ trên máy để phát lệnh trực tiếp cho 8 Bot!");
   const title = document.getElementById("mTitle").value.trim();
   const product = document.getElementById("mProd").value;
+  const linksRaw = (document.getElementById("mRefLinks")?.value || "").trim();
+  const refLinks = linksRaw ? linksRaw.split(",").map(s => s.trim()).filter(Boolean) : [];
+  const atts = ATT_BUCKETS.mission.slice();
   if (!title) return showToast("Nhập yêu cầu nhiệm vụ trước nhé!");
   const r = await fetch("/api/missions/create", {
     method: "POST", headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ title, product }),
+    body: JSON.stringify({ title, product, attachments: atts, refLinks }),
   }).then(x => x.json());
   if (r.ok) {
     closeMissionModal();
     document.getElementById("mTitle").value = "";
+    if (document.getElementById("mRefLinks")) document.getElementById("mRefLinks").value = "";
+    ATT_BUCKETS.mission = []; renderBucketChips("mission", "missionAtts");
     ACTIVE_MISSION_ID = r.mission.id;
     SELECTED_TASK_ID = "T1";
-    showToast(`🚀 Đã phát lệnh [${r.mission.id}] trực tiếp tới cả 8 Bot OpenMausBot!`);
+    showToast(`🚀 Đã phát lệnh [${r.mission.id}] kèm ${atts.length} file & ${refLinks.length} link mẫu tới cả 8 Bot!`);
     refreshAll(false);
   }
 }
@@ -1404,7 +1770,22 @@ async function syncToCloud() {
 function toggleTheme() {
   const n = document.body.classList.toggle("night");
   document.getElementById("btnTheme").textContent = n ? "☀️ Sáng" : "🌙 Đêm";
+  if (OFFICE3D) OFFICE3D.setNight(n);
 }
+
+// Boot True 3D WebGL Office Engine (Three.js ESM)
+import("./office3d.js").then(({ KuriOffice3D }) => {
+  OFFICE3D = new KuriOffice3D(
+    document.getElementById("stage3dContainer"),
+    document.getElementById("labels3dLayer"),
+    (botId) => {
+      const m = activeMission();
+      const found = (m?.tasks || []).find(t => t.owner_bot === botId) || (m?.tasks || [])[0];
+      if (found) { SELECTED_TASK_ID = found.id; renderOffice(); }
+    }
+  );
+  if (STATE) renderOffice();
+}).catch(err => console.error("3D Office load error:", err));
 
 refreshAll(false);
 if (IS_LOCAL) setInterval(() => refreshAll(false), 15000);

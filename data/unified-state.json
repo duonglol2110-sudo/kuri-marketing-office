@@ -1,5 +1,5 @@
 {
-  "now": "2027-01-01 03:46 GMT+7",
+  "now": "2027-01-01 04:07 GMT+7",
   "office": {
     "online": true,
     "employees": [
@@ -569,6 +569,188 @@
       ]
     }
   },
+  "moodboard": {
+    "platforms": [
+      {
+        "id": "meigen",
+        "name": "MeiGen.ai",
+        "tag": "Kho Ảnh + Video + Prompt Mẫu",
+        "url": "https://www.meigen.ai/",
+        "search_tpl": "https://www.meigen.ai/?q={q}",
+        "color": "#7C3AED",
+        "icon": "✨",
+        "desc": "Kho prompt ảnh & video miễn phí hàng đầu (Nano Banana, Seedance, Flux, Midjourney) — lọc theo màu sắc & gu cực đẹp."
+      },
+      {
+        "id": "dreamina",
+        "name": "Dreamina (CapCut)",
+        "tag": "AI Anime & Short Video Feed",
+        "url": "https://dreamina.capcut.com/",
+        "search_tpl": "https://dreamina.capcut.com/",
+        "color": "#0EA5E9",
+        "icon": "🎬",
+        "desc": "Cộng đồng ảnh & video AI ByteDance cực hợp style hoạt hình chibi/anime, motion bắt mắt cho TikTok & Reels."
+      },
+      {
+        "id": "pinterest",
+        "name": "Pinterest",
+        "tag": "Moodboard & Layout Poster",
+        "url": "https://www.pinterest.com/",
+        "search_tpl": "https://www.pinterest.com/search/pins/?q={q}",
+        "color": "#E11D48",
+        "icon": "📌",
+        "desc": "Nguồn bất tận về bố cục poster giáo dục, carousel giữ chân, bảng màu pastel ấm & tạo dáng nhân vật chibi."
+      },
+      {
+        "id": "freepik",
+        "name": "Freepik",
+        "tag": "Poster · Vector · Pikaso AI",
+        "url": "https://www.freepik.com/",
+        "search_tpl": "https://www.freepik.com/search?format=search&query={q}",
+        "color": "#2563EB",
+        "icon": "🎨",
+        "desc": "Thư viện đồ họa, mockup điện thoại, infographic giáo dục & nguồn cảm hứng AI Pikaso chuẩn thương mại."
+      },
+      {
+        "id": "skillry",
+        "name": "Skillry.dev",
+        "tag": "Motion & AI Video Skills",
+        "url": "https://skillry.dev/",
+        "search_tpl": "https://skillry.dev/",
+        "color": "#10B981",
+        "icon": "⚡",
+        "desc": "Thư viện kỹ năng Motion Graphics, Elastic Grid, Launch Film & Nano Banana 3 có gu thẩm mỹ cực cao."
+      },
+      {
+        "id": "cosmos",
+        "name": "Cosmos.so",
+        "tag": "Art Direction & High Taste",
+        "url": "https://www.cosmos.so/",
+        "search_tpl": "https://www.cosmos.so/search/{q}",
+        "color": "#0F172A",
+        "icon": "🪐",
+        "desc": "Kho lưu trữ thẩm mỹ của các Art Director hàng đầu — sạch sẽ, tinh tế, nâng gu bố cục vượt xa mẫu AI đại trà."
+      },
+      {
+        "id": "behance",
+        "name": "Behance",
+        "tag": "Brand Identity & Illustration",
+        "url": "https://www.behance.net/",
+        "search_tpl": "https://www.behance.net/search/projects/{q}",
+        "color": "#1D4ED8",
+        "icon": "🏛️",
+        "desc": "Case study bộ nhận diện giáo dục, nhân vật linh vật (mascot systems) & motion explainer đạt chuẩn agency."
+      },
+      {
+        "id": "xhs",
+        "name": "Xiaohongshu (小红书)",
+        "tag": "Carousel & Học Tập Viral Châu Á",
+        "url": "https://www.xiaohongshu.com/",
+        "search_tpl": "https://www.xiaohongshu.com/search_result?keyword={q}",
+        "color": "#DC2626",
+        "icon": "📕",
+        "desc": "Gu thiết kế thẻ kiến thức, nhật ký học tập ấm áp & bìa hút click cực hợp phụ huynh và học sinh Việt Nam."
+      }
+    ],
+    "items": [
+      {
+        "id": "mb-01",
+        "category": "Anime & Kuri",
+        "source": "MeiGen · Ghibli Editorial",
+        "title": "Chibi Kuri Trong Phòng Học Nắng Sáng (Illustrated Key Visual)",
+        "thumb": "/assets/kuri_cover.jpg",
+        "ref_url": "https://www.meigen.ai/",
+        "palette": [
+          "#FDF5E2",
+          "#0A52A8",
+          "#F9C54B",
+          "#A73147"
+        ],
+        "prompt": "Warm sunlit Japanese anime classroom illustration, chibi Vietnamese female education ambassador Kuri with wavy chestnut brown hair, round thin glasses, crisp white collared shirt, burgundy red ribbon bow, navy pleated skirt, smiling warmly beside a bright educational board, Makoto Shinkai soft golden dust motes, cozy cream pastel color script, 4:5 editorial composition, ultra clean.",
+        "why_good": "Giữ trọn DNA Linh vật Kuri + ánh sáng kem nắng ấm thân thiện, 0% cảm giác quảng cáo cứng."
+      },
+      {
+        "id": "mb-02",
+        "category": "Poster Giáo Dục",
+        "source": "Pinterest · Xiaohongshu Card",
+        "title": "Thẻ Kiến Thức 3 Điểm Nhấn + Màn Hình App Thật (Kho Truyện 0đ)",
+        "thumb": "/assets/studio/card_0900_s4_final.png",
+        "ref_url": "https://www.pinterest.com/search/pins/?q=cute+education+poster+pastel+layout",
+        "palette": [
+          "#FDF5E2",
+          "#0B254A",
+          "#F9C54B",
+          "#FFFFFF"
+        ],
+        "prompt": "Editorial Vietnamese parenting infographic card, warm cream background #FDF5E2, bold navy headline banner with golden highlight strip, real mobile app mockup on left paired with cute chibi mascot ambassador Kuri on right, 3 clean icon bullet cards below, generous negative space, crisp hierarchy, 1080x1350.",
+        "why_good": "Phụ huynh lướt Facebook đọc 2 giây hiểu ngay giá trị miễn phí mà không bị ngộp chữ."
+      },
+      {
+        "id": "mb-03",
+        "category": "Video Hoạt Hình",
+        "source": "Dreamina · Anime Studio",
+        "title": "Kịch Bản 9:16 Hoạt Hình 3s Hook: Mẹ Nhàn Tênh Cùng Con Học Tiếng Anh",
+        "thumb": "/assets/studio/video_scene_01.jpg",
+        "ref_url": "https://dreamina.capcut.com/",
+        "palette": [
+          "#0B254A",
+          "#FDF5E2",
+          "#F9C54B",
+          "#0A52A8"
+        ],
+        "prompt": "9:16 vertical anime short film frame: cozy warm study desk lamp, mother looking relieved while 7-year-old smiles at English storybook tablet, chibi ambassador Kuri winking warmly beside them, subtle 24fps hair sway & floating golden star particles, gentle dolly-in camera movement, no text inside frame.",
+        "why_good": "Kết hợp hoàn hảo giữa Dreamina/Gemini Veo (tạo motion đẹp) + Google Colab (chèn chữ Việt & giọng đọc chuẩn)."
+      },
+      {
+        "id": "mb-04",
+        "category": "Poster Giáo Dục",
+        "source": "Freepik · Behance Minimal",
+        "title": "Bản Đồ Ôn Thi ĐGNL 2k9 Tối Giản (Uy Tín · Không Báo Giá)",
+        "thumb": "/assets/studio/card_1400_s4_final.png",
+        "ref_url": "https://www.freepik.com/search?format=search&query=study+roadmap+infographic+modern",
+        "palette": [
+          "#0A52A8",
+          "#FDF5E2",
+          "#F9C54B",
+          "#1E293B"
+        ],
+        "prompt": "Clean high-school exam study roadmap poster for Gen Z students, royal blue and sunlit cream palette, crisp pill tags for V-ACT and HSA 2027 structure, friendly chibi mentor character pointing at clear 3-step milestones, modern editorial typography, zero clutter, zero pricing.",
+        "why_good": "Tạo cảm giác 'bản đồ bí kíp' đáng lưu lại (Save/Share cao) thay vì tờ rơi bán khóa học."
+      },
+      {
+        "id": "mb-05",
+        "category": "Motion & UI",
+        "source": "Skillry · Cosmos Kinetic",
+        "title": "Elastic Grid Motion Explainer 9:16 (FUNiX AI 47 Slides & ICL 2027)",
+        "thumb": "/assets/seeding/kuri_seed_sv_ai_english.png",
+        "ref_url": "https://skillry.dev/",
+        "palette": [
+          "#0B254A",
+          "#7C3AED",
+          "#F9C54B",
+          "#F8FAFC"
+        ],
+        "prompt": "High-craft kinetic motion graphics storyboard for university students learning AI: bento-grid glass cards snapping in with spring physics, crisp dark-navy and gold editorial contrast, subtle 3D tilted device showing 47 AI slides, smooth 30fps transitions every 2.5 seconds, clean modern tech aesthetic.",
+        "why_good": "Gu thiết kế công nghệ hiện đại kiểu Skillry & Cosmos, cực hút sinh viên và người đi làm."
+      },
+      {
+        "id": "mb-06",
+        "category": "Anime & Kuri",
+        "source": "MeiGen · Character Sheet",
+        "title": "Bộ Biểu Cảm Mascot Kuri (Vui · Ngạc Nhiên · Gợi Ý · Cổ Vũ)",
+        "thumb": "/assets/kuri_avatar.jpg",
+        "ref_url": "https://www.meigen.ai/",
+        "palette": [
+          "#FDF5E2",
+          "#A73147",
+          "#0A52A8",
+          "#F9C54B"
+        ],
+        "prompt": "4-panel character expression sheet of chibi Vietnamese female ambassador Kuri (wavy chestnut brown hair, round thin glasses, white shirt with burgundy red ribbon bow, Galaxy Education chest pin): 1) warm wink holding notebook, 2) excited lightbulb aha moment, 3) gentle listening empathy tilt, 4) cheering thumbs-up with golden stars, consistent line art, cream studio backdrop.",
+        "why_good": "Tạo kho biểu cảm đồng nhất để gắn vào mọi poster, comment seeding và video mà không bao giờ bị lệch mặt Kuri."
+      }
+    ]
+  },
   "packages": [
     {
       "date": "2026-12-31"
@@ -679,7 +861,7 @@
         "id": "camp_kuri_sv_ai_english",
         "name": "[Page Kuri] Seeding Group Sinh Viên & Mất Gốc Tiếng Anh / AI (FUNiX 1:1 + Ảnh Kuri)",
         "active": true,
-        "running": false,
+        "running": true,
         "actAs": [
           "61597865202103"
         ],
