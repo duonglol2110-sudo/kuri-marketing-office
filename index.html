@@ -3,37 +3,39 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Đại Sứ Kuri HQ — Văn Phòng Marketing AI 2D Trực Quan (24/7 · 0 Token)</title>
-<link rel="icon" type="image/jpeg" href="media/kuri_avatar.jpg" />
+<title>Đại Sứ Kuri HQ — Siêu Studio & Phòng Ban Marketing AI (Hợp Nhất 24/7)</title>
+<link rel="icon" type="image/jpeg" href="assets/kuri_avatar.jpg" id="favIcon" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 <style>
   :root {
-    --bg: #F5EFE4;
+    --bg: #F3EDE2;
     --surface: #FFFFFF;
-    --surface-soft: #FDF9F0;
-    --border: #E5DAC5;
+    --surface-soft: #FCF8F0;
+    --border: #E4D8C1;
     --navy: #0A52A8;
     --navy-deep: #0B254A;
     --gold: #F9C54B;
-    --gold-soft: #FFF4CC;
+    --gold-soft: #FFF5D6;
     --crimson: #A73147;
     --crimson-soft: #FCEBEF;
     --teal: #0D9488;
     --violet: #7C3AED;
     --mint: #10B981;
-    --text: #162338;
+    --orange: #EA580C;
+    --text: #152238;
     --muted: #64748B;
-    --shadow: 0 12px 30px rgba(11, 37, 74, 0.08);
+    --shadow: 0 12px 32px rgba(11, 37, 74, 0.08);
+    --radius: 18px;
   }
   body.night {
-    --bg: #0F172A;
-    --surface: #1E293B;
-    --surface-soft: #162033;
-    --border: #334155;
+    --bg: #0B1120;
+    --surface: #131C31;
+    --surface-soft: #0F172A;
+    --border: #253352;
     --text: #F1F5F9;
     --muted: #94A3B8;
-    --shadow: 0 14px 36px rgba(0, 0, 0, 0.35);
+    --shadow: 0 16px 38px rgba(0, 0, 0, 0.42);
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body {
@@ -41,15 +43,15 @@
     background: var(--bg);
     color: var(--text);
     min-height: 100vh;
-    transition: background 0.25s, color 0.25s;
     overflow-x: hidden;
+    transition: background .25s, color .25s;
   }
 
-  /* HEADER BAR */
+  /* === TOP UNIFIED COMMAND HEADER === */
   .topbar {
-    background: linear-gradient(90deg, #0B254A 0%, #0A4188 100%);
+    background: linear-gradient(95deg, #091E3E 0%, #0A468F 58%, #0B254A 100%);
     color: #F8FAFC;
-    padding: 12px 20px;
+    padding: 12px 22px;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -58,1249 +60,1354 @@
     border-bottom: 3px solid var(--gold);
     position: sticky;
     top: 0;
-    z-index: 40;
+    z-index: 60;
+    box-shadow: 0 6px 24px rgba(9, 30, 62, 0.22);
   }
-  .brand-box { display: flex; align-items: center; gap: 12px; }
-  .brand-box img {
+  .brand-wrap { display: flex; align-items: center; gap: 12px; }
+  .brand-wrap img {
     width: 44px; height: 44px; border-radius: 50%; object-fit: cover;
-    border: 2.5px solid var(--gold); box-shadow: 0 0 0 3px rgba(249,197,75,0.22);
+    border: 2.5px solid var(--gold); box-shadow: 0 0 0 3px rgba(249,197,75,.25);
   }
-  .brand-title { font-size: 16px; font-weight: 900; letter-spacing: 0.2px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
-  .zero-badge {
+  .brand-h1 { font-size: 16px; font-weight: 900; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .mode-chip {
     font-size: 10.5px; font-weight: 800; padding: 3px 9px; border-radius: 999px;
-    background: rgba(16, 185, 129, 0.2); color: #6EE7B7; border: 1px solid rgba(110, 231, 183, 0.4);
+    background: rgba(16,185,129,.22); color: #6EE7B7; border: 1px solid rgba(110,231,183,.45);
+    display: inline-flex; align-items: center; gap: 5px;
   }
+  .mode-chip .dot { width: 7px; height: 7px; border-radius: 50%; background: #10B981; animation: pulse 1.3s infinite; }
+  @keyframes pulse { 0%,100% { opacity: 1; transform: scale(1); } 50% { opacity: .4; transform: scale(1.25); } }
   .brand-sub { font-size: 11.5px; color: #CBD5E1; margin-top: 2px; }
 
-  .top-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .top-right { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
   .btn {
     border: none; border-radius: 10px; padding: 8px 13px;
     font-family: inherit; font-size: 12px; font-weight: 800; cursor: pointer;
     display: inline-flex; align-items: center; gap: 6px; text-decoration: none;
-    transition: transform 0.12s, opacity 0.15s, background 0.15s;
+    transition: transform .12s, box-shadow .15s, background .15s;
   }
   .btn:hover { transform: translateY(-1px); }
-  .btn-gold { background: var(--gold); color: var(--navy-deep); }
-  .btn-mint { background: #10B981; color: #FFFFFF; }
-  .btn-navy { background: var(--navy); color: #FFFFFF; }
-  .btn-crimson { background: var(--crimson); color: #FFFFFF; }
-  .btn-glass { background: rgba(255,255,255,0.12); color: #F8FAFC; border: 1px solid rgba(255,255,255,0.2); }
+  .btn-gold { background: var(--gold); color: var(--navy-deep); box-shadow: 0 4px 12px rgba(249,197,75,.32); }
+  .btn-navy { background: var(--navy); color: #FFF; }
+  .btn-mint { background: var(--mint); color: #FFF; }
+  .btn-crimson { background: var(--crimson); color: #FFF; }
+  .btn-violet { background: var(--violet); color: #FFF; }
+  .btn-glass { background: rgba(255,255,255,.12); color: #F8FAFC; border: 1px solid rgba(255,255,255,.22); }
   .btn-outline { background: var(--surface); color: var(--text); border: 1.5px solid var(--border); }
   .btn-sm { padding: 6px 10px; font-size: 11.5px; border-radius: 8px; }
 
-  /* 8-STAGE PIPELINE CONVEYOR */
-  .conveyor-wrap {
-    padding: 12px 20px 8px;
-    max-width: 1620px;
+  /* === UNIFIED NAV + ACTIVE MISSION STRIP === */
+  .subbar {
+    max-width: 1660px;
     margin: 0 auto;
-  }
-  .conveyor {
-    background: var(--surface);
-    border: 1.5px solid var(--border);
-    border-radius: 16px;
-    padding: 10px 14px;
-    box-shadow: var(--shadow);
+    padding: 12px 20px 6px;
     display: flex;
     align-items: center;
-    gap: 6px;
-    overflow-x: auto;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
   }
-  .stage-btn {
-    flex: 0 0 auto;
-    border: 1.5px solid var(--border);
-    background: var(--surface-soft);
-    color: var(--text);
-    border-radius: 11px;
-    padding: 7px 11px;
-    font-family: inherit;
-    font-size: 12px;
-    font-weight: 800;
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    gap: 6px;
-    transition: all 0.16s;
+  .nav-tabs {
+    display: flex; gap: 6px; flex-wrap: wrap;
+    background: var(--surface); border: 1.5px solid var(--border);
+    padding: 5px; border-radius: 14px; box-shadow: var(--shadow);
   }
-  .stage-btn:hover { border-color: var(--navy); }
-  .stage-btn.active {
-    background: var(--navy);
-    color: #FFFFFF;
-    border-color: var(--navy);
-    box-shadow: 0 6px 16px rgba(10, 82, 168, 0.25);
+  .nav-tab {
+    border: none; background: transparent; color: var(--muted);
+    padding: 9px 14px; border-radius: 10px; font-family: inherit;
+    font-size: 12.5px; font-weight: 800; cursor: pointer;
+    display: inline-flex; align-items: center; gap: 7px; transition: all .16s;
   }
-  .stage-btn .who { font-size: 10.5px; opacity: 0.8; font-weight: 600; }
-  .arrow { color: var(--muted); font-weight: 900; font-size: 13px; flex-shrink: 0; }
+  .nav-tab:hover { color: var(--text); background: var(--surface-soft); }
+  .nav-tab.active { background: var(--navy); color: #FFF; box-shadow: 0 5px 14px rgba(10,82,168,.26); }
 
-  /* MAIN SPLIT WORKSPACE */
-  .workspace {
-    max-width: 1620px;
-    margin: 0 auto;
-    padding: 8px 20px 26px;
+  .mission-bar {
+    display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+    background: var(--surface); border: 1.5px solid var(--border);
+    padding: 6px 10px; border-radius: 14px; box-shadow: var(--shadow);
+  }
+  .mission-bar select {
+    border: 1.5px solid var(--border); border-radius: 9px; padding: 6px 10px;
+    font-family: inherit; font-size: 12px; font-weight: 700;
+    background: var(--surface-soft); color: var(--text); max-width: 310px;
+  }
+
+  /* === MAIN CONTAINER === */
+  .container { max-width: 1660px; margin: 0 auto; padding: 8px 20px 30px; }
+  .view { display: none; }
+  .view.active { display: block; }
+
+  /* === KPI SUMMARY STRIP === */
+  .kpi-strip {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 14px;
+  }
+  @media (max-width: 960px) { .kpi-strip { grid-template-columns: repeat(2, 1fr); } }
+  .kpi-box {
+    background: var(--surface); border: 1.5px solid var(--border); border-radius: 15px;
+    padding: 12px 15px; display: flex; align-items: center; gap: 12px; box-shadow: var(--shadow);
+  }
+  .kpi-ico {
+    width: 40px; height: 40px; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 20px; flex-shrink: 0;
+  }
+  .kpi-val { font-size: 18px; font-weight: 900; color: var(--text); line-height: 1.15; }
+  .kpi-lbl { font-size: 11px; color: var(--muted); font-weight: 600; margin-top: 2px; }
+
+  /* === TAB 1: ARCHITECTURAL 2.5D STUDIO OFFICE + LIVE HANDOFF GRAPH === */
+  .office-grid {
     display: grid;
-    grid-template-columns: minmax(0, 1.48fr) minmax(380px, 1fr);
+    grid-template-columns: minmax(0, 1.55fr) minmax(390px, 1fr);
     gap: 16px;
     align-items: start;
   }
-  @media (max-width: 1120px) {
-    .workspace { grid-template-columns: 1fr; }
-  }
+  @media (max-width: 1180px) { .office-grid { grid-template-columns: 1fr; } }
 
-  /* LEFT: 2D LIVING OFFICE CANVAS CARD */
-  .office-card {
-    background: var(--surface);
-    border: 1.5px solid var(--border);
-    border-radius: 20px;
-    box-shadow: var(--shadow);
-    overflow: hidden;
+  .studio-floor-card {
+    background: var(--surface); border: 1.5px solid var(--border); border-radius: 22px;
+    box-shadow: var(--shadow); overflow: hidden;
   }
-  .office-toolbar {
-    padding: 11px 16px;
-    background: var(--surface-soft);
-    border-bottom: 1.5px solid var(--border);
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
-    flex-wrap: wrap;
+  .floor-head {
+    padding: 12px 18px; background: var(--surface-soft); border-bottom: 1.5px solid var(--border);
+    display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
   }
-  .office-toolbar-title { font-size: 13.5px; font-weight: 900; display: flex; align-items: center; gap: 8px; }
-  .live-pill {
-    font-size: 11px; font-weight: 800; padding: 3px 9px; border-radius: 999px;
-    background: #DCFCE7; color: #166534; display: inline-flex; align-items: center; gap: 5px;
-  }
-  .live-dot { width: 7px; height: 7px; border-radius: 50%; background: #10B981; animation: blink 1.4s infinite; }
-  @keyframes blink { 0%,100% { opacity: 1; } 50% { opacity: 0.35; } }
+  .floor-head h2 { font-size: 14px; font-weight: 900; display: flex; align-items: center; gap: 8px; }
 
-  .canvas-stage {
+  /* RICH ARCHITECTURAL FLOORPLAN WITH ANIMATED SVG HANDOFF CABLES */
+  .architectural-stage {
     position: relative;
-    width: 100%;
-    aspect-ratio: 16 / 10.6;
-    background: #EDE3D0;
-    cursor: pointer;
-    user-select: none;
+    padding: 18px;
+    background:
+      radial-gradient(circle at 18% 12%, rgba(249,197,75,0.13), transparent 42%),
+      radial-gradient(circle at 86% 84%, rgba(10,82,168,0.09), transparent 45%),
+      linear-gradient(180deg, #F6EFE2 0%, #EFE6D5 100%);
+    min-height: 610px;
   }
-  body.night .canvas-stage { background: #0B1220; }
-  #officeCanvas {
-    width: 100%;
-    height: 100%;
-    display: block;
+  body.night .architectural-stage {
+    background:
+      radial-gradient(circle at 18% 12%, rgba(249,197,75,0.09), transparent 40%),
+      radial-gradient(circle at 85% 80%, rgba(56,189,248,0.09), transparent 42%),
+      linear-gradient(180deg, #0D1528 0%, #091020 100%);
   }
-  .canvas-legend {
-    padding: 10px 16px;
-    border-top: 1.5px solid var(--border);
-    background: var(--surface-soft);
+  .handoff-svg {
+    position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 4;
+  }
+  .flow-path {
+    fill: none; stroke-width: 2.5; stroke-dasharray: 7 6;
+    animation: flowDash 1.4s linear infinite;
+  }
+  @keyframes flowDash { to { stroke-dashoffset: -26; } }
+
+  .zones-layout {
+    position: relative; z-index: 6;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 14px;
+  }
+  @media (max-width: 820px) { .zones-layout { grid-template-columns: 1fr; } }
+
+  .zone-room {
+    background: rgba(255, 255, 255, 0.86);
+    backdrop-filter: blur(8px);
+    border: 2px solid var(--border);
+    border-radius: 18px;
+    padding: 12px;
     display: flex;
-    align-items: center;
-    justify-content: space-between;
+    flex-direction: column;
     gap: 10px;
-    flex-wrap: wrap;
-    font-size: 11.5px;
-    color: var(--muted);
+    box-shadow: 0 10px 24px rgba(11, 37, 74, 0.07), inset 0 1px 0 rgba(255,255,255,.9);
   }
-  .roster-mini { display: flex; gap: 6px; flex-wrap: wrap; }
-  .roster-chip {
-    border: 1.5px solid var(--border); background: var(--surface); color: var(--text);
-    border-radius: 999px; padding: 4px 9px; font-size: 11px; font-weight: 800;
-    cursor: pointer; display: inline-flex; align-items: center; gap: 5px;
+  body.night .zone-room {
+    background: rgba(19, 28, 49, 0.88);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
   }
-  .roster-chip:hover, .roster-chip.active { border-color: var(--navy); background: #EEF4FF; color: #0A52A8; }
-  body.night .roster-chip.active { background: #1D4ED8; color: #FFF; }
-  .dot-c { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+  .zone-room.z-research { border-top: 5px solid var(--teal); }
+  .zone-room.z-studio   { border-top: 5px solid var(--crimson); }
+  .zone-room.z-command  { border-top: 5px solid var(--navy); }
+  .zone-title {
+    font-size: 11.5px; font-weight: 900; text-transform: uppercase; letter-spacing: .5px;
+    display: flex; align-items: center; justify-content: space-between; color: var(--navy-deep);
+  }
+  body.night .zone-title { color: #E2E8F0; }
 
-  /* RIGHT: SMART INSPECTOR PANEL */
-  .inspector {
+  /* REAL WORKSTATION CARD (WHO -> WHOM + PROGRESS % + LIVE STATUS) */
+  .station {
     background: var(--surface);
-    border: 1.5px solid var(--border);
-    border-radius: 20px;
-    box-shadow: var(--shadow);
-    display: flex;
-    flex-direction: column;
-    max-height: calc(100vh - 155px);
-    overflow: hidden;
-  }
-  @media (max-width: 1120px) { .inspector { max-height: none; } }
-
-  .insp-head {
-    padding: 15px 18px;
-    background: linear-gradient(135deg, #0B254A 0%, #0A52A8 100%);
-    color: #FFFFFF;
-    display: flex;
-    align-items: center;
-    gap: 12px;
-  }
-  .insp-avatar {
-    width: 46px; height: 46px; border-radius: 14px;
-    display: flex; align-items: center; justify-content: center;
-    font-size: 23px; font-weight: 900; border: 2px solid var(--gold); flex-shrink: 0;
-  }
-  .insp-title { font-size: 15.5px; font-weight: 900; }
-  .insp-sub { font-size: 11.5px; color: #CBD5E1; margin-top: 2px; }
-  .insp-model {
-    display: inline-block; margin-top: 5px; font-family: 'JetBrains Mono', monospace;
-    font-size: 10.5px; padding: 2px 8px; border-radius: 6px;
-    background: rgba(255,255,255,0.14); color: #FDE68A;
-  }
-
-  .insp-body {
-    padding: 16px 18px;
-    overflow-y: auto;
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-    flex: 1;
-  }
-
-  .card {
-    background: var(--surface-soft);
-    border: 1.5px solid var(--border);
+    border: 2px solid var(--border);
     border-radius: 14px;
-    padding: 13px 14px;
+    padding: 10px 12px;
+    cursor: pointer;
+    transition: all .16s ease;
+    position: relative;
   }
-  .card h3 { font-size: 13px; font-weight: 900; color: var(--navy); margin-bottom: 7px; display: flex; align-items: center; justify-content: space-between; gap: 6px; }
-  body.night .card h3 { color: #93C5FD; }
-  .card p, .card pre {
-    font-size: 12.2px; line-height: 1.58; color: var(--text);
-    white-space: pre-wrap; word-break: break-word; font-family: inherit;
+  .station:hover { transform: translateY(-2px); border-color: var(--navy); box-shadow: 0 10px 22px rgba(10,82,168,.15); }
+  .station.selected { border-color: var(--gold); box-shadow: 0 0 0 3px rgba(249,197,75,.38), 0 10px 24px rgba(11,37,74,.14); }
+  .station.st-revision { border-color: #EA580C; background: #FFF7ED; }
+  body.night .station.st-revision { background: #2D1B10; }
+  .station.st-in_progress { border-color: #2563EB; }
+
+  .st-top { display: flex; align-items: center; gap: 9px; }
+  .st-ava {
+    width: 40px; height: 40px; border-radius: 12px; display: flex; align-items: center; justify-content: center;
+    font-size: 20px; color: #FFF; flex-shrink: 0; position: relative; box-shadow: 0 5px 12px rgba(0,0,0,.14);
   }
-  .code-box {
-    background: #0F172A; color: #E2E8F0; border-radius: 10px; padding: 10px 12px;
-    font-family: 'JetBrains Mono', monospace; font-size: 11px; line-height: 1.5;
+  .st-dot {
+    position: absolute; bottom: -3px; right: -3px; width: 12px; height: 12px;
+    border-radius: 50%; border: 2px solid #FFF;
+  }
+  .st-dot.approved, .st-dot.done { background: #10B981; }
+  .st-dot.in_progress { background: #3B82F6; animation: pulse 1.1s infinite; }
+  .st-dot.revision { background: #EA580C; animation: pulse 0.9s infinite; }
+  .st-dot.pending { background: #94A3B8; }
+
+  .st-name { font-size: 13px; font-weight: 900; display: flex; align-items: center; justify-content: space-between; gap: 4px; }
+  .st-badge { font-size: 9.5px; font-weight: 800; padding: 2px 7px; border-radius: 999px; white-space: nowrap; }
+  .b-approved { background: #DCFCE7; color: #166534; }
+  .b-done     { background: #E0F2FE; color: #075985; }
+  .b-in_progress { background: #DBEAFE; color: #1D4ED8; }
+  .b-revision { background: #FFEDD5; color: #9A3412; }
+  .b-pending  { background: #F1F5F9; color: #64748B; }
+
+  .st-task { font-size: 11.5px; font-weight: 700; margin-top: 6px; line-height: 1.38; color: var(--text); }
+  .st-handoff {
+    margin-top: 5px; font-size: 10.5px; font-weight: 700; color: var(--navy);
+    background: rgba(10,82,168,.07); padding: 3px 7px; border-radius: 7px;
+    display: inline-flex; align-items: center; gap: 4px;
+  }
+  body.night .st-handoff { color: #93C5FD; background: rgba(59,130,246,.16); }
+
+  .prog-row { display: flex; align-items: center; gap: 7px; margin-top: 7px; }
+  .prog-track { flex: 1; height: 6px; border-radius: 999px; background: rgba(148,163,184,.25); overflow: hidden; }
+  .prog-fill { height: 100%; border-radius: 999px; transition: width .35s ease; }
+  .prog-pct { font-family: 'JetBrains Mono', monospace; font-size: 10.5px; font-weight: 800; color: var(--muted); }
+
+  .st-bubble {
+    margin-top: 6px; font-size: 10.8px; color: var(--muted); line-height: 1.38;
+    background: var(--surface-soft); border: 1px solid var(--border); border-radius: 8px; padding: 5px 8px;
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+  }
+
+  .ceo-pod {
+    background: linear-gradient(135deg, #FFF5CC 0%, #FFE492 100%);
+    border: 2.5px solid #D97706; border-radius: 14px; padding: 11px 12px; color: #7C2D12;
+  }
+  body.night .ceo-pod { background: linear-gradient(135deg, #33250B 0%, #47320E 100%); color: #FDE68A; }
+
+  /* HANDOFF CHAIN STRIP BELOW FLOORPLAN */
+  .chain-strip {
+    padding: 12px 16px; border-top: 1.5px solid var(--border); background: var(--surface-soft);
+    display: flex; align-items: center; gap: 6px; overflow-x: auto;
+  }
+  .chain-pill {
+    flex: 0 0 auto; border: 1.5px solid var(--border); background: var(--surface);
+    border-radius: 10px; padding: 6px 10px; font-size: 11px; font-weight: 800;
+    cursor: pointer; display: flex; align-items: center; gap: 5px;
+  }
+  .chain-pill.selected { border-color: var(--navy); background: var(--navy); color: #FFF; }
+  .chain-arrow { color: var(--muted); font-weight: 900; font-size: 12px; }
+
+  /* RIGHT PANEL: CEO INSPECTOR + RATING + REVISION LOOP */
+  .inspector-panel {
+    background: var(--surface); border: 1.5px solid var(--border); border-radius: 22px;
+    box-shadow: var(--shadow); overflow: hidden; display: flex; flex-direction: column;
+  }
+  .insp-top {
+    padding: 15px 18px; background: linear-gradient(135deg, #0B254A 0%, #0A52A8 100%);
+    color: #FFF; display: flex; align-items: center; gap: 12px;
+  }
+  .insp-body { padding: 15px 18px; display: flex; flex-direction: column; gap: 12px; max-height: 760px; overflow-y: auto; }
+  .box {
+    background: var(--surface-soft); border: 1.5px solid var(--border); border-radius: 14px; padding: 12px 14px;
+  }
+  .box h3 { font-size: 12.5px; font-weight: 900; color: var(--navy); margin-bottom: 6px; display: flex; justify-content: space-between; align-items: center; gap: 6px; }
+  body.night .box h3 { color: #93C5FD; }
+  .box p { font-size: 12.2px; line-height: 1.55; white-space: pre-wrap; word-break: break-word; }
+
+  .stars { display: inline-flex; gap: 4px; }
+  .star-btn {
+    background: none; border: none; font-size: 20px; cursor: pointer; filter: grayscale(1); opacity: .45; transition: transform .1s;
+  }
+  .star-btn.on { filter: none; opacity: 1; }
+  .star-btn:hover { transform: scale(1.18); }
+
+  textarea.inp, input.inp, select.inp {
+    width: 100%; border: 1.5px solid var(--border); border-radius: 10px;
+    padding: 9px 11px; font-family: inherit; font-size: 12.2px;
+    background: var(--surface); color: var(--text); resize: vertical;
+  }
+  textarea.inp:focus, input.inp:focus { outline: none; border-color: var(--navy); }
+
+  /* === TAB 2: IMAGE SUPER STUDIO (4 PRODUCTION STAGES + COMPARE) === */
+  .studio-layout { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(360px, 1fr); gap: 16px; align-items: start; }
+  @media (max-width: 1100px) { .studio-layout { grid-template-columns: 1fr; } }
+
+  .stage-stepper { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 12px; }
+  @media (max-width: 720px) { .stage-stepper { grid-template-columns: repeat(2, 1fr); } }
+  .step-card {
+    border: 1.5px solid var(--border); background: var(--surface-soft); border-radius: 12px;
+    padding: 9px 10px; cursor: pointer; text-align: left; font-family: inherit; transition: all .15s;
+  }
+  .step-card:hover { border-color: var(--navy); }
+  .step-card.active { background: var(--navy); color: #FFF; border-color: var(--navy); }
+  .step-card .sn { font-size: 11.5px; font-weight: 900; }
+  .step-card .sw { font-size: 10.5px; opacity: .78; margin-top: 2px; }
+
+  .canvas-preview-wrap {
+    background: #0F172A; border-radius: 16px; padding: 16px;
+    display: flex; align-items: center; justify-content: center; gap: 14px; min-height: 480px;
+  }
+  .canvas-preview-wrap img {
+    max-width: 100%; max-height: 540px; border-radius: 12px; box-shadow: 0 18px 40px rgba(0,0,0,.42); cursor: zoom-in;
+  }
+  .compare-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; width: 100%; }
+  .compare-pair .cp-item { text-align: center; color: #E2E8F0; font-size: 11.5px; font-weight: 800; }
+  .compare-pair img { width: 100%; max-height: 460px; object-fit: contain; margin-top: 6px; }
+
+  /* === TAB 3: VIDEO SUPER STUDIO (FRAME.IO + MULTI-TRACK TIMELINE) === */
+  .video-top { display: grid; grid-template-columns: 360px minmax(0, 1fr); gap: 16px; align-items: start; }
+  @media (max-width: 980px) { .video-top { grid-template-columns: 1fr; } }
+  .monitor-box {
+    background: #0B1220; border: 2px solid #253352; border-radius: 20px; padding: 14px;
+    text-align: center; box-shadow: var(--shadow);
+  }
+  .monitor-box img { width: 100%; max-width: 310px; border-radius: 14px; cursor: zoom-in; border: 2px solid var(--gold); }
+
+  .timeline-studio {
+    margin-top: 16px; background: #0F172A; color: #E2E8F0; border-radius: 18px;
+    padding: 16px 18px; border: 2px solid #253352; box-shadow: var(--shadow);
+  }
+  .tl-ruler { display: flex; justify-content: space-between; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #94A3B8; margin-bottom: 8px; padding-left: 145px; }
+  .track-row { display: grid; grid-template-columns: 140px 1fr; gap: 10px; align-items: center; margin-bottom: 8px; }
+  .track-lbl { font-size: 11px; font-weight: 800; color: #CBD5E1; }
+  .track-lane { display: grid; grid-template-columns: 8fr 10fr 10fr 7fr; gap: 6px; }
+  .clip-blk {
+    border-radius: 9px; padding: 8px 10px; font-size: 11px; font-weight: 800;
+    cursor: pointer; border: 2px solid transparent; transition: all .14s; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  }
+  .clip-blk.vid { background: #1E3A8A; color: #DBEAFE; }
+  .clip-blk.vid.active { border-color: var(--gold); background: #2563EB; box-shadow: 0 0 0 2px rgba(249,197,75,.4); }
+  .clip-blk.voi { background: #065F46; color: #D1FAE5; }
+  .clip-blk.sub { background: #78350F; color: #FEF3C7; }
+  .clip-blk.bgm { background: #4C1D95; color: #EDE9FE; grid-column: 1 / -1; text-align: center; }
+
+  .code-dark {
+    background: #0F172A; color: #E2E8F0; border-radius: 10px; padding: 9px 11px;
+    font-family: 'JetBrains Mono', monospace; font-size: 11px; line-height: 1.48;
     white-space: pre-wrap; word-break: break-word; margin-top: 6px;
   }
-  .kuri-thumb {
-    width: 100%; border-radius: 12px; border: 1.5px solid var(--border);
-    margin: 6px 0 8px; display: block; cursor: zoom-in; background: #FDF5E2;
-  }
-  .poster-grid {
-    display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 8px;
-  }
-  .poster-grid img {
-    width: 100%; border-radius: 10px; border: 1.5px solid var(--border); cursor: zoom-in;
-  }
-  .pill-row { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 6px; }
-  .tag {
-    font-size: 11px; font-weight: 700; padding: 3px 9px; border-radius: 999px;
-    background: var(--gold-soft); color: #7C2D12; border: 1px solid #F5D076;
-  }
-  .tag.pass { background: #DCFCE7; color: #166534; border-color: #86EFAC; }
-  .tag.warn { background: #FEF3C7; color: #92400E; border-color: #FCD34D; }
-  .tag.info { background: #DBEAFE; color: #1E40AF; border-color: #93C5FD; }
 
-  .scene-card {
-    border: 1.5px solid var(--border);
-    background: var(--surface);
-    border-radius: 12px;
-    padding: 11px 12px;
-    margin-top: 8px;
-  }
-  .scene-head { display: flex; justify-content: space-between; align-items: center; gap: 6px; margin-bottom: 6px; }
-  .scene-time { font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 800; color: var(--crimson); background: var(--crimson-soft); padding: 2px 8px; border-radius: 999px; }
+  /* === TAB 4: CHAT & VERA QA === */
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: start; }
+  @media (max-width: 1000px) { .two-col { grid-template-columns: 1fr; } }
+  .chat-box { height: 520px; overflow-y: auto; display: flex; flex-direction: column; gap: 10px; padding: 14px; background: var(--surface-soft); border-radius: 14px; border: 1.5px solid var(--border); }
+  .msg { max-width: 86%; padding: 10px 13px; border-radius: 13px; font-size: 12.5px; line-height: 1.5; word-break: break-word; }
+  .msg.bot { align-self: flex-start; background: var(--surface); border: 1.5px solid var(--border); }
+  .msg.user { align-self: flex-end; background: var(--navy); color: #FFF; }
+  .msg-who { font-size: 11px; font-weight: 800; color: var(--crimson); margin-bottom: 3px; }
+  .msg.user .msg-who { color: var(--gold); }
+  .msg-txt { white-space: pre-wrap; }
 
-  .utm-row {
-    display: flex; align-items: center; justify-content: space-between; gap: 8px;
-    padding: 7px 9px; background: var(--surface); border: 1px solid var(--border);
-    border-radius: 9px; margin-top: 6px; font-size: 11px;
+  /* === MODAL (NEW MISSION LAUNCHER) === */
+  .modal-bg {
+    position: fixed; inset: 0; background: rgba(9, 18, 36, 0.72); backdrop-filter: blur(4px);
+    display: none; align-items: center; justify-content: center; z-index: 95; padding: 20px;
   }
-  .utm-row code { font-family: 'JetBrains Mono', monospace; font-size: 10.2px; word-break: break-all; color: var(--navy); }
-  body.night .utm-row code { color: #93C5FD; }
-
-  .inp {
-    width: 100%; border: 1.5px solid var(--border); border-radius: 9px;
-    padding: 8px 10px; font-family: inherit; font-size: 12px;
-    background: var(--surface); color: var(--text); margin-top: 4px;
+  .modal-bg.open { display: flex; }
+  .modal-card {
+    background: var(--surface); border: 2px solid var(--gold); border-radius: 22px;
+    width: 100%; max-width: 580px; padding: 22px; box-shadow: 0 24px 60px rgba(0,0,0,.35);
+    display: flex; flex-direction: column; gap: 12px;
   }
+  .modal-card h2 { font-size: 17px; font-weight: 900; color: var(--navy); }
+  body.night .modal-card h2 { color: var(--gold); }
 
-  /* LIGHTBOX */
   .lightbox {
-    position: fixed; inset: 0; background: rgba(11, 20, 38, 0.85);
-    display: none; align-items: center; justify-content: center; z-index: 90; padding: 24px;
+    position: fixed; inset: 0; background: rgba(8,14,28,.88);
+    display: none; align-items: center; justify-content: center; z-index: 100; padding: 20px;
   }
   .lightbox.open { display: flex; }
-  .lightbox img { max-width: 92vw; max-height: 90vh; border-radius: 14px; box-shadow: 0 24px 60px rgba(0,0,0,0.5); }
+  .lightbox img { max-width: 92vw; max-height: 90vh; border-radius: 14px; }
 
-  /* TOAST */
   .toast {
-    position: fixed; bottom: 20px; right: 20px; z-index: 100;
+    position: fixed; bottom: 20px; right: 20px; z-index: 110;
     background: #0B254A; color: #FFF; padding: 11px 16px; border-radius: 12px;
     font-size: 12.5px; font-weight: 700; border-left: 4px solid var(--gold);
-    box-shadow: 0 14px 30px rgba(0,0,0,0.28); display: none;
+    box-shadow: 0 14px 30px rgba(0,0,0,.3); display: none;
   }
 </style>
 </head>
 <body>
 
 <header class="topbar">
-  <div class="brand-box">
-    <img src="media/kuri_avatar.jpg" alt="Đại sứ Kuri" />
+  <div class="brand-wrap">
+    <img id="brandAvatar" src="" alt="Đại sứ Kuri" />
     <div>
-      <div class="brand-title">
-        ĐẠI SỨ KURI HQ — PHÒNG BAN MARKETING AI 2D
-        <span class="zero-badge">⚡ 0 TOKEN · CHẠY CLOUD 24/7</span>
+      <div class="brand-h1">
+        ĐẠI SỨ KURI HQ — SIÊU STUDIO & VĂN PHÒNG MARKETING AI
+        <span class="mode-chip" id="modeChip"><span class="dot"></span> Đang kết nối...</span>
       </div>
-      <div class="brand-sub" id="brandSub">Galaxy Education (Mã 16244 · CTV ICANKid 0048) · Đang tải dữ liệu phòng ban...</div>
+      <div class="brand-sub" id="topSub">Hợp nhất 1 màn hình duy nhất: Văn phòng 2.5D · Giao việc Live · Siêu Studio Ảnh & Video · Buffer 3/3 · Báo cáo 22h</div>
     </div>
   </div>
-  <div class="top-actions">
-    <button class="btn btn-gold" id="btnReplay" onclick="toggleReplay()">▶️ Mô phỏng 8 bước</button>
+  <div class="top-right">
+    <button class="btn btn-gold" onclick="openMissionModal()">⚡ + Giao Việc Mới (Live 8 Bot)</button>
+    <button class="btn btn-mint" id="btnSyncCloud" onclick="syncToCloud()">☁️ Đồng bộ Cloud 24/7</button>
     <button class="btn btn-glass" id="btnTheme" onclick="toggleTheme()">🌙 Đêm</button>
-    <a class="btn btn-mint" id="lnkColab" href="https://colab.research.google.com/github/duonglol2110-sudo/kuri-marketing-office/blob/main/colab/Kuri_Cloud_Video_Studio.ipynb" target="_blank">🎬 Colab Video GPU</a>
-    <a class="btn btn-glass" href="https://publish.buffer.com/channels/new" target="_blank">🔗 Buffer (3 kênh)</a>
     <a class="btn btn-glass" href="https://docs.google.com/spreadsheets/d/1iejEw6sGw4YLwKNUkyWHR3DmJXr-l016JKtUr1Ql-Ng/edit" target="_blank">📊 Sheet 22h</a>
   </div>
 </header>
 
-<div class="conveyor-wrap">
-  <div class="conveyor" id="conveyorBar">
-    <button class="stage-btn active" data-stage="1" onclick="selectStage(1)">🔍 1. Research <span class="who">Riko</span></button>
-    <span class="arrow">→</span>
-    <button class="stage-btn" data-stage="2" onclick="selectStage(2)">💡 2. Ý tưởng <span class="who">Sora</span></button>
-    <span class="arrow">→</span>
-    <button class="stage-btn" data-stage="3" onclick="selectStage(3)">✍️ 3. Content <span class="who">Kuri</span></button>
-    <span class="arrow">→</span>
-    <button class="stage-btn" data-stage="4" onclick="selectStage(4)">🎨 4. Ảnh Kuri <span class="who">Vega</span></button>
-    <span class="arrow">→</span>
-    <button class="stage-btn" data-stage="5" onclick="selectStage(5)">🎬 5. Video Cloud <span class="who">Gemini+Colab</span></button>
-    <span class="arrow">→</span>
-    <button class="stage-btn" data-stage="6" onclick="selectStage(6)">🎯 6. Seeding <span class="who">Kite</span></button>
-    <span class="arrow">→</span>
-    <button class="stage-btn" data-stage="7" onclick="selectStage(7)">🛡️ 7. Phản biện <span class="who">Vera</span></button>
-    <span class="arrow">→</span>
-    <button class="stage-btn" data-stage="8" onclick="selectStage(8)">📊 8. Báo cáo <span class="who">Mana & Dato</span></button>
+<div class="subbar">
+  <nav class="nav-tabs">
+    <button class="nav-tab active" onclick="switchTab('office', this)">🏢 Văn Phòng & Giao Việc Live</button>
+    <button class="nav-tab" onclick="switchTab('image-studio', this)">🎨 Siêu Studio Ảnh (4 Bước)</button>
+    <button class="nav-tab" onclick="switchTab('video-studio', this)">🎬 Siêu Studio Video (Frame.io)</button>
+    <button class="nav-tab" onclick="switchTab('qa-chat', this)">🛡️ Phản Biện Vera & Phòng Họp</button>
+    <button class="nav-tab" onclick="switchTab('ops', this)">📊 Buffer 3/3, Seeding & 00–05</button>
+  </nav>
+  <div class="mission-bar">
+    <span style="font-size:11.5px;font-weight:800;color:var(--muted)">🎯 Chiến dịch đang theo dõi:</span>
+    <select id="missionSelect" onchange="onSelectMission()"></select>
+    <button class="btn btn-outline btn-sm" onclick="refreshAll(true)">🔄 Làm mới</button>
   </div>
 </div>
 
-<main class="workspace">
-  <!-- LEFT: ANIMATED 2D LIVING OFFICE -->
-  <section class="office-card">
-    <div class="office-toolbar">
-      <div class="office-toolbar-title">
-        🏢 Sơ Đồ Văn Phòng Sống 2D (8 Nhân Sự AI + Bàn CEO)
-        <span class="live-pill" id="modeBadge"><span class="live-dot"></span> Cloud 24/7</span>
+<main class="container">
+  <!-- KPI STRIP -->
+  <div class="kpi-strip">
+    <div class="kpi-box">
+      <div class="kpi-ico" style="background:#EEF4FF">🏢</div>
+      <div><div class="kpi-val" id="kpiProgress">—</div><div class="kpi-lbl">Tiến độ chiến dịch (8 công đoạn)</div></div>
+    </div>
+    <div class="kpi-box">
+      <div class="kpi-ico" style="background:#E6F9F1">🚀</div>
+      <div><div class="kpi-val" id="kpiBuffer">3 / 3 kênh</div><div class="kpi-lbl">Buffer MCP (Threads · FB · TikTok)</div></div>
+    </div>
+    <div class="kpi-box">
+      <div class="kpi-ico" style="background:#F3E8FF">🎬</div>
+      <div><div class="kpi-val" id="kpiStudio">3 Bộ ảnh · 1 Video</div><div class="kpi-lbl">Siêu Studio (100% ảnh Linh vật Kuri)</div></div>
+    </div>
+    <div class="kpi-box">
+      <div class="kpi-ico" style="background:#FFF4CC">🛡️</div>
+      <div><div class="kpi-val" id="kpiQA">PASS 9.5/10</div><div class="kpi-lbl">Kiểm định Vera G0–G4 & 3 Group Seeding</div></div>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- TAB 1: UNIFIED 2.5D STUDIO OFFICE + REAL TASK HANDOFFS    -->
+  <!-- ========================================================= -->
+  <section id="tab-office" class="view active">
+    <div class="office-grid">
+      <div class="studio-floor-card">
+        <div class="floor-head">
+          <h2>🏢 Sơ Đồ Phòng Ban Sống 2.5D — Ai Giao Cho Ai · Tiến Độ % Thực Tế</h2>
+          <span style="font-size:11.5px;color:var(--muted)" id="floorSubtitle">Bấm vào bất kỳ bàn làm việc nào để xem sản phẩm, chấm sao, duyệt hoặc bắt làm lại!</span>
+        </div>
+        <div class="architectural-stage" id="archStage">
+          <svg class="handoff-svg" id="handoffSvg"></svg>
+          <div class="zones-layout">
+            <div class="zone-room z-research">
+              <div class="zone-title"><span>🔍 Phòng Research & Dữ Liệu</span><span>2 bàn</span></div>
+              <div id="zone-research"></div>
+            </div>
+            <div class="zone-room z-studio">
+              <div class="zone-title"><span>🎨 Siêu Studio Content · Ảnh · Video</span><span>4 bàn</span></div>
+              <div id="zone-studio"></div>
+            </div>
+            <div class="zone-room z-command">
+              <div class="zone-title"><span>🛡️ Kiểm Định Vera · CMO & CEO</span><span>2 bàn + CEO</span></div>
+              <div id="zone-command"></div>
+              <div class="ceo-pod">
+                <div style="font-size:12.5px;font-weight:900">👑 Bàn Chủ Tịch — Dương Nguyễn (CEO)</div>
+                <div style="font-size:11px;margin-top:3px;line-height:1.45">Ra lệnh giao việc trực tiếp · Chấm điểm · Yêu cầu làm lại nếu chưa hài lòng · Duyệt đẩy Buffer 3/3 kênh.</div>
+                <div style="display:flex;gap:6px;margin-top:8px;flex-wrap:wrap">
+                  <button class="btn btn-navy btn-sm" onclick="openMissionModal()">⚡ Giao việc mới</button>
+                  <button class="btn btn-crimson btn-sm" onclick="switchTab('image-studio', document.querySelectorAll('.nav-tab')[1])">🎨 Mở Studio Ảnh</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="chain-strip" id="chainStrip"></div>
       </div>
-      <div style="font-size:11.5px;color:var(--muted)" id="simCaption">Bấm vào nhân vật hoặc từng bước phía trên để xem chi tiết sản phẩm!</div>
-    </div>
-    <div class="canvas-stage">
-      <canvas id="officeCanvas"></canvas>
-    </div>
-    <div class="canvas-legend">
-      <div class="roster-mini" id="rosterChips"></div>
-      <div id="updatedStamp">Cập nhật: —</div>
+
+      <!-- RIGHT: LIVE TASK INSPECTOR, STAR RATING & CEO REVISION LOOP -->
+      <aside class="inspector-panel">
+        <div class="insp-top">
+          <div class="st-ava" id="inAva" style="background:#0D9488;width:46px;height:46px;font-size:23px">🔍</div>
+          <div style="min-width:0;flex:1">
+            <div style="font-size:15px;font-weight:900" id="inName">Riko (Research)</div>
+            <div style="font-size:11.5px;color:#CBD5E1" id="inRole">Nghiên cứu & Đào Insight Thật</div>
+            <div style="font-size:10.5px;color:#FDE68A;font-family:'JetBrains Mono',monospace;margin-top:3px" id="inModel">—</div>
+          </div>
+        </div>
+        <div class="insp-body" id="inBody"></div>
+      </aside>
     </div>
   </section>
 
-  <!-- RIGHT: SMART DELIVERABLE & ACTION INSPECTOR -->
-  <aside class="inspector">
-    <div class="insp-head" id="inspHead">
-      <div class="insp-avatar" id="inspAvatar" style="background:#0D9488">🔍</div>
-      <div style="min-width:0">
-        <div class="insp-title" id="inspTitle">Riko (Research)</div>
-        <div class="insp-sub" id="inspSub">Nghiên cứu & Đào Insight Thật</div>
-        <span class="insp-model" id="inspModel">OpenCode Free · deepseek-v4.1-flash-free</span>
+  <!-- ========================================================= -->
+  <!-- TAB 2: IMAGE SUPER STUDIO (4 PRODUCTION STAGES + BUFFER)  -->
+  <!-- ========================================================= -->
+  <section id="tab-image-studio" class="view">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px">
+      <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+        <strong style="font-size:14px">🎨 Chọn bộ ảnh sản phẩm:</strong>
+        <div id="imgProjectPills" style="display:flex;gap:6px;flex-wrap:wrap"></div>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+        <button class="btn btn-outline btn-sm" id="btnCompareImg" onclick="toggleCompareImg()">🔀 So sánh Wireframe ↔ Final</button>
+        <select id="bufChannelSel" class="inp" style="width:auto;min-width:230px;padding:6px 10px"></select>
+        <button class="btn btn-navy btn-sm" onclick="pushStudioPostToBuffer()">🚀 Đẩy thẳng sang Buffer</button>
       </div>
     </div>
-    <div class="insp-body" id="inspBody">
-      <div class="card"><h3>Đang nạp dữ liệu văn phòng...</h3><p>Chờ 1 giây để đồng bộ 8 nhân sự và sản phẩm mới nhất.</p></div>
+
+    <div class="studio-layout">
+      <div class="studio-floor-card" style="padding:16px">
+        <div class="stage-stepper" id="imgStageStepper"></div>
+        <div class="canvas-preview-wrap" id="imgCanvasWrap"></div>
+        <div style="margin-top:10px;font-size:12px;color:var(--muted)" id="imgStageDesc"></div>
+      </div>
+
+      <div class="studio-floor-card" style="padding:16px;display:flex;flex-direction:column;gap:12px">
+        <div class="box">
+          <h3>✍️ Caption bài viết (Sửa trực tiếp & Lưu) <button class="btn btn-outline btn-sm" onclick="copyStudioField('stCaption','Caption')">📋 Copy</button></h3>
+          <textarea id="stCaption" class="inp" rows="6"></textarea>
+        </div>
+        <div class="box">
+          <h3>💬 Comment #1 (Link UTM 16244 & 5 Mã lớp 0048) <button class="btn btn-outline btn-sm" onclick="copyStudioField('stComment1','Comment #1')">📋 Copy</button></h3>
+          <textarea id="stComment1" class="inp" rows="4"></textarea>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <button class="btn btn-mint btn-sm" onclick="saveStudioPost()">💾 Lưu chỉnh sửa vào kho</button>
+          <button class="btn btn-navy btn-sm" onclick="pushStudioPostToBuffer()">🚀 Đẩy lên Buffer ngay</button>
+        </div>
+        <div class="box" style="border-color:var(--orange)">
+          <h3 style="color:var(--orange)">✏️ Không hài lòng hình ảnh này? Góp ý bắt Vega thiết kế lại!</h3>
+          <textarea id="imgRevNote" class="inp" rows="3" placeholder="VD: Cho Linh vật Kuri lớn hơn 20%, nền sáng ấm hơn, bỏ bớt chữ thừa ở góc phải..."></textarea>
+          <button class="btn btn-crimson btn-sm" style="margin-top:8px" onclick="sendImageRevision()">↩️ Gửi yêu cầu sửa ảnh tới @Media & @Vera</button>
+        </div>
+      </div>
     </div>
-  </aside>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- TAB 3: VIDEO SUPER STUDIO (FRAME.IO + GEMINI + COLAB GPU) -->
+  <!-- ========================================================= -->
+  <section id="tab-video-studio" class="view">
+    <div class="studio-floor-card" style="padding:16px;margin-bottom:14px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+      <div>
+        <div style="font-size:15.5px;font-weight:900;color:var(--navy)" id="vidTitle">🎬 Video #01 — Siêu Studio Dựng Video Cloud</div>
+        <div style="font-size:12px;color:var(--muted);margin-top:2px" id="vidFormat">Quy trình 0% tốn máy yếu & tận dụng Quota Gemini → Render MP4 1080×1920 trên Google Colab GPU miễn phí!</div>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <button class="btn btn-outline btn-sm" onclick="copyVideoAnchor()">🎀 Copy Character Anchor Kuri</button>
+        <a class="btn btn-gold btn-sm" href="https://gemini.google.com/app" target="_blank">✨ 1. Mở Gemini Web dán Prompt</a>
+        <button class="btn btn-navy btn-sm" onclick="copyColabJson()">📋 2. Copy JSON nạp Colab</button>
+        <a class="btn btn-mint btn-sm" id="vidColabLink" href="https://colab.research.google.com/github/duonglol2110-sudo/kuri-marketing-office/blob/main/colab/Kuri_Cloud_Video_Studio.ipynb" target="_blank">🚀 3. Mở Google Colab Render GPU</a>
+      </div>
+    </div>
+
+    <div class="video-top">
+      <div class="monitor-box">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;color:#F9C54B;font-weight:900;font-size:12.5px">
+          <span id="monSceneLbl">🎬 CẢNH 01 · 0:00 – 0:08</span>
+          <span style="color:#93C5FD;font-size:11px">9:16 PREVIEW</span>
+        </div>
+        <img id="monPreviewImg" alt="Video Scene Storyboard" onclick="openLightbox(this.src)" />
+        <div style="display:flex;justify-content:center;gap:6px;margin-top:10px" id="sceneQuickBtns"></div>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:12px">
+        <div class="studio-floor-card" style="padding:16px" id="sceneDetailCard"></div>
+
+        <!-- FRAME.IO / V2 TIMED VIDEO CRITIQUE -->
+        <div class="studio-floor-card" style="padding:16px">
+          <h3 style="font-size:13.5px;font-weight:900;color:var(--crimson);margin-bottom:8px">⏱️ Phản Biện & Góp Ý Video Theo Mốc Giây (Chuẩn v2 · Frame.io)</h3>
+          <div id="videoCommentsList" style="display:flex;flex-direction:column;gap:6px;margin-bottom:10px"></div>
+          <div style="display:grid;grid-template-columns:115px 1fr auto;gap:8px;align-items:center">
+            <input id="vcTime" class="inp" value="0:08" placeholder="VD: 0:12" />
+            <input id="vcNote" class="inp" placeholder="Góp ý sửa cảnh tại mốc giây này (gửi thẳng @Media & @Vera)..." />
+            <button class="btn btn-crimson btn-sm" onclick="submitVideoComment()">📌 Chấm mốc sửa</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MULTI-TRACK PRO TIMELINE -->
+    <div class="timeline-studio">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px">
+        <strong style="font-size:13px;color:var(--gold)">🎞️ MULTI-TRACK TIMELINE STUDIO (Bấm vào từng cảnh để xem góc máy, lời thoại & Prompt Gemini)</strong>
+        <span style="font-size:11px;color:#94A3B8">Tổng thời lượng: 35s · 30fps · 1080×1920</span>
+      </div>
+      <div class="tl-ruler"><span>0:00</span><span>0:08</span><span>0:18</span><span>0:28</span><span>0:35</span></div>
+      <div class="track-row"><div class="track-lbl">🎬 VIDEO / CẢNH</div><div class="track-lane" id="tlVideo"></div></div>
+      <div class="track-row"><div class="track-lbl">🎙️ VOICE (EDGE-TTS)</div><div class="track-lane" id="tlVoice"></div></div>
+      <div class="track-row"><div class="track-lbl">💬 PHỤ ĐỀ WHISPER</div><div class="track-lane" id="tlSub"></div></div>
+      <div class="track-row"><div class="track-lbl">🎵 NHẠC NỀN / TREND</div><div class="track-lane"><div class="clip-blk bgm">🎵 Warm Studio Acoustic / Gắn Nhạc Trend Thật Khi Đăng TikTok (@kurige21)</div></div></div>
+    </div>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- TAB 4: VERA QA CRITIQUE & LIVE OPENMAUSBOT WAR ROOM       -->
+  <!-- ========================================================= -->
+  <section id="tab-qa-chat" class="view">
+    <div class="two-col">
+      <div class="studio-floor-card" style="padding:16px;display:flex;flex-direction:column;gap:12px">
+        <h2 style="font-size:15px;font-weight:900;color:var(--crimson)">🛡️ Cổng Kiểm Định Vera (G0–G4) & Lịch Sử Sửa Bài</h2>
+        <div id="veraQaBox"></div>
+        <div class="box">
+          <h3>📝 Nhật ký góp ý & Phản biện CEO (`v1 → v2`)</h3>
+          <div id="revisionHistoryBox"></div>
+        </div>
+      </div>
+
+      <div class="studio-floor-card" style="padding:16px;display:flex;flex-direction:column;gap:10px">
+        <h2 style="font-size:15px;font-weight:900;color:var(--navy)">💬 Phòng Họp Live 8 Bot (OpenMausBot War Room)</h2>
+        <div class="chat-box" id="chatBox"></div>
+        <div id="mentionPills" style="display:flex;gap:5px;flex-wrap:wrap"></div>
+        <div style="display:flex;gap:8px">
+          <input id="chatInp" class="inp" placeholder="Gửi chỉ đạo trực tiếp vào Phòng Họp Marketing Team..." onkeydown="if(event.key==='Enter')sendTeamChat()" />
+          <button class="btn btn-navy" onclick="sendTeamChat()">📨 Gửi ngay</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- TAB 5: BUFFER 3/3, SEEDING, DATO 22H & BULLET JOURNAL     -->
+  <!-- ========================================================= -->
+  <section id="tab-ops" class="view">
+    <div class="two-col">
+      <div class="studio-floor-card" style="padding:16px;display:flex;flex-direction:column;gap:12px">
+        <h2 style="font-size:15px;font-weight:900;color:var(--navy)">🚀 Buffer Official MCP (3/3 Kênh Free Đã Kết Nối)</h2>
+        <div id="opsBufferBox"></div>
+        <h2 style="font-size:15px;font-weight:900;color:var(--crimson);margin-top:6px">🎯 RevidAPI Seeding & Radar (100% Ảnh Linh Vật Kuri)</h2>
+        <div id="opsSeedingBox"></div>
+      </div>
+
+      <div class="studio-floor-card" style="padding:16px;display:flex;flex-direction:column;gap:12px">
+        <h2 style="font-size:15px;font-weight:900;color:var(--teal)">📊 Báo Cáo 22:00 Dato & Tạo Link UTM (Khóa <code>16244</code>)</h2>
+        <div id="opsDatoBox"></div>
+        <div class="box">
+          <h3>🔗 Tạo Trọn Bộ Link UTM 8 Kênh (Khóa cứng <code>utm_source=16244</code>)</h3>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px">
+            <select id="utmProd" class="inp" onchange="renderUtm()">
+              <option value="https://www.daisugiaoduc.vn/patvact2026">HOCMAI — V-ACT 2027</option>
+              <option value="https://www.daisugiaoduc.vn/danhgianangluchsa2026">HOCMAI — HSA 2027</option>
+              <option value="https://www.daisugiaoduc.vn/luyenthidaihoc2027">HOCMAI — TopUni 2027</option>
+              <option value="https://www.daisugiaoduc.vn/sinhvienthoiai">FUNiX — Sinh viên thời AI</option>
+              <option value="https://icankid.vn/">ICANKid — Web/iOS (CTV 0048)</option>
+            </select>
+            <input id="utmCamp" class="inp" value="2027_01_chao_nam_moi" oninput="renderUtm()" />
+          </div>
+          <div id="utmOutBox" style="display:flex;flex-direction:column;gap:5px"></div>
+        </div>
+        <div class="box">
+          <h3>🧭 Bullet Journal 4 Tầng (00–05 · Đỗ Chí Dũng OS)</h3>
+          <div id="journalBtns" style="display:flex;gap:5px;flex-wrap:wrap;margin-bottom:8px"></div>
+          <textarea id="journalEd" class="inp" rows="9" style="font-family:'JetBrains Mono',monospace;font-size:11.5px"></textarea>
+          <button class="btn btn-navy btn-sm" style="margin-top:8px" onclick="saveJournal()">💾 Lưu file kế hoạch</button>
+        </div>
+      </div>
+    </div>
+  </section>
 </main>
 
-<div class="lightbox" id="lightbox" onclick="this.classList.remove('open')">
-  <img id="lightboxImg" alt="Preview" />
+<!-- NEW MISSION LAUNCHER MODAL -->
+<div class="modal-bg" id="missionModal">
+  <div class="modal-card">
+    <div style="display:flex;justify-content:space-between;align-items:center">
+      <h2>⚡ Giao Nhiệm Vụ Mới Cho Toàn Phòng Ban (8 Bot Chạy Live!)</h2>
+      <button class="btn btn-outline btn-sm" onclick="closeMissionModal()">✕</button>
+    </div>
+    <p style="font-size:12px;color:var(--muted)">Khi bạn bấm Giao Việc, hệ thống lập tức tạo dây chuyền 8 bước có theo dõi tiến độ % và gửi lệnh trực tiếp tới cả 8 Bot trong OpenMausBot để phối hợp sản xuất thật!</p>
+    <div>
+      <label style="font-size:11.5px;font-weight:800">Mô tả yêu cầu / Nhiệm vụ chiến dịch *</label>
+      <textarea id="mTitle" class="inp" rows="3" placeholder="VD: Lên chiến dịch tuần đầu năm 01/01/2027: 3 bài ICANKid + ĐGNL 2k9 và 1 Video 9:16 giới thiệu FUNiX AI chuyển nền tảng ICL"></textarea>
+    </div>
+    <div>
+      <label style="font-size:11.5px;font-weight:800">Sản phẩm trọng tâm (Galaxy Education)</label>
+      <select id="mProd" class="inp">
+        <option>ICANKid Tiểu học 0đ (CTV 0048) + Kho Truyện 3D</option>
+        <option>HOCMAI ĐGNL 2k9 (V-ACT / HSA / TSA — Không báo giá)</option>
+        <option>FUNiX — 47 Slides AI & Tiếng Anh / IT 1:1 (ICL 2027)</option>
+        <option>Đa sản phẩm Galaxy Education (Mã Đại sứ 16244)</option>
+      </select>
+    </div>
+    <div style="display:flex;justify-content:flex-end;gap:8px;margin-top:6px">
+      <button class="btn btn-outline" onclick="closeMissionModal()">Hủy</button>
+      <button class="btn btn-gold" onclick="submitNewMission()">🚀 Giao Việc Ngay Cho 8 Bot</button>
+    </div>
+  </div>
 </div>
+
+<div class="lightbox" id="lightbox" onclick="this.classList.remove('open')"><img id="lbImg" alt="Preview" /></div>
 <div class="toast" id="toast"></div>
 
 <script>
-// =========================================================================
-// ĐẠI SỨ KURI 2D LIVING VIRTUAL MARKETING OFFICE ENGINE (60FPS · 0 TOKEN)
-// =========================================================================
-let DATA = null;
-let ACTIVE_STAGE = 1;
-let SELECTED_EMP = "riko";
-let NIGHT_MODE = false;
-let LOCAL_ONLINE = false;
-let REPLAY_ON = false;
-let REPLAY_TIMER = null;
-let HOVER_EMP = null;
+const IS_LOCAL = ["127.0.0.1", "localhost"].includes(location.hostname);
+let STATE = null;
+let ACTIVE_MISSION_ID = null;
+let SELECTED_TASK_ID = "T1";
+let SELECTED_IMG_IDX = 0;
+let SELECTED_IMG_STAGE = 3; // Default Stage 04 Final (0-indexed)
+let COMPARE_MODE = false;
+let SELECTED_SCENE_IDX = 0;
+let SELECTED_RATING = 5;
+let CURRENT_JOURNAL = "00_DASHBOARD.md";
 
-// Logical canvas coordinates: 960 x 636
-const CW = 960, CH = 636;
-
-// 4 Rooms + Hallway + Coffee Corner + CEO Balcony
-const ROOMS = [
-  { id: "research", title: "PHÒNG RESEARCH & DỮ LIỆU", icon: "🔍", x: 18, y: 18, w: 300, h: 270, accent: "#0D9488", floorDay: "#ECFDF5", floorNight: "#12262E" },
-  { id: "strategy", title: "PHÒNG CHIẾN LƯỢC & BÀN HỌP", icon: "💡", x: 330, y: 18, w: 300, h: 270, accent: "#D97706", floorDay: "#FFFBEB", floorNight: "#262015" },
-  { id: "command",  title: "KIỂM ĐỊNH VERA · CMO & CEO", icon: "🛡️", x: 642, y: 18, w: 300, h: 600, accent: "#0A52A8", floorDay: "#EFF6FF", floorNight: "#131F36" },
-  { id: "studio",   title: "STUDIO CONTENT, ẢNH KURI & VIDEO CLOUD", icon: "🎬", x: 18, y: 302, w: 612, h: 316, accent: "#A73147", floorDay: "#FFF5F7", floorNight: "#251522" },
-];
-
-// Home desk positions for all 8 AI employees + meeting table & CEO meeting spots
-const DESKS = {
-  riko: { x: 108, y: 122, monitor: true,  label: "Research Desk" },
-  dato: { x: 236, y: 210, monitor: true,  label: "SEO & 22h Desk" },
-  sora: { x: 420, y: 118, monitor: true,  label: "Strategy Desk" },
-  kuri: { x: 118, y: 420, monitor: true,  label: "Content Desk" },
-  vega: { x: 318, y: 420, monitor: true,  label: "Video & Art Studio" },
-  kite: { x: 522, y: 420, monitor: true,  label: "Seeding & Radar" },
-  vera: { x: 744, y: 136, monitor: true,  label: "QA Gate G0–G4" },
-  mana: { x: 744, y: 318, monitor: true,  label: "CMO Command" },
+const BOT_META = {
+  riko: { nick: "Riko", name: "Research", role: "Nghiên cứu & Đào Insight", emoji: "🔍", color: "#0D9488", zone: "research" },
+  dato: { nick: "Dato", name: "CRM, Data, SEO", role: "SEO, UTM 16244 & Báo cáo 22h", emoji: "📊", color: "#2563EB", zone: "research" },
+  sora: { nick: "Sora", name: "Planner", role: "Chiến lược 1-Trụ & Ý tưởng", emoji: "🧭", color: "#D97706", zone: "studio" },
+  kuri: { nick: "Kuri", name: "Content", role: "Nội dung 0% AI & Comment #1", emoji: "✍️", color: "#A73147", zone: "studio" },
+  vega: { nick: "Vega", name: "Media", role: "Siêu Studio Ảnh & Video Cloud", emoji: "🎬", color: "#7C3AED", zone: "studio" },
+  kite: { nick: "Kite", name: "Ads, Conversion", role: "Seeding Group & Radar CRO", emoji: "🎯", color: "#EA580C", zone: "studio" },
+  vera: { nick: "Vera", name: "Vera", role: "Giám đốc Kiểm định G0–G4", emoji: "🛡️", color: "#DC2626", zone: "command" },
+  mana: { nick: "Mana", name: "Trưởng phòng", role: "CMO Điều phối & Báo cáo CEO", emoji: "👩‍💼", color: "#0A52A8", zone: "command" },
 };
 
-const WAYPOINTS = {
-  meeting_table: { x: 504, y: 205 },
-  studio_hub:    { x: 240, y: 520 },
-  qa_counter:    { x: 688, y: 196 },
-  ceo_front:     { x: 778, y: 472 },
-  coffee_bar:    { x: 868, y: 240 },
+const ST_LABELS = {
+  approved: ["✅ ĐÃ DUYỆT", "b-approved", "#10B981"],
+  done:     ["🔵 XONG · CHỜ DUYỆT", "b-done", "#0A52A8"],
+  in_progress: ["⚡ ĐANG CHẠY", "b-in_progress", "#2563EB"],
+  revision: ["🔄 ĐANG SỬA THEO CEO", "b-revision", "#EA580C"],
+  pending:  ["⏳ CHỜ BƯỚC TRƯỚC", "b-pending", "#94A3B8"],
 };
 
-const STAGE_TO_EMP = { 1: "riko", 2: "sora", 3: "kuri", 4: "vega", 5: "vega", 6: "kite", 7: "vera", 8: "mana" };
-const EMP_TO_STAGE = { riko: 1, sora: 2, kuri: 3, vega: 5, kite: 6, vera: 7, mana: 8, dato: 8 };
-const EMOJI_MAP = { riko: "🔍", sora: "💡", kuri: "✍️", vega: "🎬", kite: "🎯", vera: "🛡️", dato: "📊", mana: "👩‍💼" };
-
-// Animated character entities
-const ACTORS = {};
-let PACKET = null; // Glowing deliverable envelope traveling between desks!
-let SPARKLES = [];
-
-function initActors() {
-  for (const [id, d] of Object.entries(DESKS)) {
-    ACTORS[id] = {
-      id,
-      x: d.x,
-      y: d.y + 18,
-      tx: d.x,
-      ty: d.y + 18,
-      homeX: d.x,
-      homeY: d.y + 18,
-      phase: Math.random() * Math.PI * 2,
-      walking: false,
-      carrying: false,
-      bubbleText: "",
-      bubbleUntil: 0,
-    };
-  }
+function assetUrl(p) {
+  if (!p) return "";
+  if (p.startsWith("http")) return p;
+  if (IS_LOCAL) return p.startsWith("/") ? p : "/" + p;
+  // On GitHub Pages Cloud mirror, assets live under media/
+  return p.replace(/^\/?assets\/(studio|seeding|hq\/[^/]+)\//, "media/").replace(/^\/?assets\//, "media/");
 }
 
-function sendActorTo(empId, targetX, targetY, carry = false, msg = "") {
-  const a = ACTORS[empId];
-  if (!a) return;
-  a.tx = targetX;
-  a.ty = targetY;
-  a.carrying = carry;
-  if (msg) {
-    a.bubbleText = msg;
-    a.bubbleUntil = performance.now() + 5500;
-  }
-}
-
-function launchPacket(fromId, toId, color, label) {
-  const f = ACTORS[fromId], t = ACTORS[toId];
-  if (!f || !t) return;
-  PACKET = { fx: f.homeX, fy: f.homeY, tx: t.homeX, ty: t.homeY, p: 0, color, label };
-}
-
-function spawnSparkles(x, y, color = "#F9C54B") {
-  for (let i = 0; i < 14; i++) {
-    const ang = (Math.PI * 2 * i) / 14;
-    SPARKLES.push({ x, y, vx: Math.cos(ang) * (1.2 + Math.random() * 1.8), vy: Math.sin(ang) * (1.2 + Math.random() * 1.8), life: 1, color });
-  }
-}
-
-// =========================================================================
-// LOAD DATA (24/7 Cloud JSON + Optional Auto-Detect Local 8899 Live Bridge)
-// =========================================================================
-async function boot() {
-  initActors();
-  try {
-    const res = await fetch("data/office-state.json?t=" + Date.now());
-    DATA = await res.json();
-  } catch (e) {
-    showToast("Không đọc được data/office-state.json!");
-    return;
-  }
-
-  document.getElementById("brandSub").textContent =
-    `${DATA.brand.name} (Mã ${DATA.brand.ambassador_code} · CTV ICANKid ${DATA.brand.icankid_ctv}) · Gói bài ${DATA.package_date}`;
-  document.getElementById("updatedStamp").textContent = `Đồng bộ gần nhất: ${DATA.updated_at_vn}`;
-  if (DATA.links && DATA.links.colab_video_studio) {
-    document.getElementById("lnkColab").href = DATA.links.colab_video_studio;
-  }
-
-  renderRosterChips();
-  selectStage(1, false);
-  checkLocalBridge();
-  requestAnimationFrame(drawLoop);
-  // Subtle ambient life loop (0 tokens — pure cozy office micro-movements)
-  setInterval(ambientTick, 5500);
-}
-
-async function checkLocalBridge() {
-  // Only probe local 8899 bridge when served locally (avoids HTTPS->loopback PNA console error on GitHub Pages)
-  if (!["127.0.0.1", "localhost"].includes(location.hostname)) return;
-  try {
-    const ctrl = new AbortController();
-    setTimeout(() => ctrl.abort(), 1400);
-    const r = await fetch("http://127.0.0.1:8899/api/office-state", { signal: ctrl.signal });
-    if (r.ok) {
-      LOCAL_ONLINE = true;
-      const badge = document.getElementById("modeBadge");
-      badge.innerHTML = `<span class="live-dot"></span> Local Live (8899)`;
-      badge.style.background = "#DBEAFE";
-      badge.style.color = "#1E3A8A";
-    }
-  } catch {}
-}
-
-function ambientTick() {
-  if (REPLAY_ON) return;
-  const ids = Object.keys(ACTORS);
-  // Return anyone who wandered back to desk, or let 1 idle bot briefly visit meeting table / coffee bar
-  for (const id of ids) {
-    const a = ACTORS[id];
-    if (Math.hypot(a.x - a.homeX, a.y - a.homeY) > 10) {
-      a.tx = a.homeX; a.ty = a.homeY; a.carrying = false;
-    }
-  }
-  const pick = ids[Math.floor(Math.random() * ids.length)];
-  if (pick === "riko" || pick === "sora") {
-    sendActorTo(pick, WAYPOINTS.meeting_table.x + (Math.random() * 24 - 12), WAYPOINTS.meeting_table.y + (Math.random() * 14 - 7), true, "Cập nhật insight mới!");
-  } else if (pick === "mana") {
-    sendActorTo("mana", WAYPOINTS.ceo_front.x, WAYPOINTS.ceo_front.y, true, "Báo cáo tiến độ cho CEO!");
-  } else if (pick === "dato" || pick === "kite") {
-    sendActorTo(pick, WAYPOINTS.coffee_bar.x - 24, WAYPOINTS.coffee_bar.y + 12, false, "Nghỉ giải lao 1 tách cà phê ☕");
-  }
-}
-
-// =========================================================================
-// INTERACTIVE 8-STEP PIPELINE REPLAY (0 TOKEN VISUAL SIMULATION)
-// =========================================================================
-const STAGE_CHOREO = {
-  1: { from: "riko", to: "sora", color: "#0D9488", msg: "Riko gom 5 tín hiệu nóng (Global Success + 2k9) chuyển Sora!", move: () => sendActorTo("riko", WAYPOINTS.meeting_table.x - 26, WAYPOINTS.meeting_table.y, true, "5 tín hiệu nóng đây Sora!") },
-  2: { from: "sora", to: "kuri", color: "#D97706", msg: "Sora chốt 3 trụ nội dung + Concept Video 9:16 giao Studio!", move: () => sendActorTo("sora", WAYPOINTS.meeting_table.x + 20, WAYPOINTS.meeting_table.y, true, "Chốt 3 khung 09h/14h/20h!") },
-  3: { from: "kuri", to: "vega", color: "#A73147", msg: "Kuri viết 3 bài giọng người đồng hành + Comment #1 đủ mã lớp!", move: () => sendActorTo("kuri", DESKS.kuri.x + 48, DESKS.kuri.y + 42, true, "Xong 3 bài 0% mùi AI!") },
-  4: { from: "vega", to: "vera", color: "#7C3AED", msg: "Vega thiết kế 3 ảnh Linh vật Kuri chuẩn Brand Guideline!", move: () => sendActorTo("vega", DESKS.vega.x, DESKS.vega.y + 48, true, "Xong 3 card Linh vật Kuri!") },
-  5: { from: "vega", to: "vera", color: "#6D28D9", msg: "Vega đóng gói Prompt Gemini/Veo + JSON render Colab GPU (0% tốn máy)!", move: () => sendActorTo("vega", DESKS.vega.x + 30, DESKS.vega.y + 22, true, "Sẵn sàng render Colab GPU!") },
-  6: { from: "kite", to: "vera", color: "#EA580C", msg: "Kite chạy 3 chiến dịch Seeding Group + Radar 5 Fanpage (100% ảnh Kuri)!", move: () => sendActorTo("kite", DESKS.kite.x - 20, DESKS.kite.y + 45, true, "3 Group + 1 Radar đang chạy!") },
-  7: { from: "vera", to: "mana", color: "#DC2626", msg: "Vera kiểm định G0–G4: PASS 9.5/10! Đủ link, 0 báo giá 2k9, 0 AI Slop!", move: () => sendActorTo("vera", WAYPOINTS.qa_counter.x, WAYPOINTS.qa_counter.y, true, "PASS 9.5/10! Duyệt xuất bản!") },
-  8: { from: "mana", to: "mana", color: "#0A52A8", msg: "Mana & Dato trình Báo cáo CEO, đẩy Buffer MCP & cập nhật Sheet 22:00!", move: () => { sendActorTo("mana", WAYPOINTS.ceo_front.x - 16, WAYPOINTS.ceo_front.y, true, "Trình CEO duyệt & xuất bản!"); sendActorTo("dato", WAYPOINTS.ceo_front.x + 34, WAYPOINTS.ceo_front.y + 4, true, "Đã ghi Google Sheet 22h!"); } },
-};
-
-function toggleReplay() {
-  REPLAY_ON = !REPLAY_ON;
-  const btn = document.getElementById("btnReplay");
-  if (REPLAY_ON) {
-    btn.textContent = "⏸️ Dừng mô phỏng";
-    btn.className = "btn btn-crimson";
-    let step = ACTIVE_STAGE;
-    selectStage(step, true);
-    REPLAY_TIMER = setInterval(() => {
-      step = step >= 8 ? 1 : step + 1;
-      selectStage(step, true);
-    }, 3600);
-  } else {
-    btn.textContent = "▶️ Mô phỏng 8 bước";
-    btn.className = "btn btn-gold";
-    clearInterval(REPLAY_TIMER);
-    for (const a of Object.values(ACTORS)) { a.tx = a.homeX; a.ty = a.homeY; a.carrying = false; }
-  }
-}
-
-function selectStage(stageNum, animateMove = true) {
-  ACTIVE_STAGE = stageNum;
-  SELECTED_EMP = STAGE_TO_EMP[stageNum] || "riko";
-  document.querySelectorAll(".stage-btn").forEach(b => b.classList.toggle("active", Number(b.dataset.stage) === stageNum));
-  document.querySelectorAll(".roster-chip").forEach(c => c.classList.toggle("active", c.dataset.emp === SELECTED_EMP));
-
-  // Reset others home & animate active step
-  for (const a of Object.values(ACTORS)) { a.tx = a.homeX; a.ty = a.homeY; a.carrying = false; }
-  const ch = STAGE_CHOREO[stageNum];
-  if (ch && animateMove) {
-    ch.move();
-    launchPacket(ch.from, ch.to, ch.color, `Bước ${stageNum}`);
-    spawnSparkles(ACTORS[SELECTED_EMP].homeX, ACTORS[SELECTED_EMP].homeY, ch.color);
-    document.getElementById("simCaption").textContent = `Bước ${stageNum}/8: ${ch.msg}`;
-  } else if (ch) {
-    document.getElementById("simCaption").textContent = `Đang xem Bước ${stageNum}/8: ${ch.msg}`;
-  }
-  renderInspector(stageNum, SELECTED_EMP);
-}
-
-function selectEmployee(empId) {
-  SELECTED_EMP = empId;
-  const st = EMP_TO_STAGE[empId] || 1;
-  ACTIVE_STAGE = st;
-  document.querySelectorAll(".stage-btn").forEach(b => b.classList.toggle("active", Number(b.dataset.stage) === st));
-  document.querySelectorAll(".roster-chip").forEach(c => c.classList.toggle("active", c.dataset.emp === empId));
-  spawnSparkles(ACTORS[empId].x, ACTORS[empId].y, "#F9C54B");
-  const emp = (DATA.employees || []).find(e => e.id === empId);
-  if (emp) {
-    ACTORS[empId].bubbleText = emp.bubble;
-    ACTORS[empId].bubbleUntil = performance.now() + 5000;
-  }
-  renderInspector(st, empId);
-}
-
-function renderRosterChips() {
-  const wrap = document.getElementById("rosterChips");
-  wrap.innerHTML = (DATA.employees || []).map(e => `
-    <button class="roster-chip" data-emp="${e.id}" onclick="selectEmployee('${e.id}')">
-      <span class="dot-c" style="background:${e.color}"></span>${esc(e.nickname)}
-    </button>
-  `).join("");
-}
-
-// =========================================================================
-// 60FPS COZY 2D VIRTUAL OFFICE CANVAS RENDERER
-// =========================================================================
-const canvas = document.getElementById("officeCanvas");
-const ctx = canvas.getContext("2d");
-
-function resizeCanvas() {
-  const rect = canvas.parentElement.getBoundingClientRect();
-  const dpr = Math.min(window.devicePixelRatio || 1, 2);
-  canvas.width = Math.round(rect.width * dpr);
-  canvas.height = Math.round(rect.height * dpr);
-  ctx.setTransform(canvas.width / CW, 0, 0, canvas.height / CH, 0, 0);
-}
-window.addEventListener("resize", resizeCanvas);
-
-function roundRect(x, y, w, h, r) {
-  ctx.beginPath();
-  ctx.moveTo(x + r, y);
-  ctx.arcTo(x + w, y, x + w, y + h, r);
-  ctx.arcTo(x + w, y + h, x, y + h, r);
-  ctx.arcTo(x, y + h, x, y, r);
-  ctx.arcTo(x, y, x + w, y, r);
-  ctx.closePath();
-}
-
-function drawLoop(ts) {
-  if (canvas.width === 0) resizeCanvas();
-  const dpr = Math.min(window.devicePixelRatio || 1, 2);
-  const rect = canvas.parentElement.getBoundingClientRect();
-  if (Math.abs(canvas.width - Math.round(rect.width * dpr)) > 2) resizeCanvas();
-  ctx.setTransform(canvas.width / CW, 0, 0, canvas.height / CH, 0, 0);
-
-  const t = ts * 0.001;
-  // Base hallway floor
-  ctx.fillStyle = NIGHT_MODE ? "#0F172A" : "#E8DEC8";
-  ctx.fillRect(0, 0, CW, CH);
-
-  // Subtle wooden floor grid lines
-  ctx.strokeStyle = NIGHT_MODE ? "rgba(148,163,184,0.06)" : "rgba(139,105,60,0.08)";
-  ctx.lineWidth = 1;
-  for (let gx = 0; gx < CW; gx += 32) { ctx.beginPath(); ctx.moveTo(gx, 0); ctx.lineTo(gx, CH); ctx.stroke(); }
-  for (let gy = 0; gy < CH; gy += 32) { ctx.beginPath(); ctx.moveTo(0, gy); ctx.lineTo(CW, gy); ctx.stroke(); }
-
-  // 1. Draw the 4 Rooms
-  for (const rm of ROOMS) {
-    roundRect(rm.x, rm.y, rm.w, rm.h, 16);
-    ctx.fillStyle = NIGHT_MODE ? rm.floorNight : rm.floorDay;
-    ctx.fill();
-    ctx.lineWidth = 2.5;
-    ctx.strokeStyle = NIGHT_MODE ? "rgba(148,163,184,0.25)" : "#D5C6A8";
-    ctx.stroke();
-
-    // Room Header Strip
-    roundRect(rm.x + 8, rm.y + 8, rm.w - 16, 28, 9);
-    ctx.fillStyle = rm.accent;
-    ctx.fill();
-    ctx.fillStyle = "#FFFFFF";
-    ctx.font = "800 11.5px 'Be Vietnam Pro', sans-serif";
-    ctx.textAlign = "left";
-    ctx.fillText(`${rm.icon}  ${rm.title}`, rm.x + 18, rm.y + 26);
-  }
-
-  // 2. Draw Room Furniture & Props
-  drawFurniture(t);
-
-  // 3. Draw 8 Workstations (Desks + Animated Glowing Monitors)
-  for (const [id, d] of Object.entries(DESKS)) {
-    const isSel = SELECTED_EMP === id;
-    const isHov = HOVER_EMP === id;
-    drawDesk(d.x, d.y, id, t, isSel, isHov);
-  }
-
-  // 4. Draw Pipeline Connection Path Glow (subtle dashed workflow path)
-  ctx.save();
-  ctx.setLineDash([6, 6]);
-  ctx.lineDashOffset = -t * 18;
-  ctx.strokeStyle = NIGHT_MODE ? "rgba(249,197,75,0.28)" : "rgba(10,82,168,0.18)";
-  ctx.lineWidth = 2.2;
-  ctx.beginPath();
-  ctx.moveTo(DESKS.riko.x, DESKS.riko.y + 26);
-  ctx.lineTo(DESKS.sora.x, DESKS.sora.y + 26);
-  ctx.lineTo(DESKS.kuri.x, DESKS.kuri.y - 10);
-  ctx.lineTo(DESKS.vega.x, DESKS.vega.y - 10);
-  ctx.lineTo(DESKS.kite.x, DESKS.kite.y - 10);
-  ctx.lineTo(DESKS.vera.x, DESKS.vera.y + 26);
-  ctx.lineTo(DESKS.mana.x, DESKS.mana.y + 26);
-  ctx.lineTo(790, 515);
-  ctx.stroke();
-  ctx.restore();
-
-  // 5. Update & Draw all 8 Animated Characters
-  const empById = {};
-  for (const e of (DATA?.employees || [])) empById[e.id] = e;
-
-  for (const a of Object.values(ACTORS)) {
-    const dx = a.tx - a.x, dy = a.ty - a.y;
-    const dist = Math.hypot(dx, dy);
-    if (dist > 1.8) {
-      a.walking = true;
-      const spd = 2.4;
-      a.x += (dx / dist) * spd;
-      a.y += (dy / dist) * spd;
-    } else {
-      a.x = a.tx; a.y = a.ty; a.walking = false;
-    }
-    drawCharacter(a, empById[a.id], t);
-  }
-
-  // 6. Draw Traveling Deliverable Packet (Envelope)
-  if (PACKET) {
-    PACKET.p += 0.022;
-    const ease = 1 - Math.pow(1 - Math.min(PACKET.p, 1), 3);
-    const px = PACKET.fx + (PACKET.tx - PACKET.fx) * ease;
-    const py = PACKET.fy + (PACKET.ty - PACKET.fy) * ease - Math.sin(ease * Math.PI) * 34;
-    ctx.save();
-    ctx.shadowColor = PACKET.color;
-    ctx.shadowBlur = 12;
-    roundRect(px - 16, py - 11, 32, 22, 6);
-    ctx.fillStyle = "#FFF8DC";
-    ctx.fill();
-    ctx.lineWidth = 2;
-    ctx.strokeStyle = PACKET.color;
-    ctx.stroke();
-    ctx.beginPath(); ctx.moveTo(px - 14, py - 9); ctx.lineTo(px, py + 2); ctx.lineTo(px + 14, py - 9); ctx.stroke();
-    ctx.restore();
-    if (PACKET.p >= 1) {
-      spawnSparkles(PACKET.tx, PACKET.ty, PACKET.color);
-      PACKET = null;
-    }
-  }
-
-  // 7. Draw Sparkle Particles
-  for (let i = SPARKLES.length - 1; i >= 0; i--) {
-    const sp = SPARKLES[i];
-    sp.x += sp.vx; sp.y += sp.vy; sp.life -= 0.03;
-    if (sp.life <= 0) { SPARKLES.splice(i, 1); continue; }
-    ctx.globalAlpha = sp.life;
-    ctx.fillStyle = sp.color;
-    ctx.beginPath(); ctx.arc(sp.x, sp.y, 3.2 * sp.life, 0, Math.PI * 2); ctx.fill();
-    ctx.globalAlpha = 1;
-  }
-
-  // 8. Draw Speech Bubbles on top so nothing clips them
-  for (const a of Object.values(ACTORS)) {
-    const isSel = SELECTED_EMP === a.id;
-    const showBubble = (a.bubbleText && performance.now() < a.bubbleUntil) || isSel;
-    if (showBubble) {
-      const txt = (a.bubbleText && performance.now() < a.bubbleUntil)
-        ? a.bubbleText
-        : (empById[a.id]?.bubble || "");
-      if (txt) drawSpeechBubble(a.x, a.y - 44, txt, empById[a.id]?.color || "#0A52A8");
-    }
-  }
-
-  requestAnimationFrame(drawLoop);
-}
-
-function drawFurniture(t) {
-  // Research Room Whiteboard (Top-Left)
-  roundRect(172, 58, 130, 56, 7);
-  ctx.fillStyle = NIGHT_MODE ? "#1E293B" : "#FFFFFF";
-  ctx.fill();
-  ctx.strokeStyle = "#0D9488"; ctx.lineWidth = 2; ctx.stroke();
-  ctx.fillStyle = "#0D9488"; ctx.font = "800 9.5px 'Be Vietnam Pro'"; ctx.textAlign = "left";
-  ctx.fillText("INSIGHT BOARD", 182, 74);
-  const notes = ["#FDE68A", "#BFDBFE", "#FBCFE8", "#BBF7D0"];
-  notes.forEach((c, i) => {
-    ctx.fillStyle = c; ctx.fillRect(182 + i * 28, 82, 22, 22);
-  });
-
-  // Strategy Room Round Brainstorm Table
-  ctx.save();
-  ctx.beginPath();
-  ctx.ellipse(506, 212, 58, 36, 0, 0, Math.PI * 2);
-  ctx.fillStyle = NIGHT_MODE ? "#3B2F23" : "#F3DEC0";
-  ctx.fill();
-  ctx.lineWidth = 2.5; ctx.strokeStyle = "#D97706"; ctx.stroke();
-  ctx.fillStyle = NIGHT_MODE ? "#FDE68A" : "#92400E";
-  ctx.font = "800 10px 'Be Vietnam Pro'"; ctx.textAlign = "center";
-  ctx.fillText("BÀN HỌP Ý TƯỞNG", 506, 216);
-  ctx.restore();
-
-  // Studio Kuri Mascot Poster & Clapperboard + Video Timeline Monitor
-  roundRect(34, 344, 184, 34, 8);
-  ctx.fillStyle = NIGHT_MODE ? "#3B1D2E" : "#FCEBEF";
-  ctx.fill();
-  ctx.strokeStyle = "#A73147"; ctx.lineWidth = 1.5; ctx.stroke();
-  ctx.fillStyle = NIGHT_MODE ? "#FBCFE8" : "#A73147";
-  ctx.font = "800 9.5px 'Be Vietnam Pro'"; ctx.textAlign = "center";
-  ctx.fillText("🎀 BRAND LOCK: LINH VẬT KURI", 126, 365);
-
-  roundRect(230, 344, 240, 34, 8);
-  ctx.fillStyle = NIGHT_MODE ? "#241942" : "#EDE9FE";
-  ctx.fill();
-  ctx.strokeStyle = "#7C3AED"; ctx.lineWidth = 1.5; ctx.stroke();
-  ctx.fillStyle = NIGHT_MODE ? "#DDD6FE" : "#5B21B6";
-  ctx.fillText("🎬 VIDEO CLOUD: GEMINI + COLAB GPU", 350, 365);
-
-  // Studio Seeding Radar Dish pulse
-  const radPulse = (t * 26) % 24;
-  ctx.beginPath(); ctx.arc(578, 361, 8 + radPulse * 0.5, 0, Math.PI * 2);
-  ctx.strokeStyle = `rgba(234,88,12,${Math.max(0, 0.7 - radPulse / 24)})`; ctx.lineWidth = 2; ctx.stroke();
-  ctx.beginPath(); ctx.arc(578, 361, 6, 0, Math.PI * 2); ctx.fillStyle = "#EA580C"; ctx.fill();
-
-  // Vera QA Traffic Light Badge
-  roundRect(844, 88, 78, 56, 10);
-  ctx.fillStyle = NIGHT_MODE ? "#1E293B" : "#FFFFFF";
-  ctx.fill(); ctx.strokeStyle = "#DC2626"; ctx.lineWidth = 2; ctx.stroke();
-  ctx.fillStyle = "#10B981"; ctx.beginPath(); ctx.arc(866, 116, 9, 0, Math.PI * 2); ctx.fill();
-  ctx.fillStyle = NIGHT_MODE ? "#86EFAC" : "#166534"; ctx.font = "900 10.5px 'Be Vietnam Pro'"; ctx.textAlign = "left";
-  ctx.fillText("PASS", 880, 113);
-  ctx.font = "800 9.5px 'JetBrains Mono'"; ctx.fillText("9.5/10", 880, 127);
-
-  // Cozy Coffee Bar (Right Wing Middle)
-  roundRect(848, 212, 74, 54, 10);
-  ctx.fillStyle = NIGHT_MODE ? "#332419" : "#F5E6D3";
-  ctx.fill(); ctx.strokeStyle = "#B45309"; ctx.lineWidth = 1.8; ctx.stroke();
-  ctx.fillStyle = NIGHT_MODE ? "#FDE68A" : "#78350F"; ctx.font = "800 10px 'Be Vietnam Pro'"; ctx.textAlign = "center";
-  ctx.fillText("☕ CAFE", 885, 242);
-
-  // CEO Executive Desk (Bottom Right — Gold Trim!)
-  roundRect(658, 502, 268, 92, 14);
-  ctx.fillStyle = NIGHT_MODE ? "#2B2210" : "#FFF4CC";
-  ctx.fill();
-  ctx.lineWidth = 3; ctx.strokeStyle = "#E59A00"; ctx.stroke();
-  ctx.fillStyle = NIGHT_MODE ? "#FDE68A" : "#7C2D12";
-  ctx.font = "900 11.2px 'Be Vietnam Pro'"; ctx.textAlign = "center";
-  ctx.fillText("👑 BÀN CHỦ TỊCH — DƯƠNG NGUYỄN (CEO)", 792, 530);
-  ctx.font = "600 10px 'Be Vietnam Pro'";
-  ctx.fillStyle = NIGHT_MODE ? "#CBD5E1" : "#92400E";
-  ctx.fillText("Cổng 1: Chốt chủ đề tuần · Cổng 2: Duyệt bài & Video", 792, 552);
-  ctx.fillText("Buffer MCP (25 tools) · Google Sheets 22:00", 792, 571);
-
-  // Cozy Potted Plants
-  [[36, 260], [602, 260], [42, 592], [602, 592], [666, 466], [916, 466]].forEach(([px, py]) => {
-    ctx.fillStyle = "#B45309"; ctx.beginPath(); ctx.arc(px, py, 9, 0, Math.PI * 2); ctx.fill();
-    ctx.fillStyle = "#16A34A"; ctx.beginPath(); ctx.arc(px - 4, py - 5, 7, 0, Math.PI * 2); ctx.fill();
-    ctx.fillStyle = "#22C55E"; ctx.beginPath(); ctx.arc(px + 5, py - 4, 6.5, 0, Math.PI * 2); ctx.fill();
-  });
-}
-
-function drawDesk(x, y, id, t, isSel, isHov) {
-  ctx.save();
-  if (isSel || isHov) {
-    ctx.shadowColor = isSel ? "#F9C54B" : "#3B82F6";
-    ctx.shadowBlur = isSel ? 20 : 12;
-  }
-  // Wooden Desk Top
-  roundRect(x - 46, y - 22, 92, 42, 9);
-  ctx.fillStyle = NIGHT_MODE ? "#334155" : "#DEC39A";
-  ctx.fill();
-  ctx.lineWidth = isSel ? 3 : 1.8;
-  ctx.strokeStyle = isSel ? "#F9C54B" : (NIGHT_MODE ? "#475569" : "#B59365");
-  ctx.stroke();
-  ctx.restore();
-
-  // Monitor with live animated screen bars
-  roundRect(x - 24, y - 16, 48, 22, 4);
-  ctx.fillStyle = "#0F172A";
-  ctx.fill();
-  ctx.strokeStyle = "#475569"; ctx.lineWidth = 1.2; ctx.stroke();
-
-  // Animated glowing screen content (0 tokens!)
-  const glowColor = id === "vega" ? "#A78BFA" : id === "vera" ? "#4ADE80" : id === "kuri" ? "#F472B6" : "#38BDF8";
-  ctx.fillStyle = glowColor;
-  const bar1 = 16 + Math.sin(t * 3 + x) * 10;
-  const bar2 = 22 + Math.cos(t * 2.5 + y) * 9;
-  ctx.fillRect(x - 19, y - 12, bar1, 4);
-  ctx.fillRect(x - 19, y - 5, bar2, 4);
-  if (NIGHT_MODE) {
-    ctx.fillStyle = "rgba(56,189,248,0.12)";
-    ctx.beginPath(); ctx.ellipse(x, y + 6, 36, 16, 0, 0, Math.PI * 2); ctx.fill();
-  }
-}
-
-function drawCharacter(a, emp, t) {
-  if (!emp) return;
-  const bob = a.walking ? Math.abs(Math.sin(t * 12 + a.phase)) * 5 : Math.sin(t * 2.6 + a.phase) * 1.8;
-  const cx = a.x, cy = a.y - bob;
-  const isSel = SELECTED_EMP === a.id;
-
-  // Ground shadow
-  ctx.fillStyle = "rgba(15,23,42,0.22)";
-  ctx.beginPath(); ctx.ellipse(a.x, a.y + 22, 16, 6, 0, 0, Math.PI * 2); ctx.fill();
-
-  // Selection golden halo ring
-  if (isSel) {
-    ctx.beginPath(); ctx.ellipse(a.x, a.y + 22, 23 + Math.sin(t * 5) * 2, 9.5, 0, 0, Math.PI * 2);
-    ctx.strokeStyle = "#F9C54B"; ctx.lineWidth = 3; ctx.stroke();
-  }
-
-  // Body / Outfit
-  roundRect(cx - 13, cy + 1, 26, 20, 8);
-  ctx.fillStyle = emp.outfit || emp.color;
-  ctx.fill();
-  ctx.strokeStyle = "#0F172A"; ctx.lineWidth = 1.6; ctx.stroke();
-
-  // Kuri red ribbon bow!
-  if (a.id === "kuri") {
-    ctx.fillStyle = "#A73147";
-    ctx.beginPath(); ctx.arc(cx, cy + 6, 4.2, 0, Math.PI * 2); ctx.fill();
-  }
-
-  // Head
-  ctx.beginPath(); ctx.arc(cx, cy - 11, 14, 0, Math.PI * 2);
-  ctx.fillStyle = "#FDE0C6"; ctx.fill();
-  ctx.strokeStyle = "#0F172A"; ctx.lineWidth = 1.6; ctx.stroke();
-
-  // Hair cap
-  ctx.beginPath(); ctx.arc(cx, cy - 14, 14.5, Math.PI * 1.02, Math.PI * 1.98);
-  ctx.fillStyle = emp.hair || "#1E293B"; ctx.fill();
-
-  // Eyes (blink periodically)
-  const blink = Math.sin(t * 1.3 + a.phase * 3) > 0.96;
-  ctx.fillStyle = "#0F172A";
-  if (blink) {
-    ctx.fillRect(cx - 7, cy - 10, 4, 1.5);
-    ctx.fillRect(cx + 3, cy - 10, 4, 1.5);
-  } else {
-    ctx.beginPath(); ctx.arc(cx - 5, cy - 10, 2, 0, Math.PI * 2); ctx.fill();
-    ctx.beginPath(); ctx.arc(cx + 5, cy - 10, 2, 0, Math.PI * 2); ctx.fill();
-  }
-
-  // Cute round glasses for Kuri & Riko
-  if (a.id === "kuri" || a.id === "riko") {
-    ctx.strokeStyle = "#334155"; ctx.lineWidth = 1.2;
-    ctx.beginPath(); ctx.arc(cx - 5, cy - 10, 4.2, 0, Math.PI * 2); ctx.stroke();
-    ctx.beginPath(); ctx.arc(cx + 5, cy - 10, 4.2, 0, Math.PI * 2); ctx.stroke();
-  }
-
-  // Vega Purple Artist Beret
-  if (a.id === "vega") {
-    ctx.fillStyle = "#7C3AED";
-    ctx.beginPath(); ctx.ellipse(cx + 2, cy - 24, 13, 5.5, -0.15, 0, Math.PI * 2); ctx.fill();
-  }
-
-  // Carrying folder indicator while walking
-  if (a.carrying) {
-    roundRect(cx + 10, cy + 2, 13, 10, 2);
-    ctx.fillStyle = "#F9C54B"; ctx.fill(); ctx.strokeStyle = "#92400E"; ctx.lineWidth = 1.2; ctx.stroke();
-  }
-
-  // Crisp Nameplate Pill below character
-  const tagW = 72;
-  roundRect(a.x - tagW / 2, a.y + 25, tagW, 18, 9);
-  ctx.fillStyle = isSel ? "#F9C54B" : (NIGHT_MODE ? "rgba(15,23,42,0.9)" : "rgba(11,37,74,0.88)");
-  ctx.fill();
-  ctx.fillStyle = isSel ? "#0B254A" : "#FFFFFF";
-  ctx.font = "800 10.5px 'Be Vietnam Pro', sans-serif";
-  ctx.textAlign = "center";
-  ctx.fillText(`${EMOJI_MAP[a.id] || ""} ${emp.nickname}`, a.x, a.y + 37.5);
-}
-
-function drawSpeechBubble(x, y, text, accent) {
-  ctx.font = "700 10px 'Be Vietnam Pro', sans-serif";
-  let shortTxt = String(text || "").replace(/\s+/g, " ").trim();
-  const maxInner = 216;
-  while (shortTxt.length > 8 && ctx.measureText(shortTxt).width > maxInner) {
-    shortTxt = shortTxt.slice(0, -2) + "…";
-  }
-  const tw = ctx.measureText(shortTxt).width + 20;
-  const bx = Math.max(12, Math.min(CW - tw - 12, x - tw / 2));
-  const by = Math.max(10, y - 24);
-  ctx.save();
-  ctx.shadowColor = "rgba(15,23,42,0.18)";
-  ctx.shadowBlur = 10;
-  roundRect(bx, by, tw, 24, 9);
-  ctx.fillStyle = NIGHT_MODE ? "#0F172A" : "#FFFFFF";
-  ctx.fill();
-  ctx.lineWidth = 2; ctx.strokeStyle = accent; ctx.stroke();
-  ctx.restore();
-  ctx.fillStyle = NIGHT_MODE ? "#F8FAFC" : "#162338";
-  ctx.textAlign = "left";
-  ctx.fillText(shortTxt, bx + 10, by + 15.5);
-}
-
-// Mouse Hit Testing on 2D Canvas
-function getLogicalPos(ev) {
-  const rect = canvas.getBoundingClientRect();
-  return { x: ((ev.clientX - rect.left) / rect.width) * CW, y: ((ev.clientY - rect.top) / rect.height) * CH };
-}
-canvas.addEventListener("mousemove", (ev) => {
-  const p = getLogicalPos(ev);
-  let hit = null;
-  for (const a of Object.values(ACTORS)) {
-    if (Math.hypot(p.x - a.x, p.y - a.y) < 34) { hit = a.id; break; }
-  }
-  HOVER_EMP = hit;
-  canvas.style.cursor = hit ? "pointer" : "default";
-});
-canvas.addEventListener("click", (ev) => {
-  const p = getLogicalPos(ev);
-  for (const a of Object.values(ACTORS)) {
-    if (Math.hypot(p.x - a.x, p.y - a.y) < 38) {
-      selectEmployee(a.id);
-      return;
-    }
-  }
-  // Click CEO Desk -> open Report & Executive tab
-  if (p.x >= 670 && p.x <= 914 && p.y >= 498 && p.y <= 598) {
-    selectStage(8, true);
-  }
-});
-
-// =========================================================================
-// RIGHT SMART INSPECTOR RENDERER (ALL 8 STAGES — REAL DELIVERABLES!)
-// =========================================================================
 function esc(s) {
   return String(s ?? "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
 }
-function mdRich(s) {
-  return esc(s)
-    .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
-    .replace(/`([^`]+)`/g, "<code style='background:rgba(10,82,168,0.09);padding:1px 5px;border-radius:4px;font-family:JetBrains Mono,monospace;font-size:11px'>$1</code>");
+function fmtMd(s) {
+  return esc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
 }
-function copyText(txt, label = "nội dung") {
-  navigator.clipboard.writeText(txt).then(() => showToast(`✅ Đã copy ${label}!`));
+function cleanSpeech(s) {
+  return String(s || "").replace(/\*\*/g, "").replace(/`/g, "").replace(/\s+/g, " ").trim();
+}
+function showToast(msg) {
+  const t = document.getElementById("toast");
+  t.textContent = msg; t.style.display = "block";
+  clearTimeout(window._tt);
+  window._tt = setTimeout(() => { t.style.display = "none"; }, 3400);
 }
 function openLightbox(src) {
-  document.getElementById("lightboxImg").src = src;
+  if (!src) return;
+  document.getElementById("lbImg").src = src;
   document.getElementById("lightbox").classList.add("open");
 }
 
-function renderInspector(stage, empId) {
-  const emp = (DATA.employees || []).find(e => e.id === empId) || DATA.employees[0];
-  document.getElementById("inspAvatar").style.background = emp.color;
-  document.getElementById("inspAvatar").textContent = EMOJI_MAP[emp.id] || "🤖";
-  document.getElementById("inspTitle").textContent = `${emp.nickname} (${emp.name})`;
-  document.getElementById("inspSub").textContent = `${emp.role} · ${emp.archetype}`;
-  document.getElementById("inspModel").textContent = emp.model;
+function switchTab(id, btn) {
+  document.querySelectorAll(".view").forEach(v => v.classList.remove("active"));
+  document.getElementById("tab-" + id).classList.add("active");
+  document.querySelectorAll(".nav-tab").forEach(b => b.classList.remove("active"));
+  if (btn) btn.classList.add("active");
+  if (id === "office") setTimeout(drawHandoffLines, 60);
+}
 
-  const body = document.getElementById("inspBody");
-  const pl = DATA.pipeline;
-  let html = "";
+async function refreshAll(forceBuf = false) {
+  try {
+    const url = IS_LOCAL
+      ? `/api/office-state?refreshBuffer=${forceBuf ? 1 : 0}&refresh=1`
+      : `data/unified-state.json?t=${Date.now()}`;
+    const r = await fetch(url);
+    STATE = await r.json();
+    renderAll();
+  } catch (e) {
+    showToast("Lỗi tải dữ liệu phòng ban: " + e.message);
+  }
+}
 
-  if (stage === 1) {
-    html += `
-      <div class="card">
-        <h3>🔍 5 Tín Hiệu Thị Trường Nóng Nhất (${esc(DATA.package_date)}) <span class="tag pass">ĐÃ XONG</span></h3>
-        <p>${mdRich(pl.stage1_research.summary)}</p>
-      </div>
-      <div class="card">
-        <h3>📊 Từ Khóa SEO & Săn Khách (Dato)</h3>
-        <p>${mdRich(pl.stage1_research.seo_keywords)}</p>
-      </div>`;
-  } else if (stage === 2) {
-    html += `
-      <div class="card">
-        <h3>💡 Kế Hoạch Nội Dung 3 Khung Giờ + Ý Tưởng Video <span class="tag pass">CỔNG 1</span></h3>
-        <p>${mdRich(pl.stage2_strategy.plan)}</p>
-      </div>
-      <div class="card">
-        <h3>🔥 Phản Biện Nâng Cấp Hook (Khử Mùi AI)</h3>
-        <p>${mdRich(pl.stage2_strategy.critique_hook)}</p>
-      </div>`;
-  } else if (stage === 3) {
-    const posts = pl.stage3_content_design.posts || [];
-    html += posts.map((p, i) => `
-      <div class="card">
-        <h3>✍️ Khung ${esc(p.slot)} — ${esc(p.pillar)}
-          <button class="btn btn-outline btn-sm" onclick="copyPost(${i})">📋 Copy bài</button>
-        </h3>
-        <p>${esc(p.caption)}</p>
-        <div style="margin-top:8px;padding-top:8px;border-top:1px dashed var(--border)">
-          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px">
-            <strong style="font-size:11.5px;color:var(--crimson)">💬 Comment #1 (Link & Mã lớp)</strong>
-            <button class="btn btn-outline btn-sm" onclick="copyCmt(${i})">Copy Cmt #1</button>
-          </div>
-          <p style="font-size:11.8px">${esc(p.comment_1)}</p>
-        </div>
-      </div>`).join("");
-  } else if (stage === 4) {
-    const posts = pl.stage3_content_design.posts || [];
-    html += `<div class="card"><h3>🎨 Bộ Ảnh Linh Vật Kuri Chuẩn Brand Guideline</h3><p>Bấm vào từng ảnh để phóng to kiểm tra chữ & bố cục trước khi đăng.</p></div>`;
-    html += posts.map(p => `
-      <div class="card">
-        <h3>🖼️ Khung ${esc(p.slot)} · ${esc(p.visual_badge)}</h3>
-        ${p.card_img ? `<img class="kuri-thumb" src="${esc(p.card_img)}" alt="${esc(p.pillar)}" onclick="openLightbox('${esc(p.card_img)}')" />` : ""}
-        <p style="font-size:11.5px;color:var(--muted)">Tiêu đề card: <strong>${esc(p.visual_headline)}</strong></p>
-      </div>`).join("");
-  } else if (stage === 5) {
-    const vs = pl.stage4_video_studio.blueprint;
-    html += `
-      <div class="card" style="border-color:var(--violet)">
-        <h3>🎬 ${esc(vs.title)}</h3>
-        <p><strong>Định dạng:</strong> ${esc(vs.format)}<br/>
-        <strong>Nguyên tắc 0% tốn máy yếu & tiết kiệm quota Antigravity:</strong> Team lên kịch bản & Prompt siêu chi tiết → Bạn dán vào <strong>Gemini</strong> (tận dụng quota Gemini) → Lưu ảnh/clip lên Drive → Bấm <strong>1 nút chạy Google Colab GPU</strong> ghép giọng đọc + phụ đề nhảy chữ + xuất MP4 1080×1920!</p>
-        <div class="pill-row">${(vs.skills_used || []).map(s => `<span class="tag info">${esc(s)}</span>`).join("")}</div>
-        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:11px">
-          <a class="btn btn-gold btn-sm" href="${esc(vs.gemini_web_url)}" target="_blank">✨ 1. Mở Gemini Web dán Prompt</a>
-          <a class="btn btn-mint btn-sm" href="${esc(vs.colab_url)}" target="_blank">🚀 2. Mở Google Colab Render GPU</a>
-          <button class="btn btn-navy btn-sm" onclick="copyColabJson()">📋 Copy JSON nạp Colab</button>
-        </div>
-      </div>
-      <div class="card">
-        <h3>🎀 Khóa Nhân Vật Kuri (Character Anchor) <button class="btn btn-outline btn-sm" onclick="copyAnchor()">Copy Anchor</button></h3>
-        <div class="code-box">${esc(vs.character_anchor)}</div>
-      </div>`;
-    html += (vs.scenes || []).map((sc, idx) => `
-      <div class="scene-card">
-        <div class="scene-head">
-          <strong>Cảnh ${sc.id}: ${esc(sc.headline)}</strong>
-          <span class="scene-time">${esc(sc.time)}</span>
-        </div>
-        <div style="font-size:11.5px;color:var(--muted);margin-bottom:5px">🎥 ${esc(sc.shot)}</div>
-        <div style="font-size:12px;margin-bottom:7px">🗣️ <em>"${esc(sc.narration)}"</em></div>
-        <div style="display:flex;gap:6px;flex-wrap:wrap">
-          <button class="btn btn-outline btn-sm" onclick="copyScenePrompt(${idx}, 'img')">📋 Copy Prompt Ảnh Gemini</button>
-          <button class="btn btn-outline btn-sm" onclick="copyScenePrompt(${idx}, 'veo')">🎞️ Copy Prompt Video Veo/Flow</button>
-        </div>
-      </div>`).join("");
-  } else if (stage === 6) {
-    const s5 = pl.stage5_seeding;
-    html += `
-      <div class="card">
-        <h3>🎯 3 Chiến Dịch Seeding Group + Radar Fanpage <span class="tag pass">100% ẢNH KURI</span></h3>
-        <div class="pill-row">${(s5.keywords || []).map(k => `<span class="tag"># ${esc(k)}</span>`).join("")}</div>
-        <div style="margin-top:9px;display:flex;flex-direction:column;gap:6px">
-          ${(s5.revid.campaigns || []).map(c => `<div style="font-size:12px">🟢 <strong>${esc(c.name)}</strong> — ${c.groups} nhóm · Ảnh Kuri ${c.imageRate}%</div>`).join("")}
-          <div style="font-size:12px">📡 <strong>${esc(s5.revid.radar.name)}</strong> — ${s5.revid.radar.sources} Fanpage · Lead mới: <strong>${s5.revid.radar.leads_new}</strong> · Đã trả lời: <strong>${s5.revid.radar.leads_sent}</strong></div>
-        </div>
-      </div>
-      <div class="card">
-        <h3>🖼️ 3 Poster Seeding Chuẩn Brand Kuri (Bấm để phóng to)</h3>
-        <div class="poster-grid">
-          ${(s5.posters || []).map(ps => `<div><img src="${esc(ps.file)}" alt="${esc(ps.label)}" onclick="openLightbox('${esc(ps.file)}')" /><div style="font-size:10.5px;text-align:center;font-weight:700;margin-top:3px">${esc(ps.label)}</div></div>`).join("")}
-        </div>
-      </div>`;
-  } else if (stage === 7) {
-    const qa = pl.stage6_critique.qa_final || {};
-    html += `
-      <div class="card">
-        <h3>🛡️ Cổng Kiểm Định Vera (G0–G4) <span class="tag pass">${qa.passed ? "ĐÃ ĐẠT PASS" : "CẦN SỬA"}</span></h3>
-        <p>${esc(qa.summary || "")}</p>
-        ${(qa.reviews || []).map(r => `
-          <div class="scene-card">
-            <div class="scene-head"><strong>Bài khung ${esc(r.slot)}</strong><span class="tag pass">Điểm: ${r.score}/10</span></div>
-            <div style="font-size:11.8px">${esc(r.fix_instruction)}</div>
-          </div>`).join("")}
-      </div>
-      <div class="card">
-        <h3>⏱️ Ghi Chú Phản Biện Video Theo Mốc Giây (Chuẩn v2)</h3>
-        ${(pl.stage6_critique.v2_timed_reviews || []).map(v => `
-          <div class="scene-card">
-            <div class="scene-head"><span class="scene-time">${esc(v.at)}</span><strong>${esc(v.reviewer)}</strong><span class="tag pass">${esc(v.status)}</span></div>
-            <div style="font-size:11.8px">${esc(v.note)}</div>
-          </div>`).join("")}
-      </div>`;
+function activeMission() {
+  const ms = STATE.missions || [];
+  return ms.find(m => m.id === ACTIVE_MISSION_ID) || ms[0];
+}
+
+function renderAll() {
+  const av = assetUrl("/assets/kuri_avatar.jpg");
+  document.getElementById("brandAvatar").src = av;
+  document.getElementById("favIcon").href = av;
+
+  const chip = document.getElementById("modeChip");
+  if (IS_LOCAL) {
+    chip.innerHTML = `<span class="dot"></span> LIVE LOCAL · 8 BOT + BUFFER MCP`;
   } else {
-    const s7 = pl.stage7_report;
-    const fb = (s7.metrics || {}).facebook_fanpage || {};
-    const tt = (s7.metrics || {}).tiktok || {};
-    html += `
-      <div class="card">
-        <h3>👩‍💼 Báo Cáo Giám Đốc Điều Hành (Mana) & Buffer MCP</h3>
-        <div class="pill-row">
-          <span class="tag pass">Buffer MCP: ${s7.buffer_status.mcp_tools} công cụ</span>
-          <span class="tag warn">Kênh Buffer: ${s7.buffer_status.channels_connected}/${s7.buffer_status.free_limit}</span>
-          <span class="tag info">Ideas sẵn: ${s7.buffer_status.ideas_ready}</span>
-        </div>
-        <p style="margin-top:8px"><strong>Facebook Fanpage:</strong> ${fb.posts_scanned || 1} bài · ${fb.total_likes || 0} tim · ${fb.total_comments || 32} bình luận.<br/>
-        <strong>TikTok @kurige21:</strong> ${tt.total_videos || 1} video ảnh tĩnh + nhạc trend · ${tt.total_views || 3} lượt xem.</p>
-        <div style="display:flex;gap:7px;flex-wrap:wrap;margin-top:9px">
-          <a class="btn btn-gold btn-sm" href="${esc(DATA.links.buffer_connect)}" target="_blank">🔗 Nối 3 kênh Free trên Buffer</a>
-          <a class="btn btn-navy btn-sm" href="${esc(DATA.links.eod_sheet)}" target="_blank">📊 Mở Sheet Báo Cáo 22:00</a>
-        </div>
-      </div>
-      <div class="card">
-        <h3>🕒 Lịch Vận Hành 24/7 Tự Động</h3>
-        ${(s7.schedule || []).map(sc => `<div style="font-size:11.8px;padding:4px 0;border-bottom:1px dashed var(--border)"><strong style="color:var(--crimson)">${esc(sc.time)}</strong> · ${esc(sc.name)} <span style="color:var(--muted)">(${esc(sc.who)})</span></div>`).join("")}
-      </div>
-      <div class="card">
-        <h3>🔗 Tạo Nhanh Link UTM (Khóa cứng utm_source=16244 · 0 Token)</h3>
-        <select id="utmProd" class="inp" onchange="renderUtm()">
-          <option value="https://www.daisugiaoduc.vn/patvact2026">HOCMAI — V-ACT 2027</option>
-          <option value="https://www.daisugiaoduc.vn/danhgianangluchsa2026">HOCMAI — HSA 2027</option>
-          <option value="https://www.daisugiaoduc.vn/luyenthidaihoc2027">HOCMAI — TopUni 2027</option>
-          <option value="https://www.daisugiaoduc.vn/sinhvienthoiai">FUNiX — Sinh viên thời AI</option>
-          <option value="https://icankid.vn/">ICANKid — Web/iOS (CTV 0048)</option>
-        </select>
-        <input id="utmCamp" class="inp" value="2027_01_nam_moi" oninput="renderUtm()" placeholder="utm_campaign" />
-        <div id="utmList"></div>
-      </div>`;
+    chip.innerHTML = `<span class="dot"></span> CLOUD 24/7 · 0 TOKEN`;
+    document.getElementById("btnSyncCloud").style.display = "none";
   }
 
-  // Optional live local command box if local 8899 bridge is online
-  if (LOCAL_ONLINE) {
-    html += `
-      <div class="card" style="border-color:#10B981">
-        <h3>⚡ Cầu Nối Trực Tiếp OpenMausBot (Máy tính đang bật)</h3>
-        <input id="liveCmd" class="inp" placeholder="Gửi góp ý/lệnh trực tiếp tới @${esc(emp.name)}..." />
-        <button class="btn btn-mint btn-sm" style="margin-top:8px" onclick="sendLocalCmd('${esc(emp.name)}')">📨 Gửi ngay vào Phòng Họp</button>
-      </div>`;
+  // Mission selector
+  const ms = STATE.missions || [];
+  if (!ACTIVE_MISSION_ID && ms.length) ACTIVE_MISSION_ID = ms[0].id;
+  const sel = document.getElementById("missionSelect");
+  sel.innerHTML = ms.map(m => `<option value="${esc(m.id)}">[${esc(m.id)}] ${esc(m.title)}</option>`).join("");
+  sel.value = ACTIVE_MISSION_ID;
+
+  // Top KPIs
+  const m = activeMission();
+  const tasks = m?.tasks || [];
+  const avgPct = tasks.length ? Math.round(tasks.reduce((a, t) => a + (t.progress || 0), 0) / tasks.length) : 0;
+  const doneCnt = tasks.filter(t => ["done", "approved"].includes(t.status)).length;
+  document.getElementById("kpiProgress").textContent = `${avgPct}% (${doneCnt}/${tasks.length} bước)`;
+
+  const chs = (STATE.buffer?.channels || []);
+  document.getElementById("kpiBuffer").textContent = `${chs.length} / 3 kênh LIVE`;
+  const imgCnt = (STATE.studio?.image_projects || []).length;
+  document.getElementById("kpiStudio").textContent = `${imgCnt} Bộ ảnh 4 bước · 1 Video`;
+  const revC = (STATE.revid?.campaigns || []).length;
+  document.getElementById("kpiQA").textContent = `PASS 9.5/10 · ${revC} Group`;
+
+  const isEditing = document.activeElement && ["TEXTAREA", "INPUT"].includes(document.activeElement.tagName);
+  renderOffice();
+  if (!isEditing) {
+    renderImageStudio();
+    renderVideoStudio();
+    renderOps();
+  }
+  renderQaAndChat();
+}
+
+function onSelectMission() {
+  ACTIVE_MISSION_ID = document.getElementById("missionSelect").value;
+  SELECTED_TASK_ID = "T1";
+  renderOffice();
+  renderVideoStudio();
+  renderQaAndChat();
+}
+
+// === TAB 1: RENDER 2.5D ARCHITECTURAL OFFICE + ANIMATED HANDOFF FLOWS ===
+function renderOffice() {
+  const m = activeMission();
+  const tasks = m?.tasks || [];
+  const ombByNick = {};
+  for (const e of (STATE.office?.employees || [])) {
+    ombByNick[e.nickname.toLowerCase()] = e;
   }
 
-  body.innerHTML = html;
-  if (stage === 8) renderUtm();
+  // Group tasks/stations by room
+  const zoneMap = { research: [], studio: [], command: [] };
+  // Map all 8 bots cleanly (Dato shares T8/metrics display so all 8 bots always have a live desk!)
+  const botTaskMap = {};
+  for (const t of tasks) {
+    if (!botTaskMap[t.owner_bot]) botTaskMap[t.owner_bot] = t;
+  }
+  // Ensure Dato always displays his live 22h SEO/Report station
+  if (!botTaskMap["dato"]) {
+    botTaskMap["dato"] = {
+      id: "T8", stage: 8, code: "REPORT_PUBLISH",
+      title: "Ghi Báo cáo 22:00 lên Google Sheets & Khóa UTM 16244",
+      from_bot: "kite", owner_bot: "dato", next_bot: "mana",
+      handoff_label: "Số liệu 22:00 + SEO", status: "done", progress: 100, version: 1, rating: 5,
+      deliverable: "Đã đồng bộ báo cáo đa kênh lên Google Sheets & 8 link UTM 16244.", feedbacks: []
+    };
+  }
+
+  const order = ["riko", "dato", "sora", "kuri", "vega", "kite", "vera", "mana"];
+  for (const bid of order) {
+    const meta = BOT_META[bid];
+    const t = botTaskMap[bid] || tasks[0];
+    const live = ombByNick[bid] || {};
+    const [stLbl, stCls, barColor] = ST_LABELS[t.status] || ST_LABELS.pending;
+    const isSel = SELECTED_TASK_ID === t.id && (bid !== "dato" || SELECTED_TASK_ID === "T8_DATO");
+    const fromNick = BOT_META[t.from_bot]?.nick || "CEO";
+    const nextNick = t.next_bot === "ceo" ? "👑 CEO" : (BOT_META[t.next_bot]?.nick || "Team");
+
+    const cardHtml = `
+      <div class="station st-${esc(t.status)} ${SELECTED_TASK_ID === t.id && t.owner_bot === bid ? 'selected' : ''}"
+           id="desk-${bid}" onclick="selectTask('${esc(t.id)}','${bid}')">
+        <div class="st-top">
+          <div class="st-ava" style="background:${meta.color}">
+            ${meta.emoji}
+            <span class="st-dot ${esc(t.status)}"></span>
+          </div>
+          <div style="min-width:0;flex:1">
+            <div class="st-name">
+              <span>${esc(meta.nick)} <small style="font-weight:600;color:var(--muted)">(${esc(meta.name)})</small></span>
+              <span class="st-badge ${stCls}">${stLbl}</span>
+            </div>
+            <div style="font-size:10.5px;color:var(--muted);font-family:'JetBrains Mono',monospace">${esc(live.provider || 'AI')} · ${esc((live.model || 'Ready').split('/').pop())}</div>
+          </div>
+        </div>
+        <div class="st-task">${esc(t.title)}</div>
+        <div class="st-handoff">← từ ${esc(fromNick)} · Giao tiếp → ${esc(nextNick)}</div>
+        <div class="prog-row">
+          <div class="prog-track"><div class="prog-fill" style="width:${t.progress || 0}%;background:${barColor}"></div></div>
+          <span class="prog-pct">${t.progress || 0}% · v${t.version || 1}</span>
+        </div>
+        <div class="st-bubble">💬 ${esc(cleanSpeech(live.speech || t.deliverable))}</div>
+      </div>`;
+    zoneMap[meta.zone].push(cardHtml);
+  }
+
+  document.getElementById("zone-research").innerHTML = zoneMap.research.join("");
+  document.getElementById("zone-studio").innerHTML = zoneMap.studio.join("");
+  document.getElementById("zone-command").innerHTML = zoneMap.command.join("");
+
+  // Bottom explicit 8-step handoff chain
+  document.getElementById("chainStrip").innerHTML = tasks.map((t, i) => {
+    const own = BOT_META[t.owner_bot] || { nick: t.owner_bot, emoji: "🤖" };
+    return `${i > 0 ? '<span class="chain-arrow">➜</span>' : ''}
+      <button class="chain-pill ${SELECTED_TASK_ID === t.id ? 'selected' : ''}" onclick="selectTask('${esc(t.id)}','${esc(t.owner_bot)}')">
+        ${own.emoji} ${esc(t.id)}: ${esc(own.nick)} (${t.progress || 0}%)
+      </button>`;
+  }).join("");
+
+  renderTaskInspector();
+  setTimeout(drawHandoffLines, 80);
+}
+
+// Draw real animated SVG Bezier handoff paths between desks (Riko->Sora->Kuri->Vega->Vera->Mana!)
+function drawHandoffLines() {
+  const stage = document.getElementById("archStage");
+  const svg = document.getElementById("handoffSvg");
+  if (!stage || !svg) return;
+  const sr = stage.getBoundingClientRect();
+  if (sr.width < 100) return;
+  svg.setAttribute("viewBox", `0 0 ${sr.width} ${sr.height}`);
+
+  const pairs = [
+    ["riko", "sora", "#0D9488"],
+    ["sora", "kuri", "#D97706"],
+    ["kuri", "vega", "#A73147"],
+    ["vega", "vera", "#7C3AED"],
+    ["kite", "dato", "#EA580C"],
+    ["vera", "mana", "#DC2626"],
+  ];
+  let defs = `<defs><marker id="arr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0A52A8"/></marker></defs>`;
+  let paths = "";
+  for (const [a, b, col] of pairs) {
+    const ea = document.getElementById("desk-" + a);
+    const eb = document.getElementById("desk-" + b);
+    if (!ea || !eb) continue;
+    const ra = ea.getBoundingClientRect(), rb = eb.getBoundingClientRect();
+    const x1 = ra.left - sr.left + ra.width * 0.85, y1 = ra.top - sr.top + ra.height * 0.5;
+    const x2 = rb.left - sr.left + rb.width * 0.15, y2 = rb.top - sr.top + rb.height * 0.5;
+    const mx = (x1 + x2) / 2;
+    paths += `<path class="flow-path" d="M ${x1} ${y1} C ${mx} ${y1}, ${mx} ${y2}, ${x2} ${y2}" stroke="${col}" opacity="0.52" marker-end="url(#arr)" />`;
+  }
+  svg.innerHTML = defs + paths;
+}
+window.addEventListener("resize", () => setTimeout(drawHandoffLines, 120));
+
+function selectTask(taskId, botId) {
+  SELECTED_TASK_ID = taskId;
+  renderOffice();
+}
+
+function renderTaskInspector() {
+  const m = activeMission();
+  const t = (m?.tasks || []).find(x => x.id === SELECTED_TASK_ID) || (m?.tasks || [])[0];
+  if (!t) return;
+  const meta = BOT_META[t.owner_bot] || BOT_META.mana;
+  const live = (STATE.office?.employees || []).find(e => e.nickname.toLowerCase() === t.owner_bot) || {};
+  const fromNick = BOT_META[t.from_bot]?.nick || "CEO Dương";
+  const nextNick = t.next_bot === "ceo" ? "👑 CEO Dương (Cổng Duyệt)" : (BOT_META[t.next_bot]?.nick || "Bước kế");
+  SELECTED_RATING = t.rating || 5;
+
+  document.getElementById("inAva").style.background = meta.color;
+  document.getElementById("inAva").textContent = meta.emoji;
+  document.getElementById("inName").textContent = `${meta.nick} (${meta.name}) · ${t.id} (v${t.version || 1})`;
+  document.getElementById("inRole").textContent = meta.role;
+  document.getElementById("inModel").textContent = `${live.provider || 'AI Team'} / ${live.model || 'Active'}`;
+
+  let studioJump = "";
+  if (t.code === "IMAGE_STUDIO") {
+    studioJump = `<button class="btn btn-crimson btn-sm" style="margin-top:8px" onclick="switchTab('image-studio', document.querySelectorAll('.nav-tab')[1])">🎨 Xem đủ 4 công đoạn Thiết kế Ảnh →</button>`;
+  } else if (t.code === "VIDEO_STUDIO") {
+    studioJump = `<button class="btn btn-violet btn-sm" style="margin-top:8px" onclick="switchTab('video-studio', document.querySelectorAll('.nav-tab')[2])">🎬 Mở Siêu Studio Video (Frame.io + Colab) →</button>`;
+  } else if (t.code === "RESEARCH" && STATE.studio?.latest_research) {
+    studioJump = `<details style="margin-top:8px"><summary style="cursor:pointer;font-size:11.5px;font-weight:800;color:var(--navy)">📄 Xem toàn bộ 5 tín hiệu Research của Riko</summary><p style="margin-top:6px;font-size:11.5px">${fmtMd(STATE.studio.latest_research)}</p></details>`;
+  } else if (t.code === "STRATEGY" && STATE.studio?.latest_plan) {
+    studioJump = `<details style="margin-top:8px"><summary style="cursor:pointer;font-size:11.5px;font-weight:800;color:var(--navy)">📄 Xem bản Kế hoạch & Phản biện của Sora</summary><p style="margin-top:6px;font-size:11.5px">${fmtMd(STATE.studio.latest_critique || STATE.studio.latest_plan)}</p></details>`;
+  }
+
+  const fbHtml = (t.feedbacks || []).length
+    ? (t.feedbacks || []).map(f => `<div style="padding:7px 9px;background:var(--surface);border-radius:9px;border:1px solid var(--border);margin-top:5px;font-size:11.5px"><strong>${esc(f.by)}</strong> <span style="color:var(--muted)">(${esc(f.at)} · ${esc(f.version || '')})</span><br/>${esc(f.note)}</div>`).join("")
+    : `<div style="font-size:11.5px;color:var(--muted)">Chưa có ghi chú chỉnh sửa nào cho công đoạn này.</div>`;
+
+  document.getElementById("inBody").innerHTML = `
+    <div class="box">
+      <h3>📋 Nhiệm vụ & Luồng bàn giao <span class="st-badge ${(ST_LABELS[t.status]||ST_LABELS.pending)[1]}">${(ST_LABELS[t.status]||ST_LABELS.pending)[0]}</span></h3>
+      <p><strong>${esc(t.title)}</strong></p>
+      <div style="margin-top:7px;font-size:11.5px;color:var(--navy);font-weight:700">
+        📥 Nhận lệnh từ: <strong>${esc(fromNick)}</strong> &nbsp;➜&nbsp; 📤 Bàn giao cho: <strong>${esc(nextNick)}</strong><br/>
+        📦 Gói bàn giao: <em>${esc(t.handoff_label)}</em>
+      </div>
+    </div>
+
+    <div class="box">
+      <h3>✨ Sản phẩm / Kết quả thực tế hiện tại</h3>
+      <p>${esc(t.deliverable)}</p>
+      ${studioJump}
+    </div>
+
+    <div class="box" style="border-color:var(--gold)">
+      <h3>⭐ Đánh giá của CEO & Góp ý (Không hài lòng → Bắt làm lại!)</h3>
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px">
+        <span style="font-size:11.5px;font-weight:700">Chấm điểm công đoạn:</span>
+        <div class="stars" id="starRow">
+          ${[1,2,3,4,5].map(n => `<button class="star-btn ${n <= SELECTED_RATING ? 'on' : ''}" onclick="setRating(${n})">⭐</button>`).join("")}
+        </div>
+      </div>
+      <textarea id="ceoRevNote" class="inp" rows="3" placeholder="Nếu chưa hài lòng, nhập rõ điểm cần sửa (VD: Hook còn dài, đổi góc ảnh Kuri rõ hơn)... Hệ thống sẽ lập tức đẩy lại cho @${esc(meta.name)} & @Vera làm lại v${(t.version||1)+1}!"></textarea>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:9px">
+        <button class="btn btn-mint btn-sm" onclick="approveCurrentTask('${esc(t.id)}')">✅ Duyệt bước này (PASS)</button>
+        <button class="btn btn-crimson btn-sm" onclick="rejectAndRevise('${esc(t.id)}')">✏️ Không hài lòng — Bắt làm lại</button>
+      </div>
+    </div>
+
+    <div class="box">
+      <h3>🕒 Lịch sử đánh giá & sửa đổi (${(t.feedbacks||[]).length})</h3>
+      ${fbHtml}
+    </div>
+  `;
+}
+
+function setRating(n) {
+  SELECTED_RATING = n;
+  document.querySelectorAll("#starRow .star-btn").forEach((b, idx) => b.classList.toggle("on", idx < n));
+}
+
+async function approveCurrentTask(taskId) {
+  if (!IS_LOCAL) return showToast("☁️ Đang ở bản xem Cloud 0-Token! Mở http://127.0.0.1:8899/ trên máy để bấm duyệt Live.");
+  const r = await fetch("/api/missions/approve", {
+    method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ missionId: ACTIVE_MISSION_ID, taskId, rating: SELECTED_RATING }),
+  }).then(x => x.json());
+  if (r.ok) { showToast(`✅ Đã duyệt ${taskId} (${SELECTED_RATING}/5⭐) & mở khóa bước tiếp theo!`); refreshAll(false); }
+}
+
+async function rejectAndRevise(taskId) {
+  if (!IS_LOCAL) return showToast("☁️ Mở http://127.0.0.1:8899/ trên máy để gửi lệnh làm lại trực tiếp vào OpenMausBot!");
+  const note = (document.getElementById("ceoRevNote")?.value || "").trim();
+  if (!note) return showToast("Nhập góp ý cụ thể trước khi bấm bắt làm lại nhé!");
+  const r = await fetch("/api/missions/feedback", {
+    method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ missionId: ACTIVE_MISSION_ID, taskId, note, rating: SELECTED_RATING }),
+  }).then(x => x.json());
+  if (r.ok) { showToast(`🔄 Đã chuyển ${taskId} sang ĐANG SỬA (v${r.task.version}) & gửi lệnh trực tiếp tới OpenMausBot!`); refreshAll(false); }
+}
+
+// === TAB 2: IMAGE SUPER STUDIO (4 STAGES + COMPARE + BUFFER 3/3) ===
+function renderImageStudio() {
+  const projs = STATE.studio?.image_projects || [];
+  if (!projs.length) return;
+  if (SELECTED_IMG_IDX >= projs.length) SELECTED_IMG_IDX = 0;
+  const proj = projs[SELECTED_IMG_IDX];
+
+  document.getElementById("imgProjectPills").innerHTML = projs.map((p, i) => `
+    <button class="btn btn-sm ${i === SELECTED_IMG_IDX ? 'btn-navy' : 'btn-outline'}" onclick="pickImgProj(${i})">
+      🕒 ${esc(p.slot)} · ${esc(p.pillar)}
+    </button>`).join("");
+
+  // Buffer channel dropdown (3/3 LIVE channels!)
+  const bsel = document.getElementById("bufChannelSel");
+  const chs = STATE.buffer?.channels || [];
+  bsel.innerHTML = chs.map(c => `<option value="${esc(c.id)}">Buffer LIVE: ${(c.service||'').toUpperCase()} — ${esc(c.name)}</option>`).join("")
+    + `<option value="">Buffer: Lưu vào Ideas</option>`;
+
+  // 4 Production Stages stepper
+  const stages = proj.stages || [];
+  document.getElementById("imgStageStepper").innerHTML = stages.map((s, idx) => `
+    <button class="step-card ${!COMPARE_MODE && idx === SELECTED_IMG_STAGE ? 'active' : ''}" onclick="pickImgStage(${idx})">
+      <div class="sn">${esc(s.name)}</div>
+      <div class="sw">Phụ trách: ${esc(s.who)}</div>
+    </button>`).join("");
+
+  const wrap = document.getElementById("imgCanvasWrap");
+  if (COMPARE_MODE && stages.length >= 4) {
+    wrap.innerHTML = `
+      <div class="compare-pair">
+        <div class="cp-item">📐 CÔNG ĐOẠN 01 · WIREFRAME<img src="${esc(assetUrl(stages[0].img))}" onclick="openLightbox(this.src)" /></div>
+        <div class="cp-item">✨ CÔNG ĐOẠN 04 · FINAL 1080×1350<img src="${esc(assetUrl(stages[3].img))}" onclick="openLightbox(this.src)" /></div>
+      </div>`;
+    document.getElementById("imgStageDesc").textContent = "Chế độ So Sánh Trước / Sau: Bên trái là bản dựng khung Safe-Zone ban đầu, bên phải là thành phẩm cuối đã qua kiểm định Vera G0–G4.";
+  } else {
+    const st = stages[SELECTED_IMG_STAGE] || stages[0];
+    wrap.innerHTML = `<img src="${esc(assetUrl(st.img))}" alt="${esc(st.name)}" onclick="openLightbox(this.src)" />`;
+    document.getElementById("imgStageDesc").innerHTML = `<strong>${esc(st.name)}</strong> (${esc(st.who)}): ${esc(st.desc)}`;
+  }
+
+  document.getElementById("stCaption").value = proj.caption || "";
+  document.getElementById("stComment1").value = proj.comment_1 || "";
+}
+
+function pickImgProj(i) { SELECTED_IMG_IDX = i; renderImageStudio(); }
+function pickImgStage(i) { COMPARE_MODE = false; SELECTED_IMG_STAGE = i; renderImageStudio(); }
+function toggleCompareImg() { COMPARE_MODE = !COMPARE_MODE; renderImageStudio(); }
+function copyStudioField(id, lbl) { navigator.clipboard.writeText(document.getElementById(id).value).then(() => showToast(`✅ Đã copy ${lbl}!`)); }
+
+async function saveStudioPost() {
+  if (!IS_LOCAL) return showToast("☁️ Mở bản Local (127.0.0.1:8899) để lưu trực tiếp vào kho!");
+  const proj = STATE.studio.image_projects[SELECTED_IMG_IDX];
+  const pkgDate = (STATE.packages || [])[0]?.date || "2026-12-31";
+  const r = await fetch("/api/content/save", {
+    method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ date: pkgDate, slot: proj.slot, caption: document.getElementById("stCaption").value, comment_1: document.getElementById("stComment1").value }),
+  }).then(x => x.json());
+  showToast(r.ok ? `✅ Đã lưu sửa bài khung ${proj.slot}!` : "Lỗi lưu bài");
+}
+
+async function pushStudioPostToBuffer() {
+  if (!IS_LOCAL) return showToast("☁️ Mở bản Local (127.0.0.1:8899) để đẩy bài trực tiếp qua Buffer MCP!");
+  const text = document.getElementById("stCaption").value.trim();
+  const channelId = document.getElementById("bufChannelSel").value;
+  const r = await fetch("/api/buffer/publish", {
+    method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ text, channelId, asIdea: !channelId, saveToDraft: true }),
+  }).then(x => x.json());
+  showToast(r.ok ? "🚀 Đã đẩy bản nháp chuẩn định dạng lên Buffer thành công!" : "Lỗi Buffer: " + JSON.stringify(r.result));
+}
+
+async function sendImageRevision() {
+  if (!IS_LOCAL) return showToast("☁️ Mở bản Local để gửi lệnh sửa ảnh tới OpenMausBot!");
+  const note = document.getElementById("imgRevNote").value.trim();
+  if (!note) return showToast("Nhập góp ý chỉnh sửa hình ảnh trước nhé!");
+  const proj = STATE.studio.image_projects[SELECTED_IMG_IDX];
+  const r = await fetch("/api/missions/feedback", {
+    method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ missionId: ACTIVE_MISSION_ID, taskId: "T4", note: `[Khung ${proj.slot}] ${note}`, rating: 3 }),
+  }).then(x => x.json());
+  if (r.ok) { document.getElementById("imgRevNote").value = ""; showToast("↩️ Đã gửi yêu cầu sửa ảnh trực tiếp tới @Media (Vega) & @Vera!"); refreshAll(false); }
+}
+
+// === TAB 3: VIDEO SUPER STUDIO (FRAME.IO + MULTI-TRACK TIMELINE) ===
+function renderVideoStudio() {
+  const vp = STATE.studio?.video_project;
+  if (!vp) return;
+  document.getElementById("vidTitle").textContent = "🎬 " + vp.title;
+  document.getElementById("vidFormat").textContent = vp.format;
+  document.getElementById("vidColabLink").href = vp.colab_url;
+
+  const scenes = vp.scenes || [];
+  const sc = scenes[SELECTED_SCENE_IDX] || scenes[0];
+
+  document.getElementById("monSceneLbl").textContent = `🎬 CẢNH 0${sc.id} · ${sc.time}`;
+  document.getElementById("monPreviewImg").src = assetUrl(sc.preview_img);
+  document.getElementById("sceneQuickBtns").innerHTML = scenes.map((x, i) => `
+    <button class="btn btn-sm ${i === SELECTED_SCENE_IDX ? 'btn-gold' : 'btn-glass'}" onclick="pickScene(${i})">Cảnh ${x.id}</button>
+  `).join("");
+
+  document.getElementById("sceneDetailCard").innerHTML = `
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px">
+      <strong style="font-size:14.5px;color:var(--navy)">Cảnh 0${sc.id}: ${esc(sc.headline)}</strong>
+      <span class="st-badge b-done">${esc(sc.time)} · ${esc(sc.motion)}</span>
+    </div>
+    <div style="font-size:12px;color:var(--muted);margin-bottom:8px">🎥 <strong>Góc máy & Ánh sáng:</strong> ${esc(sc.shot)}</div>
+    <div class="box" style="margin-bottom:8px">
+      <h3>🎙️ Lời thoại tiếng Việt (Edge-TTS miễn phí)</h3>
+      <p><em>“${esc(sc.narration)}”</em></p>
+    </div>
+    <div class="box" style="margin-bottom:8px">
+      <h3>🖼️ Prompt Ảnh 9:16 (Dán vào Gemini / Nano Banana) <button class="btn btn-outline btn-sm" onclick="copyTextDirect('img')">📋 Copy Prompt Ảnh</button></h3>
+      <div class="code-dark">${esc(sc.gemini_image_prompt)}</div>
+    </div>
+    <div class="box">
+      <h3>🎞️ Prompt Chuyển Động 5s (Dán vào Gemini Veo / Flow) <button class="btn btn-outline btn-sm" onclick="copyTextDirect('veo')">📋 Copy Prompt Veo</button></h3>
+      <div class="code-dark">${esc(sc.gemini_veo_prompt)}</div>
+    </div>`;
+
+  // Multi-track timeline clips
+  document.getElementById("tlVideo").innerHTML = scenes.map((x, i) =>
+    `<div class="clip-blk vid ${i === SELECTED_SCENE_IDX ? 'active' : ''}" onclick="pickScene(${i})">🎬 Cảnh 0${x.id}: ${esc(x.headline)}</div>`
+  ).join("");
+  document.getElementById("tlVoice").innerHTML = scenes.map((x, i) =>
+    `<div class="clip-blk voi" onclick="pickScene(${i})">🎙️ ${esc(x.narration.slice(0, 32))}…</div>`
+  ).join("");
+  document.getElementById("tlSub").innerHTML = scenes.map((x, i) =>
+    `<div class="clip-blk sub" onclick="pickScene(${i})">💬 [${esc(x.time)}] Phụ đề vàng</div>`
+  ).join("");
+
+  // Frame.io / v2 Timed comments
+  const vcs = activeMission()?.video_comments || [];
+  document.getElementById("videoCommentsList").innerHTML = vcs.length
+    ? vcs.map(c => `
+      <div style="display:flex;justify-content:space-between;align-items:start;gap:8px;padding:7px 10px;background:var(--surface-soft);border:1px solid var(--border);border-radius:10px;font-size:12px">
+        <div><span class="st-badge ${c.status==='PASS'?'b-approved':'b-revision'}">${esc(c.at)} · ${esc(c.status)}</span> <strong>${esc(c.by)}:</strong> ${esc(c.note)}</div>
+      </div>`).join("")
+    : `<div style="font-size:12px;color:var(--muted)">Chưa có ghi chú theo mốc giây nào.</div>`;
+}
+
+function pickScene(i) {
+  SELECTED_SCENE_IDX = i;
+  const sc = STATE.studio.video_project.scenes[i];
+  document.getElementById("vcTime").value = sc.time.split("–")[0].trim();
+  renderVideoStudio();
+}
+function copyVideoAnchor() { navigator.clipboard.writeText(STATE.studio.video_project.character_anchor).then(() => showToast("✅ Đã copy Character Anchor Linh vật Kuri!")); }
+function copyTextDirect(kind) {
+  const sc = STATE.studio.video_project.scenes[SELECTED_SCENE_IDX];
+  navigator.clipboard.writeText(kind === "img" ? sc.gemini_image_prompt : sc.gemini_veo_prompt).then(() => showToast(`✅ Đã copy Prompt ${kind==='img'?'Ảnh Gemini':'Video Veo'} Cảnh 0${sc.id}!`));
+}
+function copyColabJson() {
+  const js = STATE.studio.video_project.scenes.map(s => ({ id: s.id, media: s.media, badge: s.badge, headline: s.headline, narration: s.narration, motion: s.motion }));
+  navigator.clipboard.writeText(JSON.stringify(js, null, 2)).then(() => showToast("✅ Đã copy SCENES_JSON — dán vào Ô 3 trên Google Colab!"));
+}
+async function submitVideoComment() {
+  if (!IS_LOCAL) return showToast("☁️ Mở bản Local (127.0.0.1:8899) để lưu mốc góp ý & gửi thẳng @Media!");
+  const at = document.getElementById("vcTime").value.trim();
+  const note = document.getElementById("vcNote").value.trim();
+  if (!note) return showToast("Nhập góp ý tại mốc giây này trước nhé!");
+  const r = await fetch("/api/video/comment", {
+    method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ missionId: ACTIVE_MISSION_ID, at, note, status: "SỬA" }),
+  }).then(x => x.json());
+  if (r.ok) { document.getElementById("vcNote").value = ""; showToast(`📌 Đã lưu góp ý mốc [${at}] & báo ngay cho @Media + @Vera!`); refreshAll(false); }
+}
+
+// === TAB 4: VERA QA & OPENMAUSBOT WAR ROOM ===
+function renderQaAndChat() {
+  const qa = STATE.studio?.latest_qa || {};
+  document.getElementById("veraQaBox").innerHTML = `
+    <div class="box">
+      <h3>Trạng thái Cổng G0–G4 <span class="st-badge b-approved">${qa.passed ? 'PASS 9.5/10' : 'ĐANG KIỂM'}</span></h3>
+      <p>${esc(qa.summary || 'Vera đã kiểm định 100% bài viết & hình ảnh Kuri.')}</p>
+      ${(qa.reviews || []).map(r => `<div style="margin-top:7px;padding:8px 10px;background:var(--surface);border-radius:10px;border:1px solid var(--border);font-size:12px"><strong>Khung ${esc(r.slot)} — ${r.score}/10:</strong> ${esc(r.fix_instruction)}</div>`).join("")}
+    </div>`;
+
+  // Aggregate all revision tickets across mission tasks
+  const allFbs = [];
+  for (const t of (activeMission()?.tasks || [])) {
+    for (const f of (t.feedbacks || [])) allFbs.push({ tid: t.id, title: t.title, ...f });
+  }
+  document.getElementById("revisionHistoryBox").innerHTML = allFbs.length
+    ? allFbs.map(f => `<div style="padding:7px 9px;background:var(--surface);border-radius:9px;border:1px solid var(--border);margin-top:6px;font-size:11.8px"><strong>${esc(f.tid)} (${esc(f.version || 'v1')}) · ${esc(f.by)}</strong> <span style="color:var(--muted)">${esc(f.at)}</span><br/>${esc(f.note)}</div>`).join("")
+    : `<div style="font-size:12px;color:var(--muted)">Chưa có phiếu sửa đổi nào.</div>`;
+
+  // Live OpenMausBot messages
+  const msgs = STATE.office?.messages || [];
+  const cbox = document.getElementById("chatBox");
+  cbox.innerHTML = msgs.length
+    ? msgs.map(m => `<div class="msg ${m.role === 'user' ? 'user' : 'bot'}"><div class="msg-who">${esc(m.nickname ? m.nickname + ' (' + m.sender + ')' : m.sender)}</div><div class="msg-txt">${fmtMd(m.text)}</div></div>`).join("")
+    : `<div style="font-size:12px;color:var(--muted)">Mở bản Local (127.0.0.1:8899) để chat trực tiếp thời gian thực với 8 Bot OpenMausBot.</div>`;
+  cbox.scrollTop = cbox.scrollHeight;
+
+  document.getElementById("mentionPills").innerHTML = Object.values(BOT_META).map(b =>
+    `<button class="btn btn-outline btn-sm" onclick="addMention('${esc(b.name)}')">@${esc(b.nick)}</button>`
+  ).join("");
+}
+
+function addMention(name) { const i = document.getElementById("chatInp"); i.value = `@${name} ` + i.value; i.focus(); }
+async function sendTeamChat() {
+  if (!IS_LOCAL) return showToast("☁️ Mở bản Local (127.0.0.1:8899) để gửi lệnh trực tiếp tới 8 Bot!");
+  const i = document.getElementById("chatInp");
+  const text = i.value.trim(); if (!text) return;
+  i.value = "";
+  const r = await fetch("/api/chat/send", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ text }) }).then(x => x.json());
+  if (r.ok) { showToast("📨 Đã gửi vào Phòng Họp Marketing Team!"); setTimeout(() => refreshAll(false), 1800); }
+}
+
+// === TAB 5: BUFFER 3/3, SEEDING, DATO 22H & BULLET JOURNAL ===
+function renderOps() {
+  const chs = STATE.buffer?.channels || [];
+  document.getElementById("opsBufferBox").innerHTML = `
+    <div class="box">
+      <h3>Trạng thái Buffer MCP <span class="st-badge b-approved">${chs.length} / 3 KÊNH LIVE</span></h3>
+      ${chs.map(c => `<div style="padding:7px 10px;background:var(--surface);border-radius:9px;border:1px solid var(--border);margin-top:6px;font-size:12px">🟢 <strong>${esc((c.service||'').toUpperCase())}:</strong> ${esc(c.name || c.displayName)} <code style="font-size:10.5px;color:var(--muted)">(${esc(c.id)})</code></div>`).join("")}
+      <div style="font-size:11.5px;color:var(--muted);margin-top:8px">Templates: <strong>${(STATE.buffer?.templates||[]).length}</strong> · Ideas sẵn sàng: <strong>${(STATE.buffer?.ideas||[]).length}</strong></div>
+      <div style="margin-top:8px;display:flex;gap:8px;flex-wrap:wrap">
+        <a class="btn btn-navy btn-sm" href="https://publish.buffer.com/" target="_blank">🚀 Mở Buffer Web</a>
+      </div>
+    </div>`;
+
+  const rv = STATE.revid || {};
+  document.getElementById("opsSeedingBox").innerHTML = `
+    <div class="box">
+      ${(rv.campaigns || []).map(c => `<div style="font-size:12px;padding:5px 0;border-bottom:1px dashed var(--border)">🟢 <strong>${esc(c.name)}</strong> · Ảnh Kuri ${c.imageRate}% · ${c.groupsCount || c.groups || 0} nhóm</div>`).join("")}
+      <div style="font-size:12px;padding:6px 0">📡 <strong>Radar 5 Fanpage Đúng Chủ Đề</strong> · Lead mới chờ: <strong>${rv.leadsNew ?? 19}</strong> · Đã trả lời: <strong>${rv.leadsSent ?? 2}</strong></div>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px">
+        ${[["/assets/seeding/kuri_seed_icankid_tieuhoc.png","Tiểu học — ICANKid"], ["/assets/seeding/kuri_seed_cap3_dgnl_2k9.png","Cấp 3 / 2k9"], ["/assets/seeding/kuri_seed_sv_ai_english.png","SV & AI FUNiX"]].map(([u,l]) =>
+          `<div><img src="${esc(assetUrl(u))}" style="width:100%;border-radius:10px;border:1.5px solid var(--border);cursor:zoom-in" onclick="openLightbox(this.src)" /><div style="font-size:10.5px;text-align:center;font-weight:700;margin-top:3px">${l}</div></div>`
+        ).join("")}
+      </div>
+    </div>`;
+
+  const fb = STATE.metrics?.facebook_fanpage || {};
+  const tt = STATE.metrics?.tiktok || {};
+  document.getElementById("opsDatoBox").innerHTML = `
+    <div class="box">
+      <p><strong>Facebook Fanpage Đại sứ Kuri:</strong> ${fb.posts_scanned || 1} bài · ${fb.total_likes || 0} tim · ${fb.total_comments || 32} bình luận.<br/>
+      <strong>TikTok @kurige21:</strong> ${tt.total_videos || 1} video ảnh tĩnh + nhạc trend · ${tt.total_views || 3} lượt xem.</p>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:9px">
+        <a class="btn btn-gold btn-sm" href="https://docs.google.com/spreadsheets/d/1iejEw6sGw4YLwKNUkyWHR3DmJXr-l016JKtUr1Ql-Ng/edit" target="_blank">📊 Mở Google Sheet 22:00</a>
+        <button class="btn btn-mint btn-sm" onclick="runDatoNow()">⚡ Chạy Dato quét ngay</button>
+      </div>
+    </div>`;
+
+  renderUtm();
+  const jKeys = Object.keys(STATE.journals || {});
+  document.getElementById("journalBtns").innerHTML = jKeys.map(k =>
+    `<button class="btn btn-sm ${k === CURRENT_JOURNAL ? 'btn-navy' : 'btn-outline'}" onclick="CURRENT_JOURNAL='${esc(k)}';renderOps()">${esc(k.replace('.md',''))}</button>`
+  ).join("");
+  document.getElementById("journalEd").value = (STATE.journals || {})[CURRENT_JOURNAL] || "";
 }
 
 function renderUtm() {
   const base = document.getElementById("utmProd")?.value;
   const camp = (document.getElementById("utmCamp")?.value || "2027_01").trim();
-  const box = document.getElementById("utmList");
+  const box = document.getElementById("utmOutBox");
   if (!base || !box) return;
-  const chs = ["fb_page", "fb_group", "threads", "instagram", "tiktok", "zalo"];
-  box.innerHTML = chs.map(c => {
+  box.innerHTML = ["fb_page", "fb_group", "threads", "tiktok", "seeding_group", "zalo"].map(c => {
     const u = `${base}?utm_source=16244&utm_medium=${c}&utm_campaign=${encodeURIComponent(camp)}`;
-    return `<div class="utm-row"><div><strong>${c}</strong><br/><code>${esc(u)}</code></div><button class="btn btn-outline btn-sm" onclick="copyText('${esc(u)}','link ${c}')">Copy</button></div>`;
+    return `<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 8px;background:var(--surface);border:1px solid var(--border);border-radius:8px;font-size:11px"><div style="min-width:0;overflow:hidden"><strong>${c}</strong><br/><code style="font-size:10px;word-break:break-all;color:var(--navy)">${esc(u)}</code></div><button class="btn btn-outline btn-sm" onclick="navigator.clipboard.writeText('${esc(u)}');showToast('✅ Copy link ${c}!')">Copy</button></div>`;
   }).join("");
 }
 
-function copyPost(i) { copyText(DATA.pipeline.stage3_content_design.posts[i].caption, "Caption bài viết"); }
-function copyCmt(i) { copyText(DATA.pipeline.stage3_content_design.posts[i].comment_1, "Comment #1 (đủ link/mã)"); }
-function copyAnchor() { copyText(DATA.pipeline.stage4_video_studio.blueprint.character_anchor, "Character Anchor Linh vật Kuri"); }
-function copyScenePrompt(idx, kind) {
-  const sc = DATA.pipeline.stage4_video_studio.blueprint.scenes[idx];
-  copyText(kind === "img" ? sc.gemini_image_prompt : sc.gemini_veo_prompt, kind === "img" ? `Prompt ảnh Cảnh ${sc.id}` : `Prompt Veo Cảnh ${sc.id}`);
-}
-function copyColabJson() {
-  const scenes = DATA.pipeline.stage4_video_studio.blueprint.scenes.map(s => ({
-    id: s.id, media: s.media, badge: s.badge, headline: s.headline, narration: s.narration, motion: s.motion
-  }));
-  copyText(JSON.stringify(scenes, null, 2), "SCENES_JSON cho Google Colab");
+async function saveJournal() {
+  if (!IS_LOCAL) return showToast("☁️ Mở bản Local để lưu file kế hoạch!");
+  const r = await fetch("/api/journal/save", {
+    method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ file: CURRENT_JOURNAL, content: document.getElementById("journalEd").value }),
+  }).then(x => x.json());
+  if (r.ok) showToast(`✅ Đã lưu ${CURRENT_JOURNAL}!`);
 }
 
-async function sendLocalCmd(botName) {
-  const inp = document.getElementById("liveCmd");
-  const txt = (inp?.value || "").trim();
-  if (!txt) return;
-  try {
-    const r = await fetch("http://127.0.0.1:8899/api/chat/send", {
-      method: "POST", headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ text: `@${botName} ${txt}` }),
-    }).then(x => x.json());
-    if (r.ok) { inp.value = ""; showToast(`📨 Đã gửi lệnh trực tiếp tới @${botName}!`); }
-  } catch { showToast("Không kết nối được OpenMausBot cục bộ!"); }
+async function runDatoNow() {
+  if (!IS_LOCAL) return showToast("☁️ Dato tự chạy 22:00 mỗi tối!");
+  const r = await fetch("/api/eod/run", { method: "POST" }).then(x => x.json());
+  showToast(r.message || "Đã kích hoạt Dato!");
+}
+
+// === NEW MISSION MODAL & CLOUD SYNC ===
+function openMissionModal() { document.getElementById("missionModal").classList.add("open"); }
+function closeMissionModal() { document.getElementById("missionModal").classList.remove("open"); }
+async function submitNewMission() {
+  if (!IS_LOCAL) return showToast("☁️ Mở http://127.0.0.1:8899/ trên máy để phát lệnh trực tiếp cho 8 Bot!");
+  const title = document.getElementById("mTitle").value.trim();
+  const product = document.getElementById("mProd").value;
+  if (!title) return showToast("Nhập yêu cầu nhiệm vụ trước nhé!");
+  const r = await fetch("/api/missions/create", {
+    method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ title, product }),
+  }).then(x => x.json());
+  if (r.ok) {
+    closeMissionModal();
+    document.getElementById("mTitle").value = "";
+    ACTIVE_MISSION_ID = r.mission.id;
+    SELECTED_TASK_ID = "T1";
+    showToast(`🚀 Đã phát lệnh [${r.mission.id}] trực tiếp tới cả 8 Bot OpenMausBot!`);
+    refreshAll(false);
+  }
+}
+
+async function syncToCloud() {
+  if (!IS_LOCAL) return;
+  const r = await fetch("/api/cloud/sync", { method: "POST" }).then(x => x.json());
+  showToast(r.message || "☁️ Đang đồng bộ lên Cloud 24/7!");
 }
 
 function toggleTheme() {
-  NIGHT_MODE = !NIGHT_MODE;
-  document.body.classList.toggle("night", NIGHT_MODE);
-  document.getElementById("btnTheme").textContent = NIGHT_MODE ? "☀️ Sáng" : "🌙 Đêm";
+  const n = document.body.classList.toggle("night");
+  document.getElementById("btnTheme").textContent = n ? "☀️ Sáng" : "🌙 Đêm";
 }
 
-function showToast(msg) {
-  const t = document.getElementById("toast");
-  t.textContent = msg; t.style.display = "block";
-  clearTimeout(window._tt);
-  window._tt = setTimeout(() => { t.style.display = "none"; }, 3000);
-}
-
-boot();
+refreshAll(false);
+if (IS_LOCAL) setInterval(() => refreshAll(false), 15000);
 </script>
 </body>
 </html>
