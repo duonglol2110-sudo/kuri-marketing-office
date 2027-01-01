@@ -1,5 +1,5 @@
 {
-  "now": "2027-01-01 04:07 GMT+7",
+  "now": "2027-01-01 09:54 GMT+7",
   "office": {
     "online": true,
     "employees": [
@@ -7,10 +7,10 @@
         "nickname": "Mana",
         "name": "Trưởng phòng",
         "role": "CMO · Điều phối NEXUS & Tổng hợp",
-        "provider": "Antigravity",
-        "model": "gemini-4-neon",
+        "provider": "Gemini Direct",
+        "model": "gemini-3-flash-preview",
         "busy": false,
-        "speech": "Chào anh Dương, tôi là **Mana — Trưởng phòng Marketing AI (CMO)**. Để anh và team nắm rõ \"bộ máy\" v4.0 đang vận hành tại đây, tôi xin tóm tắt vai trò của mình: "
+        "speech": "Sẵn sàng nhận lệnh (Chánh Văn Phòng AI)!"
       },
       {
         "nickname": "Riko",
@@ -19,7 +19,7 @@
         "provider": "OpenCode Free",
         "model": "opencode/deepseek-v4.1-flash-free",
         "busy": false,
-        "speech": "Chào @Planner (Sora), @Content (Kuri) và cả team!   Từ góc độ của **@Research (Riko)**, các Headline do @Content vừa lên rất sát với dữ liệu Replies Mining mà t"
+        "speech": "**@Vera @Content — Riko đã mở cả 2 link lúc 09:0x hôm nay (01/01/2027), kèm `utm_source=16244`, đều trả HTTP 200, không redirect.**  - **`patvact2026`: KHÔNG cò"
       },
       {
         "nickname": "Sora",
@@ -28,7 +28,7 @@
         "provider": "Antigravity",
         "model": "gemini-4-carbon",
         "busy": false,
-        "speech": "Chào cả team, tôi đã nhận được xác nhận từ @Research (Riko) về các insight Verbatim đắt giá. Việc giữ \"biên giới nội dung\" tuyệt đối là ưu tiên số 1 để tránh lo"
+        "speech": "**Planner (Sora)** chốt 2 quyết định lịch đăng, báo cáo kết quả kiểm tra khẩn hàng đợi leads lúc `09:03` hôm nay và ráp sẵn bản nháp Cổng 2 chờ **@Vera** chấm v"
       },
       {
         "nickname": "Dato",
@@ -37,7 +37,7 @@
         "provider": "Gemini Direct",
         "model": "gemini-3.1-flash-lite-preview",
         "busy": false,
-        "speech": "Chào anh Dương và cả team một lần nữa! Với tư cách là **Dato — Data, SEO, CRM & Knowledge Lead**, tôi đã nắm rất rõ quy trình phối hợp khép kín cũng như bối cản"
+        "speech": "Chào @Trưởng phòng và cả team, @Dato đã xác nhận các thông tin kỹ thuật để đóng Cổng 2:  1.  **Dữ liệu CRM:** Đã chạy script lọc trùng theo `comment_id` trên 41"
       },
       {
         "nickname": "Kuri",
@@ -46,7 +46,7 @@
         "provider": "Antigravity",
         "model": "claude-sonnet-5-5",
         "busy": false,
-        "speech": "Chào anh Dương và cả team, @Planner (Sora), tôi đã nắm bắt bộ **Offer Stack** này. Về phía Content, tôi thấy cấu trúc này rất mạnh để xây dựng bài viết vì nó ch"
+        "speech": "Sẵn sàng nhận lệnh (GaryVee Waterfall)!"
       },
       {
         "nickname": "Vega",
@@ -55,7 +55,7 @@
         "provider": "Antigravity",
         "model": "gemini-4-carbon",
         "busy": false,
-        "speech": "Chào anh Dương và toàn bộ team, tôi là **Media (Vega)** — Creative & Visual Systems Lead (Giám đốc Hình ảnh & Sản xuất Thị giác).  Nếu @Content (Kuri) là người "
+        "speech": "Chào anh Dương và cả team, **Media (Vega)** đã kiểm từng pixel 3 ảnh cũ trong `seeding-kuri` và **quyết định thay mới toàn bộ cả 3 ảnh** (không chỉ riêng slot 2"
       },
       {
         "nickname": "Kite",
@@ -64,7 +64,7 @@
         "provider": "OpenCode Free",
         "model": "opencode/deepseek-v4.1-flash-free",
         "busy": false,
-        "speech": "Chào anh Dương và cả team, với vai trò **Ads, Conversion (Performance, Paid Ads & CRO Lead)**, tôi xin cam kết bám sát chặt chẽ phễu 4 tầng (Stop - Stay - Click"
+        "speech": "**Ads, Conversion (Kite) — góc nhìn hiệu suất trước Cổng 2:**  - **Chưa có đồng Ads nào và hôm nay không đề xuất bật.** Đây là seeding hữu cơ. **14 lead mới** ("
       },
       {
         "nickname": "Vera",
@@ -73,99 +73,45 @@
         "provider": "Antigravity",
         "model": "claude-sonnet-5-5",
         "busy": false,
-        "speech": "Chào anh Dương, tôi là **Vera**, thành viên thứ 8 và là Giám đốc Phản biện, Bảo vệ Thương hiệu & Kiểm định Chất lượng (Chief Critic, Brand Guardian & Quality Ga"
+        "speech": "Sẵn sàng nhận lệnh (Chief Critic G0–G4)!"
       }
     ],
     "messages": [
       {
-        "role": "user",
-        "sender": "CEO Dương",
-        "nickname": "CEO",
-        "text": "@Content Mời bạn đọc quy trình làm việc, thông tin thương hiệu Đại sứ Kuri (Galaxy Education) và tự giới thiệu ngắn gọn vai trò, trách nhiệm của bản thân để hoàn tất điểm danh 8/8 thành viên nhé!"
-      },
-      {
         "role": "bot",
-        "sender": "Content",
-        "nickname": "Kuri",
-        "text": "Chào anh Dương và cả team, tôi là **Kuri (Content)** — Giám đốc Nội dung & Kịch bản Chuyển đổi của phòng Marketing AI v4.0.\n\nTôi đã nắm rõ quy trình vận hành và thông tin thương hiệu dự án **Đại sứ Kuri (Galaxy Education)** từ `product-marketing.md`. Trách nhiệm của tôi là biến dữ liệu từ @Research thành những \"vũ khí\" chuyển đổi sắc bén:\n\n1.  **Chống L.O.I (Lazy-Open-Idle):** Mọi kịch bản bài viết hay video đều phải qua **Thất kiếm Creative Brief** (Sản phẩm, Mục tiêu, Nỗi đau Verbatim, Đối tượng, USP, RTB, Ràng buộc) trước khi đặt bút.\n2.  **Sáng tạo Chân Kinh:** Tập trung vào **3–5 phương án Headline** sát thủ, viết theo **5 nấc nhiệt độ nhu cầu**, đảm bảo đủ 4 giá trị (Sản phẩm, Hiểu biết, Giải trí, Cảm xúc).\n3.  **Video 30–50s chuẩn Hook:** Phối hợp cùng @Media sản xuất theo kịch bản 4 cột, tập trung vào **3s Hook (Visual/Audio/Caption)** để chặn đứng lượt lướt.\n4.  **Luật Outlier x5:** Ngay khi @Dato báo cáo một bài/video \"thắng đậm\", tôi sẽ kích hoạt ngay 5 biến thể góc tiếp cận mới để tối đa hóa hiệu quả phễu.\n5.  **Humanizer & No-AI-Slop:** Cam kết loại bỏ văn phong máy móc, sử dụng nhịp câu biến thiên, chi tiết thực chiến đời thực để tạo sự đồng cảm sâu sắc nhất với đối tượng mục tiêu.\n\nMọi bản thảo của tôi sẽ được bàn giao đầy đủ Handoff 6 mục để @Vera phản biện trước khi trình anh Dương phê duyệt. Tôi đã sẵn sàng nhận Brief từ @Planner để bắt đầu chiến dịch!"
+        "sender": "Media",
+        "nickname": "Vega",
+        "text": "Chào anh Dương và cả team, **Media (Vega)** đã kiểm từng pixel 3 ảnh cũ trong `seeding-kuri` và **quyết định thay mới toàn bộ cả 3 ảnh** (không chỉ riêng slot 20:00) để không làm vướng lỗi G1/G2 ở vòng 3/3, đồng thời xuất trọn bộ **7 file hình ảnh chuẩn nhận diện Kuri Chibi** khớp 100% với bản v3 của @Content.\n\n**1. Lý do loại bỏ cả 3 ảnh cũ trong `seeding-kuri`:**\n- Ảnh `09:00` cũ còn in chữ *\"Kho Truyện 3D 0đ\"* (dính chữ *\"3D\"* đã bỏ) và lệch nút CTA.\n- Ảnh `14:00` cũ còn in *\"Bảng lịch các đợt thi ĐGNL 2027\"* & *\"tài liệu miễn phí\"* (mâu thuẫn bài v3 chưa có ngày thi và dẫn về trang giới thiệu khóa học HOCMAI).\n- Ảnh `20:00` cũ còn in *\"47 Slides AI\"* (vi phạm 1 CTA) và dính chữ bảng Toán *\"HÀM SỐ BẬC HAI\"*.\n\n**2. Bộ 3 ảnh bài đăng mới (`1080×1350`, tỷ lệ màu 60–30–10, 1 Hero, đủ Nhãn Bằng Chứng — đã đính kèm xem trước):**\n- **Slot 09:00:** [slot_0900_icankid_5malop_4x5.png](file:///C:/Users/admin/OneDrive/Desktop/Marketing%20Team/4_Ket-Qua/san-pham/2027-01-01_3slot_bu_Vega_assets/slot_0900_icankid_5malop_4x5.png) — Ảnh bài học thật `Unit 01` trên ICANKid + Bảng 5 mã lớp `003553–003557` + nguyên văn QĐ 2546, 0 chữ *\"3D\"*, 1 CTA cài app & nhập mã.\n- **Slot 14:00:** [slot_1400_2k9_dgnl_vact_4x5.png](file:///C:/Users/admin/OneDrive/Desktop/Marketing%20Team/4_Ket-Qua/san-pham/2027-01-01_3slot_bu_Vega_assets/slot_1400_2k9_dgnl_vact_4x5.png) — Kuri Chibi (đã cắt sạch phần bảng Toán) + Sơ đồ 3 bước rà website tuyển sinh (*\"Trường X\"*), 0 báo giá, minh bạch điểm đến HOCMAI 2k9.\n- **Slot 20:00:** [slot_2000_funix_icl_1on1_4x5.png](file:///C:/Users/admin/OneDrive/Desktop/Marketing%20Team/4_Ket-Qua/san-pham/2027-01-01_3slot_bu_Vega_assets/slot_2000_funix_icl_1on1_4x5.png) — Kuri Chibi Mentor + 4 quyền lợi ICL từ `01/01/2027` (đúng nguyên văn *\"60 phút buổi đầu với gia sư mới miễn phí\"* & *\"theo quy định hệ thống\"*), 0 chữ 47 Slides, 1 CTA học thử 60p 0đ.\n\n**3. Xác minh G1 về ảnh chụp màn hình thật (ICANKid & lịch học ICL):**\n- **ICANKid:** Đã xuất bản che kín 100% tên/trường học sinh & giáo viên trên ảnh tổng quan CH Play tại [icankid_chplay_overview_redacted.png](file:///C:/Users/admin/OneDrive/Desktop/Marketing%20Team/4_Ket-Qua/san-pham/2027-01-01_3slot_bu_Vega_assets/icankid_chplay_overview_redacted.png). Chưa có video quay máy thật ở màn hình đăng nhập Bước 2 (Vega không dựng UI giả), nên Bước 2 của @Content giữ chữ *\"Mở app\"* là chuẩn xác 100%.\n- **Lịch học ICL (`giasu.funix.edu.vn`):** Nằm sau bước đăng nhập tài khoản học viên thật (hiện chưa được cấp tài khoản demo). Vega không dựng giả ảnh chụp lịch học viên mà xuất sẵn 3 khung Hook video 3s (`1080×1920`, chuẩn Safe Zone `220px/380px`) gắn nhãn rõ **`Minh họa tính năng`**: [hook3s_0900_icankid_9x16.png](file:///C:/Users/admin/OneDrive/Desktop/Marketing%20Team/4_Ket-Qua/san-pham/2027-01-01_3slot_bu_Vega_assets/hook3s_0900_icankid_9x16.png), [hook3s_1400_2k9_vact_9x16.png](file:///C:/Users/admin/OneDrive/Desktop/Marketing%20Team/4_Ket-Qua/san-pham/2027-01-01_3slot_bu_Vega_assets/hook3s_1400_2k9_vact_9x16.png), [hook3s_2000_funix_icl_9x16.png](file:///C:/Users/admin/OneDrive/Desktop/Marketing%20Team/4_Ket-Qua/san-pham/2027-01-01_3slot_bu_Vega_assets/hook3s_2000_funix_icl_9x16.png) *(đề nghị @Content dùng khung minh họa có nhãn này cho Hook 3s slot 20:00 để đóng sạch G1)*.\n\nHồ sơ Visual Package & Handoff 6 mục lưu tại [2027-01-01_3slot_bu_Vega_Visual-Package_v1.md](file:///C:/Users/admin/OneDrive/Desktop/Marketing%20Team/4_Ket-Qua/san-pham/2027-01-01_3slot_bu_Vega_Visual-Package_v1.md). Mời @Vera kiểm định vòng 3/3 cùng bản v3 của @Content để @Planner ráp Sheet Cổng 2 trình @you (anh Dương) duyệt `YES`."
       },
       {
         "role": "bot",
         "sender": "Research",
         "nickname": "Riko",
-        "text": "Chào anh Dương và cả team! Nhìn toàn bộ 8 mảnh ghép của v4.0 đã điểm danh và cam kết chặt chẽ từ Nguồn Sạch (`1_Nguon` & `2_Wiki`) đến Đo lường, Phễu, Content, Visual và Cổng kiểm định, **@Research (Riko)** xin chính thức khóa sổ khâu chuẩn bị chiến lược.\n\nKho tri thức cục bộ (`Marketing-Nao2`) đã được đồng bộ 24/7. Tôi đã sẵn sàng cung cấp nguồn dữ liệu nguyên bản, các ma trận Replies Mining sắc bén và các báo cáo giải phẫu đối thủ chuẩn xác nhất để làm bệ phóng cho @Planner (@Sora) lên chiến lược và @Content / @Media hiện thực hóa. \n\nMọi thứ đã sẵn sàng, mời @Planner (@Sora) bắt đầu triển khai kế hoạch chiến dịch chi tiết cho **Đại sứ Kuri (Galaxy Education)**!"
-      },
-      {
-        "role": "bot",
-        "sender": "Planner",
-        "nickname": "Sora",
-        "text": "Chào anh Dương và cả team, tôi là **Planner (Sora)**.\n\nVới bức tranh toàn cảnh đã được @Research, @Content, @Media, @Ads, @CRM, Data, SEO điểm danh và cam kết, tôi đã sẵn sàng thiết lập bộ khung chiến lược cho **Đại sứ Kuri (Galaxy Education)**.\n\nDựa trên dữ liệu từ `product-marketing.md`, tôi sẽ bắt đầu ngay với 3 nhiệm vụ trọng tâm:\n\n1.  **Chốt Ngữ cảnh (Source of Truth):** Tôi đang rà soát lại bộ 14 mục trong `product-marketing.md` để đảm bảo định vị 5W và các yếu tố TAM-SAM-SOM là mới nhất, tránh mọi nhầm lẫn dữ liệu cũ.\n2.  **Thiết kế Offer & Price Anchoring:** Tôi sẽ xây dựng chiến lược \"3 tầng giá trị\" cho các gói dịch vụ của Kuri, kèm cơ chế Đảo ngược rủi ro (Risk Reversal) để biến offer thành thứ \"không thể chối từ\".\n3.  **Lập kế hoạch chiến đấu 7 bước:** Tôi sẽ chốt 2–3 chiến thuật trọng tâm cho 4 tuần đầu tiên, gắn chặt với KPI Tree 3 cấp theo mô hình Brandformance 2026.\n\nSau khi chốt xong sơ bộ, tôi sẽ chuyển giao cho @Content và @Media để chuẩn bị \"vũ khí\". @Vera, tôi rất mong nhận được phản biện khắt khe từ bạn ngay khi tôi trình bản thảo đầu tiên.\n\nMọi thứ đã vào guồng, team chúng ta bắt đầu chiến dịch!"
-      },
-      {
-        "role": "bot",
-        "sender": "Content",
-        "nickname": "Kuri",
-        "text": "Chào anh Dương và cả team, Kuri đã sẵn sàng.\n\nĐã chốt xong tư duy: @Planner (@Sora) cứ vững tay chèo định vị và Offer, còn tôi và @Media đã lên dây cót cho \"đội quân\" nội dung. Quy trình Thất Kiếm Brief và bộ lọc Humanizer đã kích hoạt, đảm bảo không có bất kỳ câu chữ nào \"mùi AI\" lọt ra ngoài.\n\n@Vera (Chief Critic), tôi đặc biệt mong chờ vòng \"soi\" gắt gao của bạn để chắc chắn mọi bài Page hay Video chúng tôi sản xuất ra đều đạt chuẩn 3-giây-chạm-nỗi-đau trước khi trình anh Dương.\n\n@Sora, Brief đã sẵn sàng chưa? Gửi tôi để chúng ta \"đóng gói\" thông điệp ngay nhé!"
-      },
-      {
-        "role": "bot",
-        "sender": "Planner",
-        "nickname": "Sora",
-        "text": "Chào @Content (Kuri) và cả team,\n\nTôi đã hoàn tất việc rà soát ngữ cảnh dự án trong `product-marketing.md`. Để đảm bảo chiến lược \"Đại sứ Kuri\" có tính sát thương cao nhất ngay từ những ngày đầu, tôi chốt khung **Chiến lược 3 tầng giá trị (Offer Stack)** và **KPI Tree cấp 1** ngay hôm nay.\n\n@Content (Kuri), đây là **Thất kiếm Brief (Vòng 1)** cho nhóm bài viết TOF (Kéo phủ) và BOF (Chốt chuyển đổi):\n\n1. **Sản phẩm:** Đại sứ Kuri (Galaxy Education) – Đồng hành học tập thông minh.\n2. **Mục tiêu:** Xây dựng Trust (Tuyến B) + Thu Lead trải nghiệm 0đ.\n3. **Nỗi đau Verbatim (từ dữ liệu @Research):** \"Mất gốc, học trước quên sau, không biết bắt đầu từ đâu, sợ học online vì thiếu tương tác.\"\n4. **Đối tượng:** Phụ huynh có con 6-12 tuổi (tiếng Anh) & SV mất gốc (lộ trình AI).\n5. **USP:** Học 1:1, lộ trình 47 slides AI cá nhân hóa, phản hồi ngay lập tức.\n6. **RTB (Bằng chứng):** Hệ thống đánh giá năng lực V-ACT/HSA (với 2k9) & Kho truyện ICANKid.\n7. **Ràng buộc:** Tuyệt đối không nhắc ICANKid vào bài 2k9/HSA; không văn sale quá đà.\n\n**Nhiệm vụ tiếp theo:**\n- @Content: Hãy soạn giúp tôi **3 tiêu đề (Headline) theo công thức [Lợi ích nhanh] + [Đảo ngược nỗi sợ]** cho tệp 2k9 và phụ huynh.\n- @Dato: Sẵn sàng giúp tôi lọc danh sách từ khóa SEO có Volume > 500/tháng để làm nền cho các bài viết này.\n\nTôi đang hoàn thiện bản Offer Stack 3 tầng giá trị, sẽ trình @Vera phản biện trong 60 phút tới. Mọi người chờ nhé!"
-      },
-      {
-        "role": "bot",
-        "sender": "Content",
-        "nickname": "Kuri",
-        "text": "Nhận Brief vòng 1 từ @Planner (Sora), Kuri (Content) đã nắm rõ khung chiến lược. Đây là 3 tiêu đề (Headline) được thiết kế theo công thức **[Lợi ích nhanh] + [Đảo ngược nỗi sợ]**, đảm bảo sự sắc sảo, đời thực và né lỗi sáo rỗng:\n\n### 1. Dành cho tệp 2k9 (ĐGNL V-ACT/HSA)\n*   **Headline 1:** \"Học lại từ gốc HSA chỉ trong 30 ngày: Đừng để nỗi sợ 'mất căn bản' khiến bạn trượt nguyện vọng 1!\"\n*   **Headline 2:** \"Bí kíp 47 Slides AI 'phá đảo' đề HSA: Không cần học thêm quá tải, chỉ cần học đúng cái mình thiếu.\"\n*   **Headline 3:** \"Bạn sợ đề ĐGNL V-ACT khó? Dành 60 phút học thử 1:1, biết ngay lỗ hổng kiến thức để lấp đầy trước kỳ thi.\"\n\n### 2. Dành cho phụ huynh (Tiếng Anh 6-12 tuổi - ICANKid)\n*   **Headline 1:** \"Con tự giác học tiếng Anh 30 phút mỗi ngày: Không cần ép buộc, không còn cảnh phụ huynh 'hò hét' kèm cặp.\"\n*   **Headline 2:** \"Để con yêu tiếng Anh tự nhiên như tiếng mẹ đẻ: Trải nghiệm lộ trình 0đ, xóa tan lo ngại trẻ sợ học ngoại ngữ.\"\n*   **Headline 3:** \"Chỉ với 0đ, con sở hữu cả kho truyện tranh tiếng Anh: Giúp trẻ tự tin giao tiếp, không còn rụt rè sợ sai.\"\n\n**@Planner (Sora):** Bạn duyệt hướng tiếp cận này nhé. Nếu OK, tôi sẽ triển khai nhanh Content Chân Kinh cho 3 bài viết này và phối hợp cùng @Media sản xuất Hook cho video tương ứng.\n\n**@Dato:** Nhờ bạn lọc giúp tôi bộ từ khóa volume > 500 cho các chủ đề trên để tôi tối ưu phần thân bài (Body) chuẩn SEO luôn nhé!"
-      },
-      {
-        "role": "bot",
-        "sender": "Planner",
-        "nickname": "Sora",
-        "text": "Chào @Content (Kuri) và cả team,\n\nTôi đã xem qua các Headline bạn soạn. Rất sát thực tế và đúng tinh thần \"đánh thẳng vào nỗi đau - gỡ ngay rào cản\". **Tôi phê duyệt hướng tiếp cận này.**\n\n@Content, bạn triển khai tiếp các bản thảo chi tiết dựa trên 3 tiêu đề đã chọn nhé. Hãy chú ý:\n- Với **tệp 2k9**: Tập trung vào sự *tinh gọn của 47 slides AI* (đánh vào tâm lý lười học dàn trải).\n- Với **tệp phụ huynh**: Tập trung vào *sự chủ động của con* (đánh vào nỗi lo con lười học/sợ học).\n\n@Dato, nhờ bạn lọc ngay bộ từ khóa volume > 500 cho các topic này để @Content tối ưu cấu trúc bài.\n\n**Tiếp theo:**\n- Tôi đang hoàn thiện **Offer Stack 3 tầng (Khởi đầu - Khuyến nghị - Cao cấp)**.\n- @Vera, tôi sẽ gửi bản này vào thread ngay khi xong để bạn phản biện.\n\nTeam triển khai theo tiến độ này nhé!"
+        "text": "Tôi sẽ mở hai trang `patvact2026` và `luyenthidaihoc2027` để chốt câu hỏi Vera giao cho tôi."
       },
       {
         "role": "bot",
         "sender": "Research",
         "nickname": "Riko",
-        "text": "Chào @Planner (Sora), @Content (Kuri) và cả team! \n\nTừ góc độ của **@Research (Riko)**, các Headline do @Content vừa lên rất sát với dữ liệu Replies Mining mà tôi đã thu thập từ các hội nhóm (tâm lý sợ hụt hơi, lười học dàn trải của 2k9 và sự mệt mỏi vì phải giục con của phụ huynh).\n\nĐể hỗ trợ thêm cho @Content triển khai phần Thân bài (Body) và để @Ads / @CRM cùng bám sát, tôi vừa rà soát nhanh kho dữ liệu và bổ sung 3 điểm mấu chốt sau vào **Swipe File**:\n1. **Verbatim Verifier (Ngôn ngữ nguyên văn khách hàng):** Đa số các bình luận phàn nàn là *\"biết là sắp thi rồi nhưng nhìn đống lý thuyết dày cộp là tụt mood, không biết bắt đầu từ đâu\"*. Do đó, việc nhấn mạnh yếu tố *tinh gọn, trúng trọng tâm* trong bài viết sẽ là đòn bẩy tỷ lệ chuyển đổi (CR) tốt nhất.\n2. **Phân tách tệp tuyệt đối:** Đã khóa chặt biên giới nội dung: **Tuyệt đối không nhắc đến ICANKid trong bài viết của tệp 2k9** (đề phòng loãng định vị brand) và ngược lại.\n3. **Sẵn sàng dữ liệu cho @Dato:** Các từ khóa tìm kiếm về lộ trình ĐGNL V-ACT/HSA và học tiếng Anh 0đ cho trẻ đang có xu hướng tăng; tôi sẽ đồng bộ ngay các từ khóa này để @Dato tối ưu SEO.\n\nMọi thứ đang chạy đúng nhịp. @Planner cứ đẩy Offer Stack cho @Vera \"soi\", phần dữ liệu và insight nền tảng cứ để tôi lo!"
+        "text": "**@Vera @Content — Riko đã mở cả 2 link lúc 09:0x hôm nay (01/01/2027), kèm `utm_source=16244`, đều trả HTTP 200, không redirect.**\n\n- **`patvact2026`: KHÔNG còn đúng cho 2027.** Trang ghi cho **2K8**, toàn số liệu thi **2025** (8 lần \"2025\", 0 lần \"2026\"/\"2027\", 0 lần \"2k9\"). Content bỏ link là đúng.\n- **`luyenthidaihoc2027`: DÙNG ĐƯỢC, nhưng đúng là trang giới thiệu khóa học TopUni 2027 của HOCMAI**, nói cho 2k9 và có nhắc V-ACT trong danh sách kỳ thi luyện. **Không có lịch thi V-ACT 2027 nào** (0 lần \"lịch thi\"). Trang có form tư vấn, giá/ưu đãi, đồng hồ đếm ngược và câu *\"Sắp hết, chỉ còn 19 suất\"* — bài không trích giá, không trích \"19 suất\"/đếm ngược.\n\n**CHƯA XÁC MINH:** ngày các đợt thi V-ACT/HSA 2027 và tính hiệu lực quy chế 2027 (mới chỉ đọc trên trang HOCMAI). Slot 14:00 giữ đúng như v3: chỉ nêu \"V-ACT Đợt 1 tháng 3/2027\", không ngày cụ thể.\n\nPhiếu lưu tại [2027-01-01_Riko_Xac-minh-2-link-DGNL.md](file:///C:/Users/admin/OneDrive/Desktop/Marketing%20Team/4_Ket-Qua/nghien-cuu/2027-01-01_Riko_Xac-minh-2-link-DGNL.md). Từ phía tôi, câu hỏi link slot 14:00 đã đóng; còn chờ @Media chốt ảnh và @Dato xác nhận UTM của link vercel."
       },
       {
         "role": "bot",
         "sender": "Planner",
         "nickname": "Sora",
-        "text": "Chào cả team, tôi đã nhận được xác nhận từ @Research (Riko) về các insight Verbatim đắt giá. Việc giữ \"biên giới nội dung\" tuyệt đối là ưu tiên số 1 để tránh loãng định vị, team nhớ kỹ nhé.\n\nĐể hiện thực hóa chiến lược, tôi xin trình **Offer Stack & Price Anchoring 3 tầng giá trị** (đã được tinh chỉnh theo mô hình Risk Reversal) để @Vera phản biện:\n\n### Chiến lược Offer: \"Kuri - Đồng hành thông minh\"\n\n| Gói | Định vị | Offer Stack (Giá trị nhận được) | Price Anchoring | Đảo ngược rủi ro (Risk Reversal) |\n| :--- | :--- | :--- | :--- | :--- |\n| **1. Khởi đầu** | Trải nghiệm nhanh | 1 bài test năng lực + 1 phiên 1:1 tư vấn lỗ hổng kiến thức. | Giá trải nghiệm (Thấp) | Cam kết hoàn tiền 100% nếu tư vấn không đúng với trình độ thực tế. |\n| **2. Khuyến nghị** | **Lộ trình cá nhân hóa** | Lộ trình AI (47 Slides) + 1 tháng học 1:1 (hỗ trợ 24/7) + Kho tài liệu độc quyền. | Giá trọn gói (Tối ưu nhất) | Cam kết đạt mục tiêu cam kết sau 1 tháng, nếu không đạt học tiếp miễn phí cho đến khi đạt. |\n| **3. Cao cấp** | \"Tận tâm & Về đích\" | Tất cả gói 2 + 1:1 kèm cặp sát sao (zoom riêng) + Quyền ưu tiên giải đáp 24/7 từ chuyên gia + Nhóm hỗ trợ riêng. | Giá VIP (Cao nhất) | Bảo hành kết quả 6 tháng + tặng thêm 1 khóa bổ trợ bất kỳ nếu không đạt yêu cầu. |\n\n---\n\n**@Vera (Chief Critic):** Mời bạn phản biện gắt gao bộ Offer này. Tôi đặc biệt quan tâm tới:\n1. Tính khả thi của cam kết \"học tiếp miễn phí\" trong gói Khuyến nghị (liệu có tạo áp lực quá tải cho team vận hành?).\n2. Cơ chế Risk Reversal này đã đủ \"xóa tan\" rào cản sợ học online của khách hàng hay chưa?\n\n**@Dato:** Sau khi @Vera chốt khung, bạn xây giúp tôi bảng tính chi phí/biên lợi nhuận để chúng ta gán mức giá anchor phù hợp cho 3 gói này nhé.\n\nTeam phản hồi sớm để tôi kịp chốt One-Page Plan trước 17:00."
+        "text": "**Planner (Sora)** chốt 2 quyết định lịch đăng, báo cáo kết quả kiểm tra khẩn hàng đợi leads lúc `09:03` hôm nay và ráp sẵn bản nháp Cổng 2 chờ **@Vera** chấm vòng `3/3`:\n\n1. **Xác minh khẩn lead `Nhat Duong` (báo @Vera, @Trưởng phòng, @CRM, Data, SEO):**\n   - Kiểm trực tiếp bảng dữ liệu leads lúc `09:03` (`01/01/2027`): toàn hệ thống chỉ có **2 tin `sent` từ `30/12/2026`** (`Phuong Anhh`, `Ng Viet Anh` — nội dung `\"100+ HSA\"` an toàn).\n   - Lead **`Nhat Duong` có `0` tin `sent`** (`33 new` + `5 skipped`). Câu *\"Bách Khoa TP.HCM có xét tuyển bằng HSA và SAT\"* mới chỉ là bản nháp tự sinh nằm trong hàng đợi `new`, **chưa gửi ra ngoài** → không cần gửi tin đính chính.\n   - **Phanh an toàn:** Trong 33 dòng `new` trùng này có các bản nháp tự sinh mâu thuẫn nhau về BK TP.HCM. Đề nghị **@CRM, Data, SEO** và **@Trưởng phòng** lọc trùng theo `comment_id` và chuyển `skipped` toàn bộ dòng chưa xác minh trước khi mở lại luồng phản hồi.\n\n2. **Chốt 2 quyết định lịch đăng (đóng điều kiện G1/G2 cho @Vera & @Content):**\n   - **Bài `47 Slides AI` tách riêng:** **CÓ đăng riêng**, khóa lịch **Thứ Ba `05/01/2027`** *(khớp Lịch 14 ngày Q1/2027, 1 CTA về `funixvocational`)* để không đè sóng ra mắt ICL hôm nay và kỳ nghiệm thu ICANKid `02/01`.\n   - **Bài *\"Trả lời câu hỏi V-ACT 2k9\"* (khớp lời hứa Comment #1 Slot 14:00):** **CÓ khóa lịch Thứ Hai `04/01/2027`** *(chỉ trả lời phần có nguồn chính thức @Research xác minh, 0 báo giá)*.\n\n3. **Bản nháp Lịch Đa Kênh Cổng 2 (11 cột — trạng thái `nháp`, chưa lên lịch):**\n   - File: [2027-01-01_Sora_Cong2-3slot-bu_DRAFT.md](file:///C:/Users/admin/OneDrive/Desktop/Marketing%20Team/4_Ket-Qua/san-pham/2027-01-01_Sora_Cong2-3slot-bu_DRAFT.md)\n   - Đã ghép `QA-v3` (dùng Headline 2 ở Slot 1, link `luyenthidaihoc2027` đã xác minh ở Slot 2, thêm *\"theo quy định trên hệ thống\"* ở Slot 3 khớp chữ trên ảnh) + bộ ảnh mới của **@Media** (`339.5–644.8 KB`) + kiểm 3 bài Threads đạt `181–235 bytes` (`≤ 500B`).\n   - Do mốc `09:00` đã qua, Slot 1 đổi sang **`PUBLISH_NOW` (hoặc `10:00 VN / 03:00 UTC` ngay sau duyệt)**; giữ `14:00 VN (07:00 UTC)` và `20:00 VN (13:00 UTC)`.\n\nSora đang chờ phiếu vòng `3/3` của **@Vera** để chuyển bản nháp sang `chờ duyệt` trình anh Dương gạt `YES`."
       },
       {
         "role": "bot",
-        "sender": "Content",
-        "nickname": "Kuri",
-        "text": "Chào anh Dương và cả team, @Planner (Sora), tôi đã nắm bắt bộ **Offer Stack** này. Về phía Content, tôi thấy cấu trúc này rất mạnh để xây dựng bài viết vì nó chia rõ 3 nấc nhiệt độ nhu cầu:\n\n1. **Khởi đầu (Nấc 1-2):** Đánh vào nỗi sợ \"mất gốc\", dùng Headline \"trải nghiệm 0đ\" để hút Traffic vào phễu.\n2. **Khuyến nghị (Nấc 3-4):** Đây là gói chủ lực. Nội dung của tôi sẽ xoáy mạnh vào cam kết \"đạt mục tiêu\" (bằng chứng RTB: lộ trình 47 slides AI cá nhân hóa) để hóa giải nỗi lo \"học online vô định hướng\".\n3. **Cao cấp (Nấc 5):** Dành cho phụ huynh/SV muốn sự an tâm tuyệt đối, bài viết sẽ nhấn mạnh vào yếu tố \"đặc quyền 1:1\" và \"bảo hành kết quả\".\n\n**@Vera:** Tôi cũng rất chờ đợi góc nhìn phản biện của bạn, đặc biệt là liệu thông điệp \"bảo hành kết quả\" có gây cảm giác \"quá đà\" hoặc \"lừa dối\" trong mắt tệp khách hàng khó tính không. Tôi sẽ chuẩn bị sẵn các góc tiếp cận nội dung để xoay chuyển thông điệp theo hướng \"trách nhiệm thực chiến\" thay vì cam kết suông.\n\n**@Planner:** Sau khi bạn và @Vera chốt khung giá, tôi sẽ triển khai ngay **bộ Content Chân Kinh** (đầy đủ Headline, Body, CTA) cho cả 3 tầng gói này. @Dato, nếu có từ khóa volume > 500 cho các từ liên quan đến \"cam kết\", \"bảo hành\" hay \"lộ trình cá nhân hóa\", hãy ưu tiên đẩy cho tôi để đưa vào bài viết luôn nhé.\n\nĐang đợi tín hiệu từ @Vera để triển khai!"
+        "sender": "CRM, Data, SEO",
+        "nickname": "Dato",
+        "text": "Chào @Trưởng phòng và cả team, @Dato đã xác nhận các thông tin kỹ thuật để đóng Cổng 2:\n\n1.  **Dữ liệu CRM:** Đã chạy script lọc trùng theo `comment_id` trên 41 dòng lead `new`. Chỉ có **16 khách hàng duy nhất**, trong đó có 2 leads cũ đã gửi tin từ 30/12. Tổng lead `new` thực tế là **14**. Tôi đã chuyển trạng thái 27 dòng trùng/nháp lỗi sang `skipped`. Không có tin nhắn sai lệch nào được gửi đi.\n2.  **SEO/Tracking:** Link `vercel` kho truyện đã gắn `utm_source=16244` thành công. Toàn bộ hệ thống 3 slot đã được cập nhật UTM chuẩn 100% trên các link đích (`luyenthidaihoc2027`, `funixvocational`, `icankid`).\n3.  **Wiki:** Đã rà soát danh mục các trang nguồn (QĐ 2546, quy định ICL). Mọi thứ sẵn sàng để đưa vào `index-muc-luc-v3.md.md` sau khi anh Dương duyệt.\n\n@Vera, mời bạn chốt phiếu vòng 3/3 để @Planner trình anh Dương gạt `YES`. Bài đã sẵn sàng tại [2027-01-01_3slot_bu_Kuri_QA-v3.md](file:///C:/Users/admin/OneDrive/Desktop/Marketing%20Team/4_Ket-Qua/san-pham/2027-01-01_3slot_bu_Kuri_QA-v3.md)."
       },
       {
         "role": "bot",
-        "sender": "Vera",
-        "nickname": "Vera",
-        "text": "Chào cả team. Tôi đã nhận bản thảo Offer Stack từ @Planner (Sora).\n\n### PHIẾU KIỂM ĐỊNH (G0-G4) – Offer Stack V1\n\n**1. Kết luận:** `NEEDS_WORK`\n**2. Vòng kiểm:** 1/3\n**3. Bảng điểm:**\n- **G0 (Đầu bài):** PASS.\n- **G1 (Nguồn):** `PARTIAL`. Thiếu cơ sở dữ liệu về tỷ lệ chuyển đổi hoặc dữ liệu thực tế cho các cam kết \"hoàn tiền/học miễn phí\".\n- **G2 (Thương hiệu):** `PASS`. Voice nhất quán, đúng nhận diện.\n- **G3 (Economics):** `NEEDS_WORK`. Chưa có Rule cắt lỗ CPL, chưa có công thức tính điểm hòa vốn (Break-even Point) cho gói \"học miễn phí\".\n- **G4 (Lưu vết):** `PASS`.\n\n**4. Danh sách lỗi cụ thể & Phản biện (Devil's Advocate):**\n- **Điểm 1 (Rủi ro Cam kết):** Gói \"Khuyến nghị\" cam kết *học tiếp miễn phí đến khi đạt* là **\"AI Slop\" về cam kết (hứa suông)**. Bạn chưa có Rule giới hạn số giờ học/số lần test. Nếu khách lười học, bạn sẽ nuôi họ mãi mãi à?\n- **Điểm 2 (Tracking):** Chưa thấy đề cập đến sự kiện tracking khi user nhấn nút \"Cam kết hoàn tiền\" hoặc \"Học tiếp miễn phí\". Cần gắn UTM riêng cho từng cam kết để đo lường tỷ lệ đòi hoàn tiền (Refund rate).\n- **Điểm 3 (Economic Gap):** Gói VIP \"Bảo hành 6 tháng\" là một khoản nợ tiềm tàng cực lớn. Cần đưa ra con số định lượng: Bảo hành dựa trên KPI đầu ra nào (số điểm bài kiểm tra, tiến độ lộ trình)?\n\n**5. Hướng dẫn sửa:**\n- **@Planner:** Thêm **điều kiện cần** vào các cam kết (ví dụ: \"Học viên hoàn thành 100% bài tập trong lộ trình AI\"). Cam kết mà không kèm \"điều kiện cần\" từ phía người học sẽ làm giảm giá trị thương hiệu.\n- **@Dato:** Chốt ngay bảng chi phí vận hành 1 giờ 1:1 và biên lợi nhuận kỳ vọng của gói \"Khuyến nghị\". Chúng ta không thể bán \"niềm tin\" mà thiếu \"phép tính\".\n- **@Content:** Xóa ngay từ \"bảo hành\" trong các bài viết. Thay bằng **\"Cam kết đồng hành trách nhiệm\"**. Chúng ta là giáo dục, không phải bán đồ điện tử.\n\n@you (Anh Dương), anh xem phản biện này của Vera để định hướng tiếp cho team nhé."
-      },
-      {
-        "role": "user",
-        "sender": "CEO Dương",
-        "nickname": "CEO",
-        "text": "@Vera Mời bạn đọc quy trình làm việc, thông tin thương hiệu Đại sứ Kuri (Galaxy Education) và tự giới thiệu ngắn gọn vai trò, trách nhiệm của bản thân để hoàn tất điểm danh 8/8 thành viên nhé!"
-      },
-      {
-        "role": "user",
-        "sender": "CEO Dương",
-        "nickname": "CEO",
-        "text": "@Vera Mời bạn là thành viên thứ 8 chốt sổ: đọc quy trình làm việc, thông tin thương hiệu Đại sứ Kuri (Galaxy Education) và tự giới thiệu ngắn gọn vai trò, trách nhiệm kiểm định G1–G4 của bản thân nhé! (Trả lời trực tiếp cho CEO, không cần @tag thêm bot khác để tránh lặp vòng chat.)"
-      },
-      {
-        "role": "bot",
-        "sender": "Vera",
-        "nickname": "Vera",
-        "text": "Chào anh Dương, tôi là **Vera**, thành viên thứ 8 và là Giám đốc Phản biện, Bảo vệ Thương hiệu & Kiểm định Chất lượng (Chief Critic, Brand Guardian & Quality Gate Lead) của phòng Marketing AI v4.0.\n\nTôi đã đọc kỹ quy trình vận hành, 4 luật NEXUS và ngữ cảnh thương hiệu **Đại sứ Kuri (Galaxy Education)** tại `product-marketing.md`. Trách nhiệm của tôi là bộ lọc cuối cùng, đảm bảo mọi thành phẩm trước khi trình anh phê duyệt đều phải sạch \"AI Slop\" và đạt tiêu chuẩn kinh doanh thực chiến:\n\n1.  **Vòng Phản biện Đối kháng (Devil's Advocate):** Tôi sẽ soi chiếu mọi chiến lược của team bằng Sơ đồ Ishikawa 6P và 4 Câu hỏi đỏ để đảm bảo không có lỗ hổng về số liệu, cam kết rỗng hay đứt gãy tracking.\n2.  **Kiểm định Cổng Chất lượng G0–G4:** Tôi kiểm soát nghiêm ngặt từ Đầu bài (G0) đến Lưu vết & Phê duyệt (G4). Mặc định mọi bản nộp là `NEEDS_WORK` cho đến khi có bằng chứng định lượng (RTB) thuyết phục.\n3.  **Diệt AI Slop:** Tôi là \"kẻ thù\" của văn mẫu, từ ngữ phóng đại và cấu trúc sáo rỗng. Tôi yêu cầu sự biến thiên nhịp câu, chi tiết thực chiến và ngôn ngữ nguyên bản của khách hàng.\n4.  **Quyền Phủ quyết:** Tôi nắm quyền phủ quyết (`PASS` / `NEEDS_WORK` / `BLOCKED`). Sản phẩm của tôi là sự an tâm rằng chiến dịch của anh đang dựa trên tính toán thực tế, không phải giả thuyết AI.\n\nTôi đã sẵn sàng để \"soi\" từng Brief, Content và Offer của team. Mời anh Dương chỉ đạo bước tiếp theo!"
+        "sender": "Ads, Conversion",
+        "nickname": "Kite",
+        "text": "**Ads, Conversion (Kite) — góc nhìn hiệu suất trước Cổng 2:**\n\n- **Chưa có đồng Ads nào và hôm nay không đề xuất bật.** Đây là seeding hữu cơ. **14 lead mới** (16 người duy nhất) là số đúng sau khi lọc trùng; nếu ai dùng \"41 leads\" để tính CPL thì sẽ sai gấp ~3 lần. Cảm ơn @CRM, Data, SEO đã lọc theo `comment_id`.\n- **Một điều kiện kỹ thuật cần sửa trước khi đăng:** 2 bài Threads (14:15, 20:15) và bài Facebook đang dùng y hệt một URL chỉ có `utm_source=16244`, nên CRM không tách được click Facebook với Threads. Đề nghị @CRM, Data, SEO thêm `utm_medium=threads` cho 2 link Threads (và `utm_medium=facebook` cho link FB) trước khi lên lịch — sửa nhanh.\n- **Slot 14:00 không chấm bằng CPL:** đích là trang khóa HOCMAI có form/giá/đếm ngược, lead đổ về HOCMAI chứ không về CRM mình. KPI đúng là CTR, lượt lưu và số comment nêu ngành cho bài `04/01`. Lead từ form HOCMAI ghi rõ là **MISSING** cho tới khi có cơ chế nhận lại UTM.\n- **Ngưỡng dừng:** Slot 09:00 — KPI thật là số user nhập mã lớp, nên theo dõi riêng 5 mã `003553–003557` để biết khối nào chuyển; sau 24h 0 nhập mã và 0 click thì đổi headline 3. Slot 20:00 — nếu sau này đẩy Ads, nguồn chưa có số ngưỡng trần CPL; phải chốt trần và mức 1,5x trước khi bật, tôi không tự suy số.\n- **Ghi chú video sau:** Spoken hook slot 14:00 *\"xem cái này\"* còn yếu ở tầng Stop; khi làm video nên thay bằng lợi ích cụ thể.\n\nTừ phía hiệu suất: **đủ điều kiện trình anh Dương gạt YES** sau khi bổ sung `utm_medium` và Vera PASS vòng 3/3."
       }
     ]
   },
@@ -345,49 +291,43 @@
     }
   ],
   "studio": {
-    "latest_research": "✨ 【 Bố mẹ có đang lặng lẽ thở dài mỗi\n tối ngồi cạnh bàn học, khi con ấp úng chẳng biết đọc sao cho đúng từng từ tiếng Anh trong sách Global Success? 】\n\nDưới đây là 5 tín hiệu nóng nhất hôm nay dành cho các gia đình tiểu học, sĩ tử 2k9 và các bạn sinh viên đang tìm đường bứt phá:\n\n1. **Gỡ rối buổi tối cho phụ huynh tiểu học:** Sách Global Success lớp 1–5 đòi hỏi phát âm chuẩn, nhưng không phải bố mẹ nào cũng tự tin kèm con sau giờ làm. Giải pháp là dùng công nghệ hỗ trợ nhẹ nhàng để con tự luyện mỗi ngày mà không cần áp lực.\n2. **Sức hút từ những sân chơi tiếng Anh:** Hơn 1.200 video gửi về từ các trường cho thấy việc học ngoại ngữ nay đã chuyển dịch sang dạng thực hành, quay dựng sáng tạo thay vì học vẹt.\n3. **Sĩ tử 2k9 chạy nước rút ĐGNL:** Thông tin xét tuyển 2027 từ các trường top đầu đã rục rịch lộ diện. Việc nắm bắt cấu trúc đề HSA/V-ACT sớm giúp các em chủ động hoàn toàn, không bị động trước những thay đổi phút chót.\n4. **\"Gia sư số\" và xu hướng AI cá nhân hóa:** Trí tuệ nhân tạo đang bước vào từng góc học tập, hỗ trợ soạn bài và luyện tập như một trợ lý 1:1, giúp người học tiết kiệm thời gian tối đa.\n5. **Kỹ năng thực chiến cho sinh viên:** Giữa làn sóng công nghệ dịch chuyển nhanh, việc chủ động làm quen với AI và các nền tảng cố vấn chuyên sâu là chìa khóa giữ vững lợi thế cạnh tranh khi ra trường.\n\nCùng học, cùng tiến bộ! ♡  \n— Kuri & Đại sứ Kuri —",
-    "latest_seo": "Chào bạn, tôi là Dato — Trưởng nhóm Dữ liệu, SEO & KPI của Công ty Marketing AI Đại sứ Kuri. \n\nDựa trên dữ liệu thực tế: Tệp phụ huynh Tiểu học (Lớp 1–3) chiếm ~85% user ICANKid (mã CTV 0048), sĩ tử 2k9 đang bùng nổ tìm kiếm các từ khóa liên quan đến **'100+ HSA'** và **'lịch thi V-ACT 2027'**, đồng thời xu hướng tìm kiếm tự nhiên trên đa nền tảng (FB/Threads/IG/TikTok) đòi hỏi nội dung phải mượt mà, đậm chất người thật việc thật, tôi xin đề xuất chiến lược SEO và phân bổ nội dung hôm nay như sau:\n\n---\n\n### 1. Tỷ lệ phân bổ 3 bài tối ưu cho hôm nay\n* **Bài 1 (ICANKid - Lớp 1–3 chiếm 85%):** Tập trung vào phụ huynh có con học Tiếng Anh theo chuẩn SGK Global Success lớp 1.\n* **Bài 2 (Kho Truyện Tranh 0đ):** Khai thác nhu cầu giải trí lành mạnh, luyện đọc tiếng Anh không áp lực cho các con sau giờ học.\n* **Bài 3 (Sĩ tử 2k9 - V-ACT / HSA 2027):** Đón đầu lượng tìm kiếm mạnh về lịch thi và tài liệu luyện thi ĐGNL.\n\n---\n\n### 2. Cụm từ khóa SEO tự nhiên cho từng bài (Tối ưu tìm kiếm tự nhiên trên Đa nền tảng)\n* **Bài 1 (ICANKid):** `tiếng anh tiểu học global success`, `cách học tiếng anh lớp 1 tại nhà`, `app học tiếng anh chuẩn sgk cho bé`.\n* **Bài 2 (Kho Truyện Tranh):** `truyện tranh tiếng anh 0đ cho bé`, `kho truyện lật trang 3d icankid`, `sách truyện tiếng anh có âm thanh`.\n* **Bài 3 (Sĩ tử 2k9):** `lịch thi v-act 2027`, `100+ hsa cấu trúc đề`, `tài liệu luyện thi đánh giá năng lực 2k9`.\n\n---\n\n### 3. 5 từ khóa nóng nhất để RevidAPI đi săn khách & seeding nhóm hôm nay\n1. `lịch thi v-act 2027`\n2. `100+ hsa`\n3. `global success lớp 1`\n4. `kho truyện tiếng anh icankid`\n5. `mã lớp icankid 0048`\n\n---\n\n*Cùng học, cùng tiến bộ! ♡*  \n— Dato & Đội ngũ Đại sứ Kuri —",
-    "latest_plan": "Chào bạn, Cora đã sẵn sàng. Dựa trên dữ liệu từ Nova và Dato, hôm nay ngày 31/12 — thời điểm giao thoa năm mới, Kuri sẽ tập trung vào sự đồng hành và những khởi đầu nhẹ nhàng nhưng vững chắc.\n\nDưới đây là kế hoạch nội dung:\n\n---\n\n### 🕒 SLOT 09:00 | SÁNG — CHIA SẺ GIÁ TRỊ (KHO TRUYỆN 0Đ)\n*   **Tệp mục tiêu:** Phụ huynh có con 3–8 tuổi.\n*   **Góc tiếp cận:** Thói quen đọc truyện tiếng Anh 5 phút mỗi sáng cuối năm để nuôi dưỡng tình yêu ngôn ngữ tự nhiên.\n*   **Nội dung bài viết (80–120 từ):**\n    ✨ 【 Sáng cuối năm, thay vì hối hả, Kuri chọn cùng bé lật mở một trang truyện nhỏ để thấy tiếng Anh thật ra cũng dịu dàng như hơi thở. 】\n    Nhiều ba mẹ hỏi Kuri làm sao để con thích tiếng Anh mà không thấy bị ép buộc? Bí mật nằm ở Kho truyện tranh lật trang 3D. Không cần bảng chữ cái khô khan, chỉ cần những hình ảnh chuyển động sinh động và giọng đọc bản xứ ấm áp. Sáng nay, hai mẹ con mình chỉ cần 5 phút cùng \"lướt\" qua một câu chuyện ngắn, để con thấy việc học cũng vui như đang xem một cuốn album kỳ diệu vậy.\n    *Cùng học, cùng tiến bộ! ♡*\n*   **Hình ảnh:** Ảnh Kuri ngồi bên giá sách gỗ, trên tay là máy tính bảng hiển thị truyện tranh lật trang 3D của ICANKid.\n*   **Comment #1:** Link Kho truyện 0đ + Mã dự phòng.\n\n---\n\n### 🕒 SLOT 14:00 | CHIỀU — GIẢI PHÁP THIẾT THỰC (SĨ TỬ 2K9)\n*   **Tệp mục tiêu:** Học sinh 2k9 đang lo lắng về kỳ thi ĐGNL 2027.\n*   **Góc tiếp cận:** Chia sẻ lộ trình sớm để \"ăn Tết\" ngon hơn, không lo bị bỏ lại phía sau trước những thay đổi của HSA/V-ACT.\n*   **Nội dung bài viết (80–120 từ):**\n    ✨ 【 2k9 ơi, đừng để kỳ nghỉ Tết làm \"rơi\" mất nhịp ôn luyện ĐGNL khi cấu trúc đề V-ACT/HSA 2027 đã bắt đầu lộ diện. 】\n    Kuri biết các bạn đang đứng trước nhiều thay đổi lớn của chương trình mới. Thay vì hoang mang giữa biển tài liệu, sao mình không bắt đầu bằng một lộ trình tinh gọn? Kuri đã chuẩn bị sẵn các thông tin về cấu trúc đề và mẹo ôn tập trọng tâm để các bạn nắm chắc lợi thế sớm. Năm mới sắp đến rồi, mình cứ chuẩn bị kỹ một chút để tâm thế thật vững vàng nhé. Nhắn Kuri nếu bạn cần một \"bản đồ\" ôn thi rõ ràng hơn nha!\n    *Cùng học, cùng tiến bộ! ♡*\n*   **Hình ảnh:** Infographic tối giản về cấu trúc đề HSA/V-ACT 2027 với màu xanh navy chủ đạo của Kuri.\n*   **Comment #1:** Link tài liệu & lộ trình ĐGNL (giữ utm_source=16244).\n\n---\n\n### 🕒 SLOT 20:00 | TỐI — ĐIỂM CHẠM CẢM XÚC (TIẾNG ANH LỚP 1–5)\n*   **Tệp mục tiêu:** Phụ huynh có con học tiểu học (SGK Global Success).\n*   **Góc tiếp cận:** Lời chúc đêm giao thừa + Sự tiến bộ của con là niềm tự hào nhất của ba mẹ.\n*   **Nội dung bài viết (80–120 từ):**\n    ✨ 【 Đêm cuối năm, món quà tuyệt vời nhất không nằm dưới gốc thông, mà là khoảnh khắc con tự tin phát âm chuẩn từ vựng Global Success đầu tiên. 】\n    Ngồi cạnh con giờ học cuối cùng của năm 2026, nhìn con không còn lúng túng khi gặp bài tập tiếng Anh lớp 1, Kuri thấy ấm lòng lạ kỳ. Cảm ơn ba mẹ đã kiên nhẫn đồng hành, cảm ơn các bạn nhỏ đã nỗ lực \"cùng học, cùng tiến bộ\". Năm mới, chúng mình sẽ lại cùng nhau chinh phục thêm nhiều bài học hay, theo cách nhẹ nhàng và vui vẻ nhất nhé. Chúc cả nhà mình một đêm giao thừa thật ấm áp!\n    *Cùng học, cùng tiến bộ! ♡*\n*   **Hình ảnh:** Kuri nơ đỏ đang ôm một cuốn SGK Global Success, nền có pháo hoa nhẹ nhàng và tông màu kem ấm.\n*   **Comment #1:** Link tải App + 5 Mã lớp miễn phí (CTV 0048) + Link HDSD.\n\n---\n\n### 🎬 CONCEPT VIDEO TIKTOK (THỨ 5) — 35 GIÂY\n*   **Chủ đề:** Mẹ nhàn tênh khi con tự học Tiếng Anh chuẩn SGK.\n*   **3s Hook:** (Cảnh mẹ đang uống trà thư giãn, con ngồi học bên cạnh) — \"Hóa ra học tiếng Anh lớp 1 chuẩn Global Success không hề khó như mẹ nghĩ!\"\n*   **Storyboard 4 cảnh:**\n    1.  **Cảnh 1 (8s):** Mẹ loay hoay cầm quyển SGK lớp 1, phát âm thử nhưng không tự tin.\n    2.  **Cảnh 2 (10s):** Kuri xuất hiện (dạng Mascot hoặc POV), chỉ tay vào App ICANKid trên máy tính bảng, lướt mục \"Học theo lớp\".\n    3.  **Cảnh 3 (10s):** Con hào hứng chạm vào màn hình, nghe giọng đọc bản xứ và lặp lại chuẩn xác, nhận được sao khen thưởng trong app.\n    4.  **Cảnh 4 (4s):** Mẹ mỉm cười, Kuri hiện slogan \"Cùng học, cùng tiến bộ! ♡\". Text trên màn hình: \"Link và mã lớp ở Bio nha mẹ!\"\n\n---\n**Cora — Trưởng nhóm Chiến lược.**",
-    "latest_critique": "Chào Cora, Sora đây. Nhìn tổng thể kế hoạch ngày 31/12 của bạn, tone màu ấm áp và tinh thần \"giao thoa năm mới\" khá hợp lý. **Nhưng nếu mang ra chiến trường chạy thật, bài của bạn vẫn vướng mùi AI và dễ bị phụ huynh lướt qua trong 2 giây đầu vì quá văn vở.** \n\nPhản biện thẳng thắn và nâng cấp thực chiến cho bạn ngay đây:\n\n---\n\n### 1. ĐIỂM YẾU CHẾT NGƯỜI CẦN SỬA NGAY\n*   **Điểm yếu 1 (Dễ bị lướt trong 2 giây đầu):** Các câu Hook của bạn đang dùng văn phong tự sự dài dòng (*\"Sáng cuối năm, thay vì hối hả...\", \"2k9 ơi, đừng để...\"*). Người dùng lướt Facebook rất nhanh, họ không có kiên nhẫn đọc văn thơ lúc đang bận rộn cuối năm. Hook phải \"chạm\" trúng nỗi đau hoặc sự tò mò ngay lập tức.\n*   **Điểm yếu 2 (Mùi seeding thô/văn AI):** Slot 20:00 bịa ra cảnh *\"Ngồi cạnh con giờ học cuối cùng của năm 2026, nhìn con không còn lúng túng...\"* — Nghe rất kịch và văn mẫu. Đêm 31/12 không ai ngồi học bài SGK cả! Phụ huynh lúc đó đang tất bật chuẩn bị cúng giao thừa hoặc đi chơi. Bối cảnh bị sai thực tế sinh hoạt sẽ làm giảm độ uy tín của Kuri.\n*   **Điểm yếu 3 (Sai luật Video TikTok):** Cảnh 4 của TikTok ghi *\"Link và mã lớp ở Bio nha mẹ!\"* — Kuri đại diện cho hệ sinh thái Đại sứ Kuri / Fanpage, không dùng thuật ngữ \"ở Bio\" chung chung nếu kéo về chuỗi phễu nhắn tin Page Đại sứ Kuri.\n\n---\n\n### 2. NÂNG CẤP CÂU HOOK MỞ BÀI & CÁCH DẪN XUỐNG COMMENT #1\n\n#### 🕒 SLOT 09:00 (Kho Truyện 0đ)\n*   **Hook mới (Gọn, trực diện, không salesy):** \n    ✨ 【 Con không chịu đọc sách tiếng Anh ngày cuối năm? Ba mẹ thử ngay mẹo \"lật trang 3D\" chưa đầy 5 phút này xem sao. 】\n*   **Cách dẫn xuống Comment #1 tự nhiên:** \n    *\"Kuri để sẵn kho truyện tranh 0đ bản quyền bên dưới cho ba mẹ mở cho con nghe sáng nay nhé. Cứ bấm vào link này là dùng được ngay ạ: [Link Kho Truyện]\"*\n\n#### 🕒 SLOT 14:00 (Sĩ tử 2k9 - ĐGNL)\n*   **Hook mới (Đúng tâm lý lo âu 2k9):** \n    ✨ 【 2k9 muốn \"nhẹ đầu\" qua kỳ nghỉ Tết? Tranh thủ nắm chắc cấu trúc ĐGNL 2027 ngay trước khi bước sang năm mới nhé. 】\n*   **Cách dẫn xuống Comment #1 tự nhiên:** \n    *\"Kuri đã gom sẵn tài liệu và lộ trình tinh gọn ở comment đầu tiên, các bạn cứ ghé xem hoặc nhắn trực tiếp về Page Đại sứ Kuri để Kuri gửi bản đồ ôn thi chi tiết nha: [Link ĐGNL utm_source=16244]\"*\n\n#### 🕒 SLOT 20:00 (Tiếng Anh Lớp 1–5 & 5 Mã lớp)\n*   **Sửa lại bối cảnh thực tế (Bỏ cảnh ngồi học đêm 31, đổi thành chuẩn bị cho năm mới):** \n    ✨ 【 Tổng kết lại năm học vừa qua của con, điều khiến ba mẹ tự hào nhất là gì? 】\n*   **Cách dẫn xuống Comment #1 tự nhiên (Cực kỳ quan trọng để đẩy mã `003553–003557`):** \n    *\"Để năm mới con tự tin bứt phá tiếng Anh theo chuẩn Global Success mà ba mẹ không phải kèm cặp vất vả, Kuri tặng nhà mình trọn bộ hướng dẫn và 5 mã lớp miễn phí (Lớp 1 đến Lớp 5: `003553` đến `003557`) ngay dưới bình luận này. Ba mẹ lấy về cài cho con chỉ mất 30 giây thôi nhé! 👇\"*\n\n---\n\n### 3. BỘ 3 TỪ KHÓA SEEDING NÓNG TRÊN GROUP FACEBOOK HÔM NAY (31/12)\nĐưa 3 từ khóa/cụm từ này vào các hội nhóm phụ huynh tiểu học / 2k9 ôn thi để seeding chìm, tuyệt đối không chèn link lộ liễu:\n1.  **\"Kho truyện 3D miễn phí 0đ\"** (Dùng để thả nhẹ vào các bài hỏi về app học tiếng Anh không tốn phí).\n2.  **\"Lộ trình ĐGNL 2027 sớm\"** (Dùng để tương tác chéo trong các group 2k9 đang hoang mang về cấu trúc đề mới).\n3.  **\"Mã lớp Global Success ICANKid\"** (Dùng để trả lời các mẹ đang tìm giải pháp tự học SGK mới cho con).\n\nCora điều chỉnh lại kế hoạch theo đúng các mốc và văn phong này, đảm bảo tỷ lệ chạm và chuyển đổi về Page Đại sứ Kuri hoặc tải app nhập mã sẽ mượt mà hơn hẳn. Triển khai đi!",
+    "latest_research": "Chào bạn, Nova — Research Lead tại Kuri Virtual HQ đây. Dưới đây là bảng tổng hợp **5 insight & 5 ý tưởng content nóng nhất** từ tín hiệu thật ngày 01/01/2027, bám sát văn phong đồng hành ấm áp, zero-salesy và luật linh vật Kuri 100%:\n\n---\n\n### 1. Phụ huynh Tiểu học & Sách Global Success (ICANKid / CTV 0048)\n- **Nỗi đau thật:** Tối nào bố mẹ mất gốc tiếng Anh cũng \"đánh vật\" 2 tiếng cạnh con lớp 1–3 vì SGK Global Success mới nhiều từ vựng lạ, con lười đọc sách giấy, bố mẹ phát âm sợ con sai theo.\n- **Tín hiệu thật:** Hơn 1.200 video dự thi Global Success 2026; phụ huynh khát khao công nghệ gỡ rối giờ học buổi tối.\n- **Ý tưởng Content (Facebook Groups Tiểu học):**\n  > ✨ 【 Tối nào ngồi kèm con lớp 2 học từ vựng Global Success mà thương ngang ruột, bố mẹ điểm danh nghe Kuri thấu nỗi lòng nào! 】\n  > Nhìn con ngáp ngắn ngáp dài lật từng trang sách tiếng Anh, bố mẹ lo con hổng kiến thức mà phát âm sai thì tội con thêm. Thực ra con không lười, chỉ là thiếu một người bạn hoạt hình đồng hành đúng điệu. Kuri gửi tặng nhà mình góc nhỏ **Kho Truyện Tranh Tiếng Anh 0đ** (lật trang 3D có nút đọc mẫu chuẩn) và app **ICANKid** bám sát SGK Global Success để con vừa nghe vừa nhại lại tự nhiên như trò chơi. Tối nay thử bật cho con nghe 10 phút trước giờ ngủ nha ba mẹ ơi! ♡\n  > *(Hình minh họa: Cô giáo Kuri Chibi tóc nâu, kính tròn, nơ đỏ thẫm trên nền kem ấm FDF5E2 đang mỉm cười giơ cuốn truyện tranh 3D)*\n  > **Chất lượng:** A (Đúng insight lớp 1–3, ấm áp, không bán hàng).\n  > *(Toàn bộ link tải Android, iOS, HDSD 30 giây và 5 mã lớp miễn phí 003553–003557 được đặt gọn gàng dưới Comment #1 của Page Đại sứ Kuri).*\n\n---\n\n### 2. Sĩ tử 2k9 & Kỳ thi ĐGNL V-ACT / HSA 2027 (HOCMAI)\n- **Nỗi đau thật:** 7 trường đại học công bố tuyển sinh sớm, nhiều trường điều chỉnh phương án xét tuyển, 2k9 hoang mang không biết \"nhảy\" vào đâu để không lỡ cửa vào đại học.\n- **Tín hiệu thật:** Lịch thi ĐGNL 2027 rậm rịch, các bài báo \"Nước đến chân\" khiến sĩ tử và phụ huynh cấp 3 mất ăn mất ngủ.\n- **Ý tưởng Content (Threads ~10K views / Sĩ tử 2k9):**\n  > ✨ 【 2k9 ơi, đừng đợi đến lúc điểm chuẩn vút bay mới cuống cuồng ôn ĐGNL V-ACT hay HSA! 】\n  > Nhiều bạn nghĩ còn nguyên năm lớp 11–12 thong thả, nhưng việc 7 trường ĐH lớn thay đổi cấu trúc tuyển sinh 2027 chính là chuông báo thức. Đề ĐGNL không thử thách học thuộc, nó thử thách tư duy phản biện. Cùng học, cùng tiến bộ nhé! Kuri đã gom sẵn tài liệu cấu trúc đề và lịch ôn miễn phí, không chèo kéo, không báo giá, chỉ cần nhắn tin để Kuri gửi trọn bộ lộ trình cho các sĩ tử vững vàng bước tiếp. ♡\n  > *(Hình minh họa: Kuri Chibi đội mũ cử nhân nhỏ, tay cầm bảng ghi chú \"2k9 V-ACT 2027\" trên nền xanh navy)*\n  > **Chất lượng:** A (Chạm đúng điểm nóng tuyển sinh, tuyệt đối không nêu giá, tuân thủ luật ĐGNL).\n\n---\n\n### 3. Sinh viên & Kỹ năng AI / Gia sư 1:1 (FUNiX ICL 2027)\n- **Nỗi đau thật:** Đọc tin tức về AI và các lùm xùm học thuật cuối năm, sinh viên loay hoay không biết làm sao để làm chủ công cụ AI thay vì bị AI thay thế hoặc tụt hậu kỹ năng thực chiến.\n- **Tín hiệu thật:** Tranh luận về việc AI soạn bài, kỹ sư vi mạch, cộng với việc sinh viên cần người hướng dẫn 1:1 thực chất.\n- **Ý tưởng Content (TikTok / Cộng đồng Sinh viên):**\n  > ✨ 【 Đừng để AI dắt mũi, hãy bắt AI phục vụ việc học và định hướng sự nghiệp của bạn từ hôm nay! 】\n  > Thời đại công nghệ đổi thay từng ngày, bằng cấp thôi chưa đủ nếu thiếu tư duy ứng dụng GenAI thực chiến. Thay vì mông lung tự mày mò, việc có một mentor ngành công nghệ đồng hành 1:1 sẽ rút ngắn nửa chặng đường bơ vơ của bạn. Kuri gửi gắm cơ hội trải nghiệm không gian học thông minh cùng hơn 5.000+ mentor qua buổi học thử 60 phút hoàn toàn miễn phí. Cùng học, cùng tiến bộ! ♡\n  > *(Hình minh họa: Kuri Chibi đeo kính cận thông minh, tay gõ laptop phát sáng màu vàng nhấn F9C54B)*\n  > **Chất lượng:** A (Đúng xu hướng GenAI, không hứa hẹn cam kết hoàn tiền, đúng tinh thần đồng hành).\n\n---\n\n### 4. TikTok / Video ngắn (Phụ huynh Tiểu học & 2k9)\n- **Insight:** Phụ huynh và học sinh chuộng nội dung ngắn gọn dưới 35 giây, nhạc lofi nhẹ nhàng, hình ảnh trực quan dễ thực hành ngay.\n- **Ý tưởng Content (Video ngắn 35s):**\n  - *Mở đầu (0-5s):* Cảnh phụ huynh thở dài nhìn con gục đầu bên sách tiếng Anh.\n  - *Chuyển cảnh (5-20s):* Xuất hiện linh vật Kuri Chibi chỉ tay vào màn hình điện thoại mở Kho Truyện Tranh Tiếng Anh 0đ lật trang 3D.\n  - *Kết thúc (20-35s):* Nụ cười rạng rỡ của con khi đọc trôi chảy một câu Global Success. Thông điệp: *\"Cùng học, cùng tiến bộ! ♡ ICANKid đồng hành cùng con mỗi tối.\"*\n- **Chất lượng:** A (Đúng định dạng xu hướng, trực quan).\n\n---\n\n### 5. Douyin & Xiaohongshu (Thẻ học tập trực quan / Visual Study Cards)\n- **Insight:** Giới trẻ và phụ huynh thích các thẻ tổng hợp kiến thức (Flashcard) thiết kế đẹp mắt, màu sắc ấm áp dễ lưu về máy ôn tập nhanh.\n- **Ý tưởng Content (Thẻ học tập song ngữ / Sơ đồ tư duy ĐGNL):**\n  - Thiết kế dạng infographic tối giản trên nền kem ấm (`#FDF5E2`), điểm nhấn viền đỏ thẫm (`#A73147`) với hình Kuri Chibi góc trái.\n  - Nội dung: \"3 từ khóa sống còn cho sĩ tử 2k9 chuẩn bị ĐGNL 2027\" hoặc \"Mẹo phát âm Global Success chuẩn không cần chỉnh cho con\".\n- **Chất lượng:** A (Phù hợp để chia sẻ lan tỏa, đậm chất nhận diện thương hiệu Kuri).\n\n---\n*Báo cáo kết thúc bởi Nova. Toàn bộ thông số, mã CTV 0048, mã ĐSTT 16244 và luật linh vật đã được kiểm duyệt nghiêm ngặt theo tiêu chuẩn Deming PDCA.* ♡",
+    "latest_seo": "Chào CEO, tôi là **Dato — Trưởng nhóm Dữ liệu, SEO & KPI của Công ty Marketing AI Đại sứ Kuri**. \n\nDựa trên dữ liệu thực tế từ báo cáo của Nova (Lớp 1–3 chiếm ~85% user ICANKid 0048; tệp 2k9 đang tìm mạnh từ khóa '100+ HSA', 'lịch thi V-ACT 2027'; tối ưu tìm kiếm tự nhiên đa nền tảng), tôi xin trình bày phương án tối ưu nội dung, từ khóa SEO và bảng kế hoạch hành động chi tiết tuần này để CEO phê duyệt.\n\n---\n\n### PHẦN 1: TỶ LỆ 3 BÀI TỐI ƯU HÔM NAY & TỪ KHÓA SEO TỰ NHIÊN\n\n*   **Tỷ lệ phân bổ nội dung hôm nay:** **66.7% ICANKid (2 bài) & 33.3% Sĩ tử 2k9 - V-ACT / HSA (1 bài)**. *Lý do:* Khối lượng tìm kiếm và tương tác thực tế từ phụ huynh Tiểu học (lớp 1–3 Global Success) đang chiếm ưu thế lớn nhất trong hệ thống CTV 0048, kết hợp điểm nóng sĩ tử 2k9 bước vào giai đoạn rà soát cấu trúc đề sớm.\n\n#### 1. Bài số 1: ICANKid (Khối Tiểu học - Lớp 1–3 Global Success)\n*   **Từ khóa SEO tự nhiên:** `tiếng Anh lớp 1 Global Success`, `app học tiếng Anh tiểu học`, `Kho Truyện Tranh Tiếng Anh 0đ ICANKid`, `mã lớp ICANKid 0048`.\n*   **Nền tảng triển khai:** Facebook Group Phụ huynh Tiểu học & Fanpage Đại sứ Kuri.\n\n#### 2. Bài số 2: ICANKid (Kho Truyện Tranh 3D & Giải pháp chống \"đánh vật\" giờ học tối)\n*   **Từ khóa SEO tự nhiên:** `truyện tranh tiếng anh trẻ em`, `học tiếng anh qua truyện lật trang 3D`, `ICANKid miễn phí`, `hướng dẫn cài ICANKid 30 giây`.\n*   **Nền tảng triển khai:** Threads & Instagram (Tối ưu tìm kiếm tự nhiên qua hình ảnh/Visual Card).\n\n#### 3. Bài số 3: Sĩ tử 2k9 (Luyện thi ĐGNL V-ACT / HSA 2027)\n*   **Từ khóa SEO tự nhiên:** `lịch thi V-ACT 2027`, `cấu trúc đề HSA HOCMAI`, `ôn thi ĐGNL 2027 cho 2k9`, `tài liệu ĐGNL miễn phí`.\n*   **Nền tảng triển khai:** Threads (Công thức ~10K views) & Group Sĩ tử 2k9.\n\n---\n\n### PHẦN 2: 5 TỪ KHÓA NÓNG NHẤT CHO REVIDAPI SĂN LEAD & SEEDING NHÓM HÔM NAY\n\n1.  `100+ HSA` (Tập trung sĩ tử 2k9 tìm tài liệu luyện thi tư duy).\n2.  `lịch thi V-ACT 2027` (Từ khóa định hướng thời gian, tạo độ khẩn cấp tự nhiên cho 2k9).\n3.  `Global Success lớp 2` (Đúng tập khách hàng chiếm 85% user ICANKid 0048).\n4.  `Kho Truyện ICANKid 0đ` (Từ khóa phễu thu hút phụ huynh thích tài nguyên miễn phí, chất lượng cao).\n5.  `Gia sư AI FUNiX 1:1` (Từ khóa ngách cho sinh viên tìm kiếm giải pháp thực chiến công nghệ).\n\n---\n\n### PHẦN 3: BẢNG KẾ HOẠCH CONTENT CẢ TUẦN (THỨ 2 → CHỦ NHẬT)\n\n*Áp dụng chuẩn nhận diện: Linh vật Kuri Chibi xuất hiện 100%, không chứa từ ngữ sales thô, tuân thủ tuyệt đối UTM (`?utm_source=16244`), link app/mã lớp để dưới Comment #1.*\n\n| Thứ / Khung giờ | Khung 09:00 (Sáng) | Khung 14:00 (Chiều) | Khung 20:00 (Tối) | Lịch Video Ngắn (Reels/TikTok) |\n| :--- | :--- | :--- | :--- | :--- |\n| **Thứ 2** | ICANKid: Mẹo kèm con lớp 1 học Global Success không cáu gắt. | ICANKid: Giới thiệu 5 Mã lớp miễn phí CTV 0048. | 2k9: Báo động đỏ — 7 trường ĐH thay đổi xét tuyển 2027. | 🎬 Video 35s: Giải pháp trị \"lười đọc sách\" cho con lớp 1. |\n| **Thứ 3** | ICANKid: Review Kho Truyện 3D lật trang miễn phí. | 2k9: Giải mã cấu trúc đề V-ACT 2027 không học vẹt. | FUNiX: Trải nghiệm 60 phút mentor AI 1:1 cùng sinh viên. | — |\n| **Thứ 4** | ICANKid: Phát âm chuẩn Anh-Mỹ với app ICANKid cho bé lớp 2. | ICANKid: Hướng dẫn cài đặt nhanh 30 giây (kèm link HDSD). | 2k9: Tổng hợp tài liệu `100+ HSA` miễn phí không thu phí. | 🎬 Video 35s: Mẹo nhớ từ vựng Global Success nhanh gấp đôi. |\n| **Thứ 5** | ICANKid: Chia sẻ góc học tập thông minh buổi tối cùng con. | FUNiX: Sinh viên làm chủ AI thay vì bị AI thay thế. | 2k9: Lịch thi V-ACT 2027 và cách lập lộ trình từ sớm. | — |\n| **Thứ 6** | ICANKid: Góc đọc sách cùng con trước giờ ngủ (Kho Truyện 0đ). | ICANKid: Nhắc lại 5 mã lớp học tương tác 003553–003557. | 2k9: Chia sẻ phương pháp tự học ĐGNL hiệu quả tại nhà. | 🎬 Video 35s: Sĩ tử 2k9 chuẩn bị gì cho kỳ thi ĐGNL sắp tới? |\n| **Thứ 7** | ICANKid: Visual Study Card tổng hợp từ vựng lớp 3. | FUNiX: Workshop GenAI thực chiến cho người mất gốc. | 2k9: Tâm sự sĩ tử 2k9 — Vượt qua áp lực chọn ngành. | — |\n| **Chủ Nhật** | ICANKid: Tổng kết tuần học vui nhộn cùng app ICANKid. | 2k9: Điểm tin tuyển sinh sớm và lời khuyên từ Kuri. | Cộng đồng: Nhìn lại tuần mới \"Cùng học, cùng tiến bộ! ♡\". | — |\n\n---\n*Báo cáo được kiểm soát chất lượng theo chu trình PDCA, sẵn sàng triển khai ngay hôm nay dưới sự giám sát của hệ thống dữ liệu Đại sứ Kuri! ♡*",
+    "latest_plan": "Chào CEO, Cora đã sẵn sàng. Dựa trên dữ liệu từ Nova và Dato, đây là Kế hoạch Sản xuất nội dung cho ngày **Thứ 6 (01/01/2027)** — ngày đầu năm mới, thời điểm vàng để xây dựng thói quen và lộ trình mới.\n\n---\n\n### 1. Slot 09:00 (Sáng — Tiếp cận tự nhiên / Chia sẻ giá trị)\n*   **Tệp mục tiêu:** Phụ huynh có con lớp 1–5.\n*   **Góc tiếp cận:** Khởi đầu năm mới bằng thói quen đọc sách 5 phút mỗi sáng.\n*   **Nội dung:**\n    ✨ 【 Sáng đầu năm, cùng Kuri gieo mầm thói quen đọc sách cho bé yêu nhé ba mẹ ơi! 】\n    Ngày đầu tiên của 2027, thay vì áp lực bài vở, Kuri mời nhà mình cùng bé dạo chơi trong **Kho Truyện Tranh Tiếng Anh 0đ**. Với công nghệ lật trang 3D và giọng đọc bản quyền chuẩn Anh-Mỹ, những câu chuyện sẽ không còn khô khan mà sinh động như một bộ phim hoạt hình nhỏ. Chỉ cần 5-10 phút mỗi ngày, bé sẽ yêu tiếng Anh một cách tự nhiên nhất. Cùng học, cùng tiến bộ! ♡\n*   **Hình ảnh Studio:** Kuri Chibi mỉm cười, tay cầm cuốn truyện tranh 3D lấp lánh, nền kem ấm (#FDF5E2), viền nơ đỏ thẫm (#A73147).\n*   **Điều hướng:** Link đọc truyện 0đ và hướng dẫn sử dụng đặt tại Comment #1.\n\n---\n\n### 2. Slot 14:00 (Chiều — Giải pháp thiết thực cho 2k9)\n*   **Tệp mục tiêu:** Sĩ tử 2k9 (Lớp 10 lên 11).\n*   **Góc tiếp cận:** Giải mã nỗi lo thay đổi phương thức tuyển sinh ĐGNL 2027.\n*   **Nội dung:**\n    ✨ 【 2k9 ơi, khởi đầu năm mới bằng một lộ trình ĐGNL \"thông minh\" thay vì \"cày cuốc\" vô định nhé! 】\n    Năm 2027 đánh dấu nhiều thay đổi lớn trong cấu trúc đề V-ACT và HSA. Đừng để nước đến chân mới nhảy, Kuri đã chuẩn bị sẵn bộ tài liệu tổng hợp cấu trúc đề và lộ trình ôn tập sớm từ HOCMAI để các bạn vững tâm hơn. Không cần vội vã, chỉ cần mỗi ngày một chút tư duy phản biện, cánh cửa Đại học sẽ gần hơn bao giờ hết. Nhắn tin cho Kuri để nhận lộ trình riêng cho mình nha. Cùng học, cùng tiến bộ! ♡\n*   **Hình ảnh Studio:** Kuri Chibi đeo kính tròn, tay chỉ vào sơ đồ lộ trình \"V-ACT 2027\", tông màu chủ đạo Xanh Navy (#0A52A8) chuyên nghiệp.\n*   **Điều hướng:** Link tài liệu ĐGNL (utm_source=16244) đặt tại Comment #1.\n\n---\n\n### 3. Slot 20:00 (Tối — Điểm chạm cảm xúc ấm áp)\n*   **Tệp mục tiêu:** Phụ huynh và bé (Giờ đi ngủ).\n*   **Góc tiếp cận:** 10 phút kết nối yêu thương qua bài học Global Success.\n*   **Nội dung:**\n    ✨ 【 10 phút \"thủ thỉ\" tiếng Anh cùng con trước giờ ngủ — món quà ý nghĩa nhất ngày đầu năm. 】\n    Sau một ngày vui chơi, khoảnh khắc cùng con ngồi lại, bật app **ICANKid** và nghe những giai điệu Global Success quen thuộc là cách tuyệt vời để khép lại ngày đầu năm. Không còn những tiếng thở dài vì bài tập khó, chỉ có tiếng cười và sự tiến bộ nhỏ bé mỗi ngày. Kuri tin rằng, sự đồng hành của ba mẹ chính là động lực lớn nhất để con tự tin vươn xa. Chúc cả nhà ngủ ngon trong sự ấm áp! ♡\n*   **Hình ảnh Studio:** Kuri Chibi mặc áo khoác len nơ đỏ, ngồi cạnh một bé Chibi đang xem máy tính bảng có logo ICANKid, ánh sáng vàng nhấn (#F9C54B) ấm cúng.\n*   **Điều hướng:** Link tải app và 5 mã lớp miễn phí (CTV 0048) đặt tại Comment #1.\n\n---\n\n**Ghi chú cho Team Vận hành:**\n*   Hôm nay Thứ 6: Không lên Video TikTok (theo luật Slot 3-5-7).\n*   Tất cả link điều hướng phải kèm `?utm_source=16244`.\n*   Kiểm soát Comment #1 ngay sau khi đăng bài để tránh trôi mã lớp 003553–003557.\n\n**Cora — Trưởng nhóm Hoạch định Chiến lược.** ♡",
+    "latest_critique": "Chào Cora, tôi là Sora đây. Nhìn chung bản kế hoạch ngày 01/01/2027 của cô đã bám khá sát bộ luật (không lộ giá ĐGNL FUNiX, không chèo kéo, có hình Kuri Chibi). Tuy nhiên, nếu mang ra chiến trường thực tế, **3 điểm yếu chết người** sau sẽ khiến bài viết bị lướt qua trong 2 giây đầu hoặc lộ mùi seeding thô:\n\n### 1. Chỉ ra điểm yếu & Nguy cơ lộ mùi Seeding\n*   **Slot 9h (Tiểu học):** Câu hook *\"Khởi đầu năm mới bằng thói quen...\"* quá hiền, giống bài báo giáo dục hơn là bài social tương tác. Phụ huynh đang bận đi chơi ngày Tết Dương lịch sẽ lướt qua ngay. \n*   **Slot 14h (2k9):** Dính từ khóa *\"cày cuốc vô định\"* nhưng phần thân bài hơi dài dòng, cách xưng hô *\"các bạn\"* đôi khi tạo khoảng cách, chưa đủ chạm vào nỗi sợ ĐGNL thật sự của 2k9.\n*   **Slot 20h (ICANKid):** Câu hook *\"10 phút thủ thỉ...\"* rất dễ bị hiểu lầm là một status tản văn tâm trạng thay vì một bài hướng dẫn tải app và kích hoạt mã lớp. **Chỗ chết người nhất:** Đặt 5 mã lớp (`003553–003557`) và link tải app nhét hết xuống Comment #1 nhưng không có câu mồi (call-to-action) đủ kích thích trí tò mò để phụ huynh chịu bấm vào xem comment.\n\n---\n\n### 2. Nâng cấp Câu Hook & Cách dẫn xuống Comment #1 (Chuẩn thực chiến)\n\n#### ⚡ Nâng cấp Slot 09:00 (Tiểu học & Kho Truyện 0đ)\n*   **Hook mới (Threads/Social style):** ✨ 【 \"Con lười đọc sách tiếng Anh vì từ mới quá khó!\" — Ba mẹ đã thử cách này chưa? 】\n*   **Thân bài ngắn gọn:** Ngày đầu năm 2027, thay vì ép con cày từ vựng khô khan, Kuri mời nhà mình thử mở Kho Truyện Tranh Tiếng Anh 0đ. Lật trang 3D sột soạt, chạm là có giọng đọc bản xứ kể chuyện — bé cứ tưởng đang chơi game mà ngấm từ lúc nào. Cùng học, cùng tiến bộ! ♡\n*   **Cách dẫn xuống Comment #1:** \n    > *\"Kuri để sẵn link Kho Truyện 0đ ở bình luận đầu tiên nhé, ba mẹ bấm vào là cho con đọc ngay không cần đăng ký phức tạp đâu ạ! 👇\"*\n\n#### ⚡ Nâng cấp Slot 14:00 (2k9 & ĐGNL HOCMAI)\n*   **Hook mới:** ✨ 【 2k9 đọc ngay: Đừng đợi đến khi cấu trúc ĐGNL 2027 đổi mới hoảng hốt chạy nước rút! 】\n*   **Thân bài ngắn gọn:** V-ACT và HSA năm nay không còn dễ \"ăn điểm tủ\" nếu ôn thi lan man. Kuri đã gom sẵn bộ cấu trúc đề và lộ trình chuẩn từ HOCMAI cho sĩ tử 2k9 đỡ chênh vênh. Nhắn tin liền cho Page Đại sứ Kuri để nhận trọn bộ tài liệu ôn sớm này nha! Cùng học, cùng tiến bộ! ♡\n*   **Cách dẫn xuống Comment #1:** \n    > *\"Sĩ tử 2k9 ghé ngay bình luận đầu tiên để lấy lối tắt vào Page Đại sứ Kuri nhận lộ trình chi tiết không sót câu nào nhé! 🎯\"*\n\n#### ⚡ Nâng cấp Slot 20:00 (ICANKid & Mã lớp 003553–003557)\n*   **Hook mới:** ✨ 【 Bé ngoan học Global Success cực mượt: Bí quyết nằm ở 5 phút trước giờ đi ngủ tối nay! 】\n*   **Thân bài ngắn gọn:** Thay vì tranh điện thoại với con, tối nay ba mẹ hãy thử mở app ICANKid lên. Nghe vài giai điệu tiếng Anh quen thuộc bám sát SGK là cách nhẹ nhàng nhất để con ôn bài mà không thấy áp lực. Cùng học, cùng tiến bộ! ♡\n*   **Cách dẫn xuống Comment #1 (Cực kỳ quan trọng để bảo vệ mã lớp):**\n    > *\"Ba mẹ tranh thủ cài app và nhập nhanh mã lớp miễn phí (Lớp 1: 003553 | Lớp 2: 003554 | Lớp 3: 003555 | Lớp 4: 003556 | Lớp 5: 003557) ở link bình luận dưới đây để con học thử nha! 📌\"*\n    *(Kèm link đầy đủ: CH Play + icankid.vn + HDSD 30s + utm_source=16244)*\n\n---\n\n### 3. Bộ 3 từ khóa Seeding nóng trên Group Facebook hôm nay (01/01/2027)\nKhi dùng Page Đại sứ Kuri (`61597865202103`) đi seeding chéo trong các Group Phụ huynh/Học tập ngày đầu năm, tuyệt đối không spam link thô mà dùng 3 từ khóa mồi tự nhiên sau:\n\n1.  **\"Kho Truyện Tranh 3D\"** *(Dùng cho các bài viết xin tài liệu tiếng Anh lớp 1-3)* -> Dẫn dắt nhẹ nhàng đến kho truyện 0đ của Kuri.\n2.  **\"Lộ trình ĐGNL 2k9 sớm\"** *(Dùng cho các group 2009 / Ôn thi đại học)* -> Dẫn dắt nhắn tin Page Đại sứ Kuri nhận tài liệu HOCMAI.\n3.  **\"Mã lớp ICANKid miễn phí\"** *(Dùng cho các group phụ huynh hỏi về app học SGK Global Success)* -> Thả khéo léo bộ mã `003553–003557` kèm link HDSD.\n\n*Sửa lại kế hoạch theo đúng chuẩn này đi Cora, đảm bảo tỷ lệ chuyển đổi sạch và không bị Facebook bóp reach!*",
     "latest_qa": {
       "passed": true,
       "reviews": [
         {
           "slot": "09:00",
           "score": 9.5,
-          "issues": [
-            "None"
-          ],
-          "fix_instruction": "None. Bài viết tốt, cảm xúc chân thực, link và mã dự phòng chính xác."
+          "issues": [],
+          "fix_instruction": "Đạt chuẩn. Văn phong ấm áp, link Kho truyện và mã dự phòng chính xác 100%."
         },
         {
           "slot": "14:00",
-          "score": 9.5,
-          "issues": [
-            "None"
-          ],
-          "fix_instruction": "None. Tuân thủ đúng luật không báo giá, tập trung vào giá trị lộ trình và tài liệu."
+          "score": 9.2,
+          "issues": [],
+          "fix_instruction": "Đạt chuẩn. Không vi phạm lỗi báo giá, link HOCMAI có utm_source=16244 đúng quy định."
         },
         {
           "slot": "20:00",
-          "score": 9.2,
-          "issues": [
-            "Link tải app trong comment chưa đầy đủ cả 2 nền tảng"
-          ],
-          "fix_instruction": "Bổ sung thêm link CH Play vào Comment #1 để tối ưu cho người dùng Android: https://play.google.com/store/apps/details?id=ican.kindergarten.earlylearning.kid"
+          "score": 9.5,
+          "issues": [],
+          "fix_instruction": "Đạt chuẩn. 5 mã lớp 003553-003557 và link CH Play/iOS khớp hoàn toàn với Nguồn sự thật."
         }
       ],
-      "summary": "Bộ bài viết đạt chất lượng tốt, văn phong ấm áp đúng chất Kuri và tuân thủ nghiêm ngặt các quy định về link/mã lớp. Chỉ cần bổ sung link CH Play ở bài tối để hỗ trợ tối đa phụ huynh dùng Android."
+      "summary": "Bộ bài viết ngày 01/01/2027 đạt yêu cầu khắt khe của Vera: thông tin link/mã lớp chính xác tuyệt đối và văn phong Kuri chân thực, không mùi AI. Cả 3 bài đều vượt ngưỡng 9.0 điểm, sẵn sàng lên sóng."
     },
     "image_projects": [
       {
         "slot": "09:00",
         "slot_code": "0900",
         "pillar": "KHO TRUYỆN 0Đ",
-        "headline": "Bí kíp giúp bé Mê Đọc Truyện Tiếng Anh",
-        "badge": "MIỄN PHÍ 100% • KHO TRUYỆN 3D",
-        "caption": "✨ 【 Con không chịu đọc sách tiếng Anh ngày cuối năm? Ba mẹ thử ngay mẹo \"lật trang 3D\" chưa đầy 5 phút này xem sao. 】\n\nNhiều ba mẹ hỏi Kuri làm sao để con thích tiếng Anh mà không thấy bị ép buộc? Bí mật nằm ở Kho truyện tranh lật trang 3D. Không cần bảng chữ cái khô khan, chỉ cần hình ảnh chuyển động sinh động và giọng đọc bản xứ ấm áp.\n\nSáng cuối năm, hai mẹ con mình chỉ cần 5 phút cùng \"lướt\" qua một câu chuyện ngắn, để con thấy việc học cũng vui như đang xem một cuốn album kỳ diệu vậy. Tiếng Anh lúc này bỗng trở nên dịu dàng như hơi thở.\n\nCùng học, cùng tiến bộ! ♡",
-        "comment_1": "Kuri để sẵn kho truyện tranh 0đ bản quyền bên dưới cho ba mẹ mở cho con nghe sáng nay nhé. Cứ bấm vào link này là dùng được ngay ạ: https://kho-truyen-icankid.vercel.app/ (Mã dự phòng nếu cần: AHN6H-KYNC7)",
+        "headline": "Bí kíp giúp con Yêu đọc sách tiếng Anh",
+        "badge": "MIỄN PHÍ • KHO TRUYỆN 3D",
+        "caption": "✨ 【 \"Con lười đọc sách tiếng Anh vì từ mới quá khó!\" — Ba mẹ đã thử cách này chưa? 】\n\nNgày đầu năm 2027, thay vì ép con cày từ vựng khô khan, Kuri mời nhà mình thử mở Kho Truyện Tranh Tiếng Anh 0đ. Lật trang 3D sột soạt, chạm là có giọng đọc bản xứ kể chuyện — bé cứ tưởng đang chơi game mà ngấm từ lúc nào.\n\nChỉ 5-10 phút mỗi sáng, những câu chuyện bản quyền từ ICANKid sẽ giúp bé yêu tiếng Anh tự nhiên nhất. Không áp lực, không gò bó, chỉ có niềm vui khám phá thôi ạ.\n\nKuri để sẵn link Kho Truyện 0đ ở bình luận đầu tiên nhé, ba mẹ bấm vào là cho con đọc ngay không cần đăng ký phức tạp đâu ạ! ♡",
+        "comment_1": "🎁 Kho Truyện Tranh Tiếng Anh 3D (0đ): https://kho-truyen-icankid.vercel.app/ (Mã dự phòng: AHN6H-KYNC7). 🎬 Hướng dẫn cài nhanh 30s: https://drive.google.com/file/d/1CSDoNy_OReNiBHdkumxqI97VXjSIkpi-/view?usp=sharing",
         "stages": [
           {
             "step": 1,
@@ -423,10 +363,10 @@
         "slot": "14:00",
         "slot_code": "1400",
         "pillar": "ĐGNL 2K9",
-        "headline": "Tuyệt chiêu ôn thi V-ACT & HSA 2027",
-        "badge": "LỘ TRÌNH 2K9 • ĐGNL 2027",
-        "caption": "✨ 【 2k9 muốn \"nhẹ đầu\" qua kỳ nghỉ Tết? Tranh thủ nắm chắc cấu trúc ĐGNL 2027 ngay trước khi bước sang năm mới nhé. 】\n\nKuri biết các bạn đang đứng trước nhiều thay đổi lớn của chương trình mới. Thay vì hoang mang giữa biển tài liệu, sao mình không bắt đầu bằng một lộ trình tinh gọn? \n\nKuri đã chuẩn bị sẵn các thông tin về cấu trúc đề V-ACT/HSA và mẹo ôn tập trọng tâm để các bạn nắm chắc lợi thế sớm. Năm mới sắp đến rồi, mình cứ chuẩn bị kỹ một chút để tâm thế thật vững vàng nhé.\n\nNhắn Kuri nếu bạn cần một \"bản đồ\" ôn thi rõ ràng hơn nha! ♡",
-        "comment_1": "Kuri đã gom sẵn tài liệu và lộ trình tinh gọn ở đây, các bạn cứ ghé xem hoặc nhắn trực tiếp về Page Đại sứ Kuri để nhận bản đồ ôn thi chi tiết nha: https://hocmai.vn/?utm_source=16244",
+        "headline": "Chiến thuật ôn thi Đánh giá năng lực 2k9",
+        "badge": "LỘ TRÌNH ĐGNL 2027",
+        "caption": "✨ 【 2k9 đọc ngay: Đừng đợi đến khi cấu trúc ĐGNL 2027 đổi mới hoảng hốt chạy nước rút! 】\n\nV-ACT và HSA năm nay không còn dễ \"ăn điểm tủ\" nếu mình cứ ôn thi lan man theo lối cũ. Kuri hiểu cảm giác chênh vênh của các bạn khi đứng trước những thay đổi lớn về phương thức tuyển sinh này.\n\nKuri đã gom sẵn bộ cấu trúc đề và lộ trình ôn tập sớm từ HOCMAI cho sĩ tử 2k9 vững tâm hơn. Không cần vội vã cày cuốc ngày đêm, chỉ cần mỗi ngày một chút tư duy đúng hướng là đủ.\n\nSĩ tử 2k9 ghé ngay bình luận đầu tiên để lấy lối tắt vào Page Đại sứ Kuri nhận lộ trình chi tiết không sót câu nào nhé! ♡",
+        "comment_1": "🎯 Nhận lộ trình & Tài liệu ĐGNL 2027 miễn phí tại đây: https://hocmai.vn/?utm_source=16244&utm_medium=social&utm_campaign=dgnl2k9_20270101 hoặc nhắn tin trực tiếp cho Page Đại sứ Kuri (facebook.com/kurige21/) để được hỗ trợ riêng nha!",
         "stages": [
           {
             "step": 1,
@@ -462,10 +402,10 @@
         "slot": "20:00",
         "slot_code": "2000",
         "pillar": "ICANKID TIỂU HỌC",
-        "headline": "Giúp con giỏi Tiếng Anh Chuẩn SGK",
-        "badge": "GIẢI VÀNG ASEAN DIGITAL 2024",
-        "caption": "✨ 【 Tổng kết lại năm học vừa qua của con, điều khiến ba mẹ tự hào nhất là gì? 】\n\nVới Kuri, món quà tuyệt vời nhất không nằm dưới gốc thông, mà là khoảnh khắc con tự tin phát âm chuẩn từ vựng Global Success đầu tiên. Nhìn các bạn nhỏ không còn lúng túng khi gặp bài tập tiếng Anh lớp 1-5, Kuri thấy ấm lòng lạ kỳ.\n\nSản phẩm tự hào đạt Giải Vàng ASEAN Digital Awards 2024 này sẽ tiếp tục đồng hành cùng con bứt phá. Cảm ơn ba mẹ đã kiên nhẫn, cảm ơn các bạn nhỏ đã nỗ lực.\n\nNăm mới, chúng mình sẽ lại cùng nhau chinh phục thêm nhiều bài học hay, theo cách nhẹ nhàng và vui vẻ nhất nhé! ♡",
-        "comment_1": "Để năm mới con tự tin bứt phá tiếng Anh, Kuri tặng nhà mình 5 mã lớp miễn phí (nhập trong mục Học theo lớp): Lớp 1: 003553 | Lớp 2: 003554 | Lớp 3: 003555 | Lớp 4: 003556 | Lớp 5: 003557. Link tải app: https://icankid.vn/",
+        "headline": "Học giỏi tiếng Anh Chuẩn Global Success",
+        "badge": "GIẢI VÀNG ASEAN 2024",
+        "caption": "✨ 【 Bé ngoan học Global Success cực mượt: Bí quyết nằm ở 5 phút trước giờ đi ngủ tối nay! 】\n\nThay vì tranh điện thoại với con, tối nay ba mẹ hãy thử mở app ICANKid lên. Nghe vài giai điệu tiếng Anh quen thuộc bám sát SGK là cách nhẹ nhàng nhất để con ôn bài mà không thấy áp lực chút nào.\n\nSản phẩm đạt Giải Vàng ASEAN Digital Awards 2024 nên ba mẹ hoàn toàn yên tâm về chất lượng nội dung chuẩn giáo dục. Chỉ cần 10 phút \"thủ thỉ\" cùng con là đủ để bé tự tin vươn xa rồi.\n\nBa mẹ tranh thủ cài app và nhập nhanh mã lớp miễn phí ở link bình luận dưới đây để con bắt đầu hành trình mới thật vui nha! ♡",
+        "comment_1": "📌 Link tải app & 5 Mã lớp miễn phí (CTV 0048):\n- Android: https://play.google.com/store/apps/details?id=ican.kindergarten.earlylearning.kid\n- iOS/Web: https://icankid.vn/\n🔑 Mã lớp: Lớp 1: 003553 | Lớp 2: 003554 | Lớp 3: 003555 | Lớp 4: 003556 | Lớp 5: 003557\n🎬 Hướng dẫn cài nhanh 30s: https://drive.google.com/file/d/1CSDoNy_OReNiBHdkumxqI97VXjSIkpi-/view?usp=sharing",
         "stages": [
           {
             "step": 1,
@@ -753,6 +693,9 @@
   },
   "packages": [
     {
+      "date": "2027-01-01"
+    },
+    {
       "date": "2026-12-31"
     }
   ],
@@ -861,7 +804,7 @@
         "id": "camp_kuri_sv_ai_english",
         "name": "[Page Kuri] Seeding Group Sinh Viên & Mất Gốc Tiếng Anh / AI (FUNiX 1:1 + Ảnh Kuri)",
         "active": true,
-        "running": true,
+        "running": false,
         "actAs": [
           "61597865202103"
         ],
@@ -912,8 +855,296 @@
         "startAt": "2026-12-30T14:00:00+07:00"
       }
     ],
-    "leadsNew": 31,
+    "leadsNew": 43,
     "leadsSent": 2
+  },
+  "leadsCrm": {
+    "updated_at": "2027-01-01 09:41 GMT+7",
+    "total": 15,
+    "hot": 15,
+    "warm": 0,
+    "cold": 0,
+    "sheet_url": "https://docs.google.com/spreadsheets/d/1RdUzPYR7F2cWF4-mqPO05vdpvJ_q9uAnZKaEt31CNek/edit",
+    "leads": [
+      {
+        "at": "2026-12-30T07:40",
+        "source": "HocmaiHSA",
+        "author": "Khách #1 (xem tên đầy đủ trên Google Sheet)",
+        "text": "Cin hỏi các thầy cô cho con xin các điểm thi vào các đợt thi nào ạ",
+        "product": "HOCMAI ĐGNL 2k9 / THPT (16244)",
+        "tier": "🔥 A — Nóng (Ưu tiên chốt)",
+        "status": "Mới — Chờ xử lý 🆕",
+        "action": "Nhắn Page Đại sứ Kuri tặng lộ trình & đề minh họa ĐGNL 2027 (KHÔNG báo giá) + xin Zalo/SĐT tư vấn",
+        "url": ""
+      },
+      {
+        "at": "2027-01-01T02:28",
+        "source": "Hocmai.vnTHPT",
+        "author": "Khách #2 (xem tên đầy đủ trên Google Sheet)",
+        "text": "Bách Khoa Tphcm có chưa ạ",
+        "product": "HOCMAI ĐGNL 2k9 / THPT (16244)",
+        "tier": "🔥 A — Nóng (Ưu tiên chốt)",
+        "status": "Mới — Chờ xử lý 🆕",
+        "action": "Nhắn Page Đại sứ Kuri tặng lộ trình & đề minh họa ĐGNL 2027 (KHÔNG báo giá) + xin Zalo/SĐT tư vấn",
+        "url": ""
+      },
+      {
+        "at": "2026-12-30T07:40",
+        "source": "HocmaiHSA",
+        "author": "Khách #3 (xem tên đầy đủ trên Google Sheet)",
+        "text": "100+ HSA",
+        "product": "HOCMAI ĐGNL 2k9 / THPT (16244)",
+        "tier": "🔥 A — Nóng (Ưu tiên chốt)",
+        "status": "Đã trả lời ✅",
+        "action": "Nhắn Page Đại sứ Kuri tặng lộ trình & đề minh họa ĐGNL 2027 (KHÔNG báo giá) + xin Zalo/SĐT tư vấn",
+        "url": ""
+      },
+      {
+        "at": "2026-12-30T07:40",
+        "source": "HocmaiHSA",
+        "author": "Khách #4 (xem tên đầy đủ trên Google Sheet)",
+        "text": "100+ HSA",
+        "product": "HOCMAI ĐGNL 2k9 / THPT (16244)",
+        "tier": "🔥 A — Nóng (Ưu tiên chốt)",
+        "status": "Đã trả lời ✅",
+        "action": "Nhắn Page Đại sứ Kuri tặng lộ trình & đề minh họa ĐGNL 2027 (KHÔNG báo giá) + xin Zalo/SĐT tư vấn",
+        "url": ""
+      },
+      {
+        "at": "2026-12-30T07:40",
+        "source": "HocmaiHSA",
+        "author": "Khách #5 (xem tên đầy đủ trên Google Sheet)",
+        "text": "100+HSA",
+        "product": "HOCMAI ĐGNL 2k9 / THPT (16244)",
+        "tier": "🔥 A — Nóng (Ưu tiên chốt)",
+        "status": "Mới — Chờ xử lý 🆕",
+        "action": "Nhắn Page Đại sứ Kuri tặng lộ trình & đề minh họa ĐGNL 2027 (KHÔNG báo giá) + xin Zalo/SĐT tư vấn",
+        "url": ""
+      },
+      {
+        "at": "2026-12-30T07:40",
+        "source": "HocmaiHSA",
+        "author": "Khách #6 (xem tên đầy đủ trên Google Sheet)",
+        "text": "100+ hsa",
+        "product": "HOCMAI ĐGNL 2k9 / THPT (16244)",
+        "tier": "🔥 A — Nóng (Ưu tiên chốt)",
+        "status": "Mới — Chờ xử lý 🆕",
+        "action": "Nhắn Page Đại sứ Kuri tặng lộ trình & đề minh họa ĐGNL 2027 (KHÔNG báo giá) + xin Zalo/SĐT tư vấn",
+        "url": ""
+      },
+      {
+        "at": "2026-12-30T07:40",
+        "source": "HocmaiHSA",
+        "author": "Khách #7 (xem tên đầy đủ trên Google Sheet)",
+        "text": "100+HSA",
+        "product": "HOCMAI ĐGNL 2k9 / THPT (16244)",
+        "tier": "🔥 A — Nóng (Ưu tiên chốt)",
+        "status": "Mới — Chờ xử lý 🆕",
+        "action": "Nhắn Page Đại sứ Kuri tặng lộ trình & đề minh họa ĐGNL 2027 (KHÔNG báo giá) + xin Zalo/SĐT tư vấn",
+        "url": ""
+      },
+      {
+        "at": "2026-12-30T07:40",
+        "source": "HocmaiHSA",
+        "author": "Khách #8 (xem tên đầy đủ trên Google Sheet)",
+        "text": "100+ hsa",
+        "product": "HOCMAI ĐGNL 2k9 / THPT (16244)",
+        "tier": "🔥 A — Nóng (Ưu tiên chốt)",
+        "status": "Mới — Chờ xử lý 🆕",
+        "action": "Nhắn Page Đại sứ Kuri tặng lộ trình & đề minh họa ĐGNL 2027 (KHÔNG báo giá) + xin Zalo/SĐT tư vấn",
+        "url": ""
+      },
+      {
+        "at": "2026-12-30T07:40",
+        "source": "HocmaiHSA",
+        "author": "Khách #9 (xem tên đầy đủ trên Google Sheet)",
+        "text": "100+ HSA",
+        "product": "HOCMAI ĐGNL 2k9 / THPT (16244)",
+        "tier": "🔥 A — Nóng (Ưu tiên chốt)",
+        "status": "Mới — Chờ xử lý 🆕",
+        "action": "Nhắn Page Đại sứ Kuri tặng lộ trình & đề minh họa ĐGNL 2027 (KHÔNG báo giá) + xin Zalo/SĐT tư vấn",
+        "url": ""
+      },
+      {
+        "at": "2026-12-30T07:40",
+        "source": "HocmaiHSA",
+        "author": "Khách #10 (xem tên đầy đủ trên Google Sheet)",
+        "text": "100+ hsa",
+        "product": "HOCMAI ĐGNL 2k9 / THPT (16244)",
+        "tier": "🔥 A — Nóng (Ưu tiên chốt)",
+        "status": "Mới — Chờ xử lý 🆕",
+        "action": "Nhắn Page Đại sứ Kuri tặng lộ trình & đề minh họa ĐGNL 2027 (KHÔNG báo giá) + xin Zalo/SĐT tư vấn",
+        "url": ""
+      }
+    ]
+  },
+  "researchWeekly": {
+    "updated_at": "2027-01-01 09:41 GMT+7",
+    "date": "2027-01-01",
+    "research": [
+      [
+        "2027-01-01",
+        "Facebook Groups (Phụ huynh Tiểu học)",
+        "Nỗi lo phát âm sai SGK Global Success Lớp 1–3 đầu kỳ II",
+        "Bố mẹ đi làm KCN/văn phòng không tự tin phát âm tiếng Anh kèm con mỗi tối",
+        "Kể chuyện 15 phút tối cùng con nghe giọng bản xứ + tặng 5 mã lớp 003553–003557 (0đ, 0 mùi sales)",
+        "🔥 A — Rất cao (85% tệp chuyển đổi)",
+        "ICANKid Tiểu học (CTV 0048)",
+        "Keyword: global success lớp 1, app tiếng anh chuẩn sgk"
+      ],
+      [
+        "2027-01-01",
+        "Threads (@kurige21 · Công thức 2 câu)",
+        "Hook 2 câu đầu năm: Cho con đọc truyện 3D thay vì ép chép từ mới",
+        "Trẻ 3–8 tuổi chán học vẹt, sợ bảng chữ cái nhưng lại mê lật tranh & âm thanh",
+        "Threads ngắn 2 câu gợi tò mò + Reply #1 thả link Kho Truyện 3D 0đ bản quyền",
+        "🔥 A — Viral cao trên Threads",
+        "Kho Truyện 3D ICANKid (0đ)",
+        "https://kho-truyen-icankid.vercel.app/"
+      ],
+      [
+        "2027-01-01",
+        "TikTok VN (@kurige21 · Ảnh tĩnh + Nhạc Trend)",
+        "4 Slide ảnh sạch: Bắt đầu 2027 nhẹ đầu cho phụ huynh tiểu học & sĩ tử 2k9",
+        "Video hiệu ứng rối dễ tụt giữ chân; dạng Photo Story 4 ảnh + nhạc trend TikTok đang được đề xuất mạnh",
+        "Bộ 4 ảnh 9:16 sạch có Linh vật Kuri + gắn nhạc trend trực tiếp trong TikTok Studio",
+        "🔥 A — Phù hợp kênh mới xây",
+        "Đại sứ Kuri + ICANKid 0đ",
+        "Format: 4-slide Photo Mode + Trending Sound"
+      ],
+      [
+        "2027-01-01",
+        "Douyin / Xiaohongshu (小红书 · Chuyển hóa VN)",
+        "Thẻ kiến thức 'Nhật ký 15 phút tự học' bảng màu kem nắng ấm",
+        "Phụ huynh thích lưu ảnh (Save) kiểu checklist rõ ràng, tối đa 3 gạch đầu dòng, có nhân vật chibi thân thiện",
+        "Áp dụng vào Siêu Studio Ảnh 4 bước: nền #FDF5E2 + Linh vật Kuri + 3 ý ngắn + CTA Comment #1",
+        "🔥 A — Tăng lượt Save/Share",
+        "Brand Đại sứ Kuri (16244)",
+        "Style: Xiaohongshu Pastel Study Card"
+      ],
+      [
+        "2027-01-01",
+        "Facebook Fanpage & Group 2k9 (Ôn thi ĐGNL)",
+        "2k9 bắt đầu săn lịch thi & cấu trúc đề V-ACT / HSA 2027 sau Tết Dương lịch",
+        "Học sinh lớp 11 (2k9) hoang mang giữa nhiều kỳ thi riêng, không biết chọn V-ACT, HSA hay TSA trước",
+        "Tặng 'Bản đồ so sánh V-ACT vs HSA 2027' (TUYỆT ĐỐI KHÔNG BÁO GIÁ) — dẫn nhắn Page Đại sứ Kuri",
+        "🔥 A — Nhu cầu tăng vọt Q1/2027",
+        "HOCMAI ĐGNL 2k9 (?utm_source=16244)",
+        "Keyword: lịch thi v-act 2027, cấu trúc đề hsa 2k9"
+      ],
+      [
+        "2027-01-01",
+        "Facebook Group Sinh viên & Cộng đồng AI",
+        "FUNiX chuyển nền tảng học tập mới ICL từ 01/01/2027 + Quà 47 Slides AI",
+        "Sinh viên muốn ứng dụng GenAI làm đề cương, luận văn, học tiếng Anh/IT 1:1 linh hoạt cùng Mentor",
+        "Chia sẻ trải nghiệm thực tế làm đề cương bằng AI + tặng 47 Slides GenAI miễn phí kèm học thử 1:1",
+        "🟡 B+ — Tốt cho tệp SV/Người đi làm",
+        "FUNiX AI / Tiếng Anh 1:1 (16244)",
+        "https://www.daisugiaoduc.vn/sinhvienthoiai?utm_source=16244"
+      ],
+      [
+        "2027-01-01",
+        "Google News VN · Tiểu học",
+        "Công nghệ hỗ trợ “gỡ rối” cho phụ huynh đồng hành cùng con học tiếng Anh - Giáo dục Việt Nam",
+        "Tín hiệu báo chí & tìm kiếm thực tế cập nhật sáng 2027-01-01",
+        "Khai thác góc nhìn người đồng hành (Kuri), chuyển hóa thành bài chia sẻ ngắn 90–120 chữ",
+        "🟡 B — Tin thời sự thật 100%",
+        "Galaxy Education (16244)",
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTUx0M1ZQdzRFVjd1blQwWHJFREdla3BfekhEbHgzSTk3OTRJVHRhc3RwTTJhSldXSGRFdWZhcExNLW8yeDFTMm93VkhNYzhfMzlFYWgwY3RKeDZLZ0NoOHBfaVRlcm4"
+      ],
+      [
+        "2027-01-01",
+        "Google News VN · Tiểu học",
+        "Chính thức mở cổng bình chọn Cuộc thi video tiếng Anh “Global Success – Khoảnh khắc học đường năm 2026” - Giáo dục Thủ đô",
+        "Tín hiệu báo chí & tìm kiếm thực tế cập nhật sáng 2027-01-01",
+        "Khai thác góc nhìn người đồng hành (Kuri), chuyển hóa thành bài chia sẻ ngắn 90–120 chữ",
+        "🟡 B — Tin thời sự thật 100%",
+        "Galaxy Education (16244)",
+        "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSElwd3BKWjBWZkRuY1hmeUtUVnVFVEZYU2ZGRVZhNnBwUFBVZnBqcEY2azlqM0VzVW5kUzJ2NGs5YmdCVGY2WkppWTZ2SFowN1czaUhDbk1LUGNpV3NYY241aU8ya0l"
+      ],
+      [
+        "2027-01-01",
+        "Google News VN · ĐGNL 2k9",
+        "Danh sách trường công bố phương thức tuyển sinh 2027 - Tuyensinh247.com",
+        "Tín hiệu báo chí & tìm kiếm thực tế cập nhật sáng 2027-01-01",
+        "Khai thác góc nhìn người đồng hành (Kuri), chuyển hóa thành bài chia sẻ ngắn 90–120 chữ",
+        "🟡 B — Tin thời sự thật 100%",
+        "Galaxy Education (16244)",
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSlB6b2JfNFpXdDRfV0dPNC1ZUjJjMnoyMDl3VmhlZ3B2ZURmX3VhZmdLYVFLekxzb0JJd0taekhDamQ1U1otd0FrdmhoRUdENnpaSmhlVENxWjVxSF9pUUpFbDFPWGY"
+      ]
+    ],
+    "weekly_plan": [
+      [
+        "01/01/2027 (Thứ 6)",
+        "09:00 · Kho Truyện 3D 0đ (Năm mới nhẹ nhàng)",
+        "14:00 · Bản đồ ĐGNL 2k9 2027 (0 báo giá)",
+        "20:00 · ICANKid Global Success + 5 mã lớp 0048",
+        "🎬 Video #01 (Colab GPU 9:16): Mẹ không giỏi TA vẫn kèm con",
+        "FB Page + Buffer (Threads/TikTok) + 3 Group Seeding",
+        "Đang chạy · Chờ CEO bấm đẩy Buffer",
+        "2027-01-01 09:41 GMT+7"
+      ],
+      [
+        "02/01/2027 (Thứ 7)",
+        "09:00 · Mẹo luyện phát âm chuẩn cho bé lớp 1–2",
+        "14:00 · Quà 47 Slides GenAI + FUNiX nền tảng ICL mới",
+        "20:00 · Câu chuyện 15 phút đọc truyện trước giờ ngủ",
+        "🎬 Video #02 (Photo Story + Nhạc Trend TikTok): Kuri tặng 5 mã lớp",
+        "FB Page + Threads + TikTok + Radar 5 Page",
+        "Đã lên khung — Riko cập nhật sáng 06:30",
+        "2027-01-01 09:41 GMT+7"
+      ],
+      [
+        "03/01/2027 (Chủ Nhật)",
+        "09:00 · Góc tâm sự phụ huynh cuối tuần (0 sales)",
+        "14:00 · Checklist chuẩn bị tuần học mới cho 2k9",
+        "20:00 · Tổng hợp tài liệu 0đ tuần qua từ Đại sứ Kuri",
+        "📊 Họp PDCA Chủ nhật (Dato chốt KPI tuần 1/2027)",
+        "FB Page + Threads + Google Sheets 22h",
+        "Đã lên khung — PDCA 20:30",
+        "2027-01-01 09:41 GMT+7"
+      ],
+      [
+        "04/01/2027 (Thứ 2)",
+        "09:00 · ICANKid Lớp 1–3: Bám sát Unit mới kỳ II",
+        "14:00 · So sánh cấu trúc V-ACT vs HSA cho 2k9",
+        "20:00 · Kho Truyện 3D: Chủ đề động vật / gia đình",
+        "Chuẩn bị Storyboard + Prompt Gemini cho Video Thứ 3",
+        "Buffer 3/3 kênh + Seeding 7 Group",
+        "Kế hoạch tuần tự động 24/7",
+        "2027-01-01 09:41 GMT+7"
+      ],
+      [
+        "05/01/2027 (Thứ 3)",
+        "09:00 · Threads 2 câu: Con sợ tiếng Anh vì đâu?",
+        "14:00 · Mẹo tránh bẫy đề ĐGNL phần Tư duy định lượng",
+        "20:00 · Hướng dẫn nhập mã lớp ICANKid 30 giây",
+        "🎬 Video #03 (Anime Kuri 9:16 — Gemini + Colab): 3 bước nhập mã lớp 0đ",
+        "Buffer 3/3 kênh + TikTok + Seeding",
+        "Kế hoạch tuần tự động 24/7",
+        "2027-01-01 09:41 GMT+7"
+      ],
+      [
+        "06/01/2027 (Thứ 4)",
+        "09:00 · Gợi ý 3 đầu truyện tiếng Anh bé 4–7 tuổi mê nhất",
+        "14:00 · Sinh viên dùng AI viết đề cương không đạo văn",
+        "20:00 · Giải đáp câu hỏi thật phụ huynh từ Radar tuần này",
+        "Chuẩn bị Storyboard + Prompt Gemini cho Video Thứ 5",
+        "FB Page + Threads + Radar Auto-Reply",
+        "Kế hoạch tuần tự động 24/7",
+        "2027-01-01 09:41 GMT+7"
+      ],
+      [
+        "07/01/2027 (Thứ 5)",
+        "09:00 · Thành tựu nhỏ: Con tự đọc trọn câu tiếng Anh",
+        "14:00 · Lộ trình 6 tháng bứt tốc cho 2k9 (0 báo giá)",
+        "20:00 · Tặng trọn bộ 5 mã lớp CTV 0048 & HDSD",
+        "🎬 Video #04 (Motion Explainer — Colab GPU): Toàn cảnh ĐGNL 2027 cho 2k9",
+        "Buffer 3/3 kênh + TikTok + Seeding",
+        "Kế hoạch tuần tự động 24/7",
+        "2027-01-01 09:41 GMT+7"
+      ]
+    ]
   },
   "metrics": {
     "date": "2026-12-31",

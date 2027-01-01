@@ -807,12 +807,15 @@
       <div class="studio-floor-card" style="padding:16px;display:flex;flex-direction:column;gap:12px">
         <h2 style="font-size:15px;font-weight:900;color:var(--navy)">🚀 Buffer Official MCP (3/3 Kênh Free Đã Kết Nối)</h2>
         <div id="opsBufferBox"></div>
-        <h2 style="font-size:15px;font-weight:900;color:var(--crimson);margin-top:6px">🎯 RevidAPI Seeding & Radar (100% Ảnh Linh Vật Kuri)</h2>
+        <h2 style="font-size:15px;font-weight:900;color:var(--crimson);margin-top:6px">🎯 RevidAPI Seeding, Radar & Kho Lead CRM (Chấm Điểm A/B/C)</h2>
         <div id="opsSeedingBox"></div>
+        <div id="opsLeadsCrmBox"></div>
       </div>
 
       <div class="studio-floor-card" style="padding:16px;display:flex;flex-direction:column;gap:12px">
-        <h2 style="font-size:15px;font-weight:900;color:var(--teal)">📊 Báo Cáo 22:00 Dato & Tạo Link UTM (Khóa <code>16244</code>)</h2>
+        <h2 style="font-size:15px;font-weight:900;color:var(--teal)">📅 Research Đa Nền Tảng & Kế Hoạch Tuần 24/7 (Cloud + Sheet)</h2>
+        <div id="opsWeeklyBox"></div>
+        <h2 style="font-size:15px;font-weight:900;color:var(--navy)">📊 Báo Cáo 22:00 Dato & Tạo Link UTM (Khóa <code>16244</code>)</h2>
         <div id="opsDatoBox"></div>
         <div class="box">
           <h3>🔗 Tạo Trọn Bộ Link UTM 8 Kênh (Khóa cứng <code>utm_source=16244</code>)</h3>
@@ -1685,6 +1688,51 @@ function renderOps() {
         ${[["/assets/seeding/kuri_seed_icankid_tieuhoc.png","Tiểu học — ICANKid"], ["/assets/seeding/kuri_seed_cap3_dgnl_2k9.png","Cấp 3 / 2k9"], ["/assets/seeding/kuri_seed_sv_ai_english.png","SV & AI FUNiX"]].map(([u,l]) =>
           `<div><img src="${esc(assetUrl(u))}" style="width:100%;border-radius:10px;border:1.5px solid var(--border);cursor:zoom-in" onclick="openLightbox(this.src)" /><div style="font-size:10.5px;text-align:center;font-weight:700;margin-top:3px">${l}</div></div>`
         ).join("")}
+      </div>
+    </div>`;
+
+  const lc = STATE.leadsCrm || {};
+  const lcList = lc.leads || [];
+  const sheetUrl = lc.sheet_url || "https://docs.google.com/spreadsheets/d/1RdUzPYR7F2cWF4-mqPO05vdpvJ_q9uAnZKaEt31CNek/edit";
+  document.getElementById("opsLeadsCrmBox").innerHTML = `
+    <div class="box" style="border-color:var(--gold)">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px">
+        <strong>🔥 Kho Lead RevidAPI CRM (${lc.total ?? lcList.length} Lead sạch · ${lc.hot ?? 0} Hạng A Nóng)</strong>
+        <a class="btn btn-gold btn-sm" href="${esc(sheetUrl)}" target="_blank">📋 Mở Sheet Lead_RevidAPI_CRM</a>
+      </div>
+      <div style="font-size:11.5px;color:var(--muted);margin-bottom:8px">Cập nhật: <strong>${esc(lc.updated_at || "2027-01-01")}</strong> · Đã lọc trùng lặp & loại bỏ bình luận của Fanpage chính chủ.</div>
+      <div style="display:flex;flex-direction:column;gap:6px;max-height:260px;overflow:auto">
+        ${lcList.slice(0, 8).map(l => `
+          <div style="padding:8px 10px;background:var(--surface);border-radius:10px;border:1px solid var(--border);font-size:11.5px">
+            <div style="display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap">
+              <strong>${esc(l.author)} <span style="color:var(--muted);font-weight:600">(${esc(l.source)})</span></strong>
+              <span class="st-badge b-done">${esc(l.tier)} · ${esc(l.status)}</span>
+            </div>
+            <div style="margin-top:4px;color:var(--ink)">“${esc((l.text || "").slice(0, 120))}”</div>
+            <div style="margin-top:4px;color:var(--teal);font-weight:700">🎯 ${esc(l.product)} · 👉 ${esc(l.action)}</div>
+            ${l.url ? `<div style="margin-top:4px"><a href="${esc(l.url)}" target="_blank" style="color:var(--navy);font-weight:800;font-size:11px">↗ Mở bình luận gốc trên Facebook</a></div>` : ""}
+          </div>`).join("") || `<div style="font-size:12px;color:var(--muted)">Chưa có lead mới.</div>`}
+      </div>
+    </div>`;
+
+  const rw = STATE.researchWeekly || {};
+  const wkRows = rw.weekly || [];
+  const resRows = rw.research || [];
+  document.getElementById("opsWeeklyBox").innerHTML = `
+    <div class="box" style="border-color:var(--teal)">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px">
+        <strong>🌐 Research Sáng (${resRows.length} Tín Hiệu Đa Nền Tảng) & Kế Hoạch 7 Ngày</strong>
+        <div style="display:flex;gap:6px;flex-wrap:wrap">
+          <a class="btn btn-navy btn-sm" href="${esc(sheetUrl)}" target="_blank">📊 Mở Sheet Research & Tuần</a>
+          <a class="btn btn-outline btn-sm" href="https://gemini.google.com/scheduled" target="_blank">✨ Gemini Cloud 06:00</a>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:5px;max-height:220px;overflow:auto">
+        ${wkRows.map(w => `
+          <div style="padding:7px 9px;background:var(--surface);border-radius:9px;border:1px solid var(--border);font-size:11.3px">
+            <strong>${esc(w[0])} (${esc(w[1])})</strong> · <span style="color:var(--navy);font-weight:700">${esc(w[2])}</span><br/>
+            <span style="color:var(--muted)">09h: ${esc(w[3])} | 14h: ${esc(w[4])} | 20h: ${esc(w[5])}</span>
+          </div>`).join("") || `<div style="font-size:12px;color:var(--muted)">Đang tải lịch tuần 7 ngày...</div>`}
       </div>
     </div>`;
 
