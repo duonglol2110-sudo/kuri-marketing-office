@@ -1,5 +1,5 @@
 {
-  "now": "2027-01-01 09:54 GMT+7",
+  "now": "2027-01-01 09:55 GMT+7",
   "office": {
     "online": true,
     "employees": [
@@ -790,7 +790,7 @@
         "id": "camp_6f856b65981f0061",
         "name": "[Page Kuri] Seeding Group Cấp 3 & 2k9 — Ôn Thi THPT & ĐGNL (Ảnh Kuri)",
         "active": true,
-        "running": false,
+        "running": true,
         "actAs": [
           "61597865202103"
         ],

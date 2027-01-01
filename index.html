@@ -1716,7 +1716,7 @@ function renderOps() {
     </div>`;
 
   const rw = STATE.researchWeekly || {};
-  const wkRows = rw.weekly || [];
+  const wkRows = rw.weekly_plan || rw.weekly || [];
   const resRows = rw.research || [];
   document.getElementById("opsWeeklyBox").innerHTML = `
     <div class="box" style="border-color:var(--teal)">
