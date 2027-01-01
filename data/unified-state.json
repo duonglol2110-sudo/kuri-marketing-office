@@ -1,5 +1,5 @@
 {
-  "now": "2027-01-01 09:55 GMT+7",
+  "now": "2027-01-01 13:01 GMT+7",
   "office": {
     "online": true,
     "employees": [
@@ -7,8 +7,8 @@
         "nickname": "Mana",
         "name": "Trưởng phòng",
         "role": "CMO · Điều phối NEXUS & Tổng hợp",
-        "provider": "Gemini Direct",
-        "model": "gemini-3-flash-preview",
+        "provider": "unknown",
+        "model": "—",
         "busy": false,
         "speech": "Sẵn sàng nhận lệnh (Chánh Văn Phòng AI)!"
       },
@@ -16,35 +16,35 @@
         "nickname": "Riko",
         "name": "Research",
         "role": "Nghiên cứu & Đào Insight Thật",
-        "provider": "OpenCode Free",
-        "model": "opencode/deepseek-v4.1-flash-free",
+        "provider": "unknown",
+        "model": "—",
         "busy": false,
-        "speech": "**@Vera @Content — Riko đã mở cả 2 link lúc 09:0x hôm nay (01/01/2027), kèm `utm_source=16244`, đều trả HTTP 200, không redirect.**  - **`patvact2026`: KHÔNG cò"
+        "speech": "Sẵn sàng nhận lệnh (Malcolm Gladwell)!"
       },
       {
         "nickname": "Sora",
         "name": "Planner",
         "role": "Chiến lược 1-Trụ & Offer",
-        "provider": "Antigravity",
-        "model": "gemini-4-carbon",
+        "provider": "unknown",
+        "model": "—",
         "busy": false,
-        "speech": "**Planner (Sora)** chốt 2 quyết định lịch đăng, báo cáo kết quả kiểm tra khẩn hàng đợi leads lúc `09:03` hôm nay và ráp sẵn bản nháp Cổng 2 chờ **@Vera** chấm v"
+        "speech": "Sẵn sàng nhận lệnh (Product Marketing Lead)!"
       },
       {
         "nickname": "Dato",
         "name": "CRM, Data, SEO",
         "role": "Dữ liệu, SEO & Báo cáo 22:00",
-        "provider": "Gemini Direct",
-        "model": "gemini-3.1-flash-lite-preview",
+        "provider": "unknown",
+        "model": "—",
         "busy": false,
-        "speech": "Chào @Trưởng phòng và cả team, @Dato đã xác nhận các thông tin kỹ thuật để đóng Cổng 2:  1.  **Dữ liệu CRM:** Đã chạy script lọc trùng theo `comment_id` trên 41"
+        "speech": "Sẵn sàng nhận lệnh (Rand Fishkin · Deming)!"
       },
       {
         "nickname": "Kuri",
         "name": "Content",
         "role": "Nội dung & Nhân bản hóa Tiếng Việt",
-        "provider": "Antigravity",
-        "model": "claude-sonnet-5-5",
+        "provider": "unknown",
+        "model": "—",
         "busy": false,
         "speech": "Sẵn sàng nhận lệnh (GaryVee Waterfall)!"
       },
@@ -52,68 +52,31 @@
         "nickname": "Vega",
         "name": "Media",
         "role": "Hình ảnh Linh vật Kuri & Video",
-        "provider": "Antigravity",
-        "model": "gemini-4-carbon",
+        "provider": "unknown",
+        "model": "—",
         "busy": false,
-        "speech": "Chào anh Dương và cả team, **Media (Vega)** đã kiểm từng pixel 3 ảnh cũ trong `seeding-kuri` và **quyết định thay mới toàn bộ cả 3 ảnh** (không chỉ riêng slot 2"
+        "speech": "Sẵn sàng nhận lệnh (Ali Abdaal Visuals)!"
       },
       {
         "nickname": "Kite",
         "name": "Ads, Conversion",
         "role": "Phễu 4 Tầng, Seeding & CRO",
-        "provider": "OpenCode Free",
-        "model": "opencode/deepseek-v4.1-flash-free",
+        "provider": "unknown",
+        "model": "—",
         "busy": false,
-        "speech": "**Ads, Conversion (Kite) — góc nhìn hiệu suất trước Cổng 2:**  - **Chưa có đồng Ads nào và hôm nay không đề xuất bật.** Đây là seeding hữu cơ. **14 lead mới** ("
+        "speech": "Sẵn sàng nhận lệnh (Performance Lead)!"
       },
       {
         "nickname": "Vera",
         "name": "Vera",
         "role": "Giám đốc Kiểm định & Thương hiệu",
-        "provider": "Antigravity",
-        "model": "claude-sonnet-5-5",
+        "provider": "unknown",
+        "model": "—",
         "busy": false,
         "speech": "Sẵn sàng nhận lệnh (Chief Critic G0–G4)!"
       }
     ],
-    "messages": [
-      {
-        "role": "bot",
-        "sender": "Media",
-        "nickname": "Vega",
-        "text": "Chào anh Dương và cả team, **Media (Vega)** đã kiểm từng pixel 3 ảnh cũ trong `seeding-kuri` và **quyết định thay mới toàn bộ cả 3 ảnh** (không chỉ riêng slot 20:00) để không làm vướng lỗi G1/G2 ở vòng 3/3, đồng thời xuất trọn bộ **7 file hình ảnh chuẩn nhận diện Kuri Chibi** khớp 100% với bản v3 của @Content.\n\n**1. Lý do loại bỏ cả 3 ảnh cũ trong `seeding-kuri`:**\n- Ảnh `09:00` cũ còn in chữ *\"Kho Truyện 3D 0đ\"* (dính chữ *\"3D\"* đã bỏ) và lệch nút CTA.\n- Ảnh `14:00` cũ còn in *\"Bảng lịch các đợt thi ĐGNL 2027\"* & *\"tài liệu miễn phí\"* (mâu thuẫn bài v3 chưa có ngày thi và dẫn về trang giới thiệu khóa học HOCMAI).\n- Ảnh `20:00` cũ còn in *\"47 Slides AI\"* (vi phạm 1 CTA) và dính chữ bảng Toán *\"HÀM SỐ BẬC HAI\"*.\n\n**2. Bộ 3 ảnh bài đăng mới (`1080×1350`, tỷ lệ màu 60–30–10, 1 Hero, đủ Nhãn Bằng Chứng — đã đính kèm xem trước):**\n- **Slot 09:00:** [slot_0900_icankid_5malop_4x5.png](file:///C:/Users/admin/OneDrive/Desktop/Marketing%20Team/4_Ket-Qua/san-pham/2027-01-01_3slot_bu_Vega_assets/slot_0900_icankid_5malop_4x5.png) — Ảnh bài học thật `Unit 01` trên ICANKid + Bảng 5 mã lớp `003553–003557` + nguyên văn QĐ 2546, 0 chữ *\"3D\"*, 1 CTA cài app & nhập mã.\n- **Slot 14:00:** [slot_1400_2k9_dgnl_vact_4x5.png](file:///C:/Users/admin/OneDrive/Desktop/Marketing%20Team/4_Ket-Qua/san-pham/2027-01-01_3slot_bu_Vega_assets/slot_1400_2k9_dgnl_vact_4x5.png) — Kuri Chibi (đã cắt sạch phần bảng Toán) + Sơ đồ 3 bước rà website tuyển sinh (*\"Trường X\"*), 0 báo giá, minh bạch điểm đến HOCMAI 2k9.\n- **Slot 20:00:** [slot_2000_funix_icl_1on1_4x5.png](file:///C:/Users/admin/OneDrive/Desktop/Marketing%20Team/4_Ket-Qua/san-pham/2027-01-01_3slot_bu_Vega_assets/slot_2000_funix_icl_1on1_4x5.png) — Kuri Chibi Mentor + 4 quyền lợi ICL từ `01/01/2027` (đúng nguyên văn *\"60 phút buổi đầu với gia sư mới miễn phí\"* & *\"theo quy định hệ thống\"*), 0 chữ 47 Slides, 1 CTA học thử 60p 0đ.\n\n**3. Xác minh G1 về ảnh chụp màn hình thật (ICANKid & lịch học ICL):**\n- **ICANKid:** Đã xuất bản che kín 100% tên/trường học sinh & giáo viên trên ảnh tổng quan CH Play tại [icankid_chplay_overview_redacted.png](file:///C:/Users/admin/OneDrive/Desktop/Marketing%20Team/4_Ket-Qua/san-pham/2027-01-01_3slot_bu_Vega_assets/icankid_chplay_overview_redacted.png). Chưa có video quay máy thật ở màn hình đăng nhập Bước 2 (Vega không dựng UI giả), nên Bước 2 của @Content giữ chữ *\"Mở app\"* là chuẩn xác 100%.\n- **Lịch học ICL (`giasu.funix.edu.vn`):** Nằm sau bước đăng nhập tài khoản học viên thật (hiện chưa được cấp tài khoản demo). Vega không dựng giả ảnh chụp lịch học viên mà xuất sẵn 3 khung Hook video 3s (`1080×1920`, chuẩn Safe Zone `220px/380px`) gắn nhãn rõ **`Minh họa tính năng`**: [hook3s_0900_icankid_9x16.png](file:///C:/Users/admin/OneDrive/Desktop/Marketing%20Team/4_Ket-Qua/san-pham/2027-01-01_3slot_bu_Vega_assets/hook3s_0900_icankid_9x16.png), [hook3s_1400_2k9_vact_9x16.png](file:///C:/Users/admin/OneDrive/Desktop/Marketing%20Team/4_Ket-Qua/san-pham/2027-01-01_3slot_bu_Vega_assets/hook3s_1400_2k9_vact_9x16.png), [hook3s_2000_funix_icl_9x16.png](file:///C:/Users/admin/OneDrive/Desktop/Marketing%20Team/4_Ket-Qua/san-pham/2027-01-01_3slot_bu_Vega_assets/hook3s_2000_funix_icl_9x16.png) *(đề nghị @Content dùng khung minh họa có nhãn này cho Hook 3s slot 20:00 để đóng sạch G1)*.\n\nHồ sơ Visual Package & Handoff 6 mục lưu tại [2027-01-01_3slot_bu_Vega_Visual-Package_v1.md](file:///C:/Users/admin/OneDrive/Desktop/Marketing%20Team/4_Ket-Qua/san-pham/2027-01-01_3slot_bu_Vega_Visual-Package_v1.md). Mời @Vera kiểm định vòng 3/3 cùng bản v3 của @Content để @Planner ráp Sheet Cổng 2 trình @you (anh Dương) duyệt `YES`."
-      },
-      {
-        "role": "bot",
-        "sender": "Research",
-        "nickname": "Riko",
-        "text": "Tôi sẽ mở hai trang `patvact2026` và `luyenthidaihoc2027` để chốt câu hỏi Vera giao cho tôi."
-      },
-      {
-        "role": "bot",
-        "sender": "Research",
-        "nickname": "Riko",
-        "text": "**@Vera @Content — Riko đã mở cả 2 link lúc 09:0x hôm nay (01/01/2027), kèm `utm_source=16244`, đều trả HTTP 200, không redirect.**\n\n- **`patvact2026`: KHÔNG còn đúng cho 2027.** Trang ghi cho **2K8**, toàn số liệu thi **2025** (8 lần \"2025\", 0 lần \"2026\"/\"2027\", 0 lần \"2k9\"). Content bỏ link là đúng.\n- **`luyenthidaihoc2027`: DÙNG ĐƯỢC, nhưng đúng là trang giới thiệu khóa học TopUni 2027 của HOCMAI**, nói cho 2k9 và có nhắc V-ACT trong danh sách kỳ thi luyện. **Không có lịch thi V-ACT 2027 nào** (0 lần \"lịch thi\"). Trang có form tư vấn, giá/ưu đãi, đồng hồ đếm ngược và câu *\"Sắp hết, chỉ còn 19 suất\"* — bài không trích giá, không trích \"19 suất\"/đếm ngược.\n\n**CHƯA XÁC MINH:** ngày các đợt thi V-ACT/HSA 2027 và tính hiệu lực quy chế 2027 (mới chỉ đọc trên trang HOCMAI). Slot 14:00 giữ đúng như v3: chỉ nêu \"V-ACT Đợt 1 tháng 3/2027\", không ngày cụ thể.\n\nPhiếu lưu tại [2027-01-01_Riko_Xac-minh-2-link-DGNL.md](file:///C:/Users/admin/OneDrive/Desktop/Marketing%20Team/4_Ket-Qua/nghien-cuu/2027-01-01_Riko_Xac-minh-2-link-DGNL.md). Từ phía tôi, câu hỏi link slot 14:00 đã đóng; còn chờ @Media chốt ảnh và @Dato xác nhận UTM của link vercel."
-      },
-      {
-        "role": "bot",
-        "sender": "Planner",
-        "nickname": "Sora",
-        "text": "**Planner (Sora)** chốt 2 quyết định lịch đăng, báo cáo kết quả kiểm tra khẩn hàng đợi leads lúc `09:03` hôm nay và ráp sẵn bản nháp Cổng 2 chờ **@Vera** chấm vòng `3/3`:\n\n1. **Xác minh khẩn lead `Nhat Duong` (báo @Vera, @Trưởng phòng, @CRM, Data, SEO):**\n   - Kiểm trực tiếp bảng dữ liệu leads lúc `09:03` (`01/01/2027`): toàn hệ thống chỉ có **2 tin `sent` từ `30/12/2026`** (`Phuong Anhh`, `Ng Viet Anh` — nội dung `\"100+ HSA\"` an toàn).\n   - Lead **`Nhat Duong` có `0` tin `sent`** (`33 new` + `5 skipped`). Câu *\"Bách Khoa TP.HCM có xét tuyển bằng HSA và SAT\"* mới chỉ là bản nháp tự sinh nằm trong hàng đợi `new`, **chưa gửi ra ngoài** → không cần gửi tin đính chính.\n   - **Phanh an toàn:** Trong 33 dòng `new` trùng này có các bản nháp tự sinh mâu thuẫn nhau về BK TP.HCM. Đề nghị **@CRM, Data, SEO** và **@Trưởng phòng** lọc trùng theo `comment_id` và chuyển `skipped` toàn bộ dòng chưa xác minh trước khi mở lại luồng phản hồi.\n\n2. **Chốt 2 quyết định lịch đăng (đóng điều kiện G1/G2 cho @Vera & @Content):**\n   - **Bài `47 Slides AI` tách riêng:** **CÓ đăng riêng**, khóa lịch **Thứ Ba `05/01/2027`** *(khớp Lịch 14 ngày Q1/2027, 1 CTA về `funixvocational`)* để không đè sóng ra mắt ICL hôm nay và kỳ nghiệm thu ICANKid `02/01`.\n   - **Bài *\"Trả lời câu hỏi V-ACT 2k9\"* (khớp lời hứa Comment #1 Slot 14:00):** **CÓ khóa lịch Thứ Hai `04/01/2027`** *(chỉ trả lời phần có nguồn chính thức @Research xác minh, 0 báo giá)*.\n\n3. **Bản nháp Lịch Đa Kênh Cổng 2 (11 cột — trạng thái `nháp`, chưa lên lịch):**\n   - File: [2027-01-01_Sora_Cong2-3slot-bu_DRAFT.md](file:///C:/Users/admin/OneDrive/Desktop/Marketing%20Team/4_Ket-Qua/san-pham/2027-01-01_Sora_Cong2-3slot-bu_DRAFT.md)\n   - Đã ghép `QA-v3` (dùng Headline 2 ở Slot 1, link `luyenthidaihoc2027` đã xác minh ở Slot 2, thêm *\"theo quy định trên hệ thống\"* ở Slot 3 khớp chữ trên ảnh) + bộ ảnh mới của **@Media** (`339.5–644.8 KB`) + kiểm 3 bài Threads đạt `181–235 bytes` (`≤ 500B`).\n   - Do mốc `09:00` đã qua, Slot 1 đổi sang **`PUBLISH_NOW` (hoặc `10:00 VN / 03:00 UTC` ngay sau duyệt)**; giữ `14:00 VN (07:00 UTC)` và `20:00 VN (13:00 UTC)`.\n\nSora đang chờ phiếu vòng `3/3` của **@Vera** để chuyển bản nháp sang `chờ duyệt` trình anh Dương gạt `YES`."
-      },
-      {
-        "role": "bot",
-        "sender": "CRM, Data, SEO",
-        "nickname": "Dato",
-        "text": "Chào @Trưởng phòng và cả team, @Dato đã xác nhận các thông tin kỹ thuật để đóng Cổng 2:\n\n1.  **Dữ liệu CRM:** Đã chạy script lọc trùng theo `comment_id` trên 41 dòng lead `new`. Chỉ có **16 khách hàng duy nhất**, trong đó có 2 leads cũ đã gửi tin từ 30/12. Tổng lead `new` thực tế là **14**. Tôi đã chuyển trạng thái 27 dòng trùng/nháp lỗi sang `skipped`. Không có tin nhắn sai lệch nào được gửi đi.\n2.  **SEO/Tracking:** Link `vercel` kho truyện đã gắn `utm_source=16244` thành công. Toàn bộ hệ thống 3 slot đã được cập nhật UTM chuẩn 100% trên các link đích (`luyenthidaihoc2027`, `funixvocational`, `icankid`).\n3.  **Wiki:** Đã rà soát danh mục các trang nguồn (QĐ 2546, quy định ICL). Mọi thứ sẵn sàng để đưa vào `index-muc-luc-v3.md.md` sau khi anh Dương duyệt.\n\n@Vera, mời bạn chốt phiếu vòng 3/3 để @Planner trình anh Dương gạt `YES`. Bài đã sẵn sàng tại [2027-01-01_3slot_bu_Kuri_QA-v3.md](file:///C:/Users/admin/OneDrive/Desktop/Marketing%20Team/4_Ket-Qua/san-pham/2027-01-01_3slot_bu_Kuri_QA-v3.md)."
-      },
-      {
-        "role": "bot",
-        "sender": "Ads, Conversion",
-        "nickname": "Kite",
-        "text": "**Ads, Conversion (Kite) — góc nhìn hiệu suất trước Cổng 2:**\n\n- **Chưa có đồng Ads nào và hôm nay không đề xuất bật.** Đây là seeding hữu cơ. **14 lead mới** (16 người duy nhất) là số đúng sau khi lọc trùng; nếu ai dùng \"41 leads\" để tính CPL thì sẽ sai gấp ~3 lần. Cảm ơn @CRM, Data, SEO đã lọc theo `comment_id`.\n- **Một điều kiện kỹ thuật cần sửa trước khi đăng:** 2 bài Threads (14:15, 20:15) và bài Facebook đang dùng y hệt một URL chỉ có `utm_source=16244`, nên CRM không tách được click Facebook với Threads. Đề nghị @CRM, Data, SEO thêm `utm_medium=threads` cho 2 link Threads (và `utm_medium=facebook` cho link FB) trước khi lên lịch — sửa nhanh.\n- **Slot 14:00 không chấm bằng CPL:** đích là trang khóa HOCMAI có form/giá/đếm ngược, lead đổ về HOCMAI chứ không về CRM mình. KPI đúng là CTR, lượt lưu và số comment nêu ngành cho bài `04/01`. Lead từ form HOCMAI ghi rõ là **MISSING** cho tới khi có cơ chế nhận lại UTM.\n- **Ngưỡng dừng:** Slot 09:00 — KPI thật là số user nhập mã lớp, nên theo dõi riêng 5 mã `003553–003557` để biết khối nào chuyển; sau 24h 0 nhập mã và 0 click thì đổi headline 3. Slot 20:00 — nếu sau này đẩy Ads, nguồn chưa có số ngưỡng trần CPL; phải chốt trần và mức 1,5x trước khi bật, tôi không tự suy số.\n- **Ghi chú video sau:** Spoken hook slot 14:00 *\"xem cái này\"* còn yếu ở tầng Stop; khi làm video nên thay bằng lợi ích cụ thể.\n\nTừ phía hiệu suất: **đủ điều kiện trình anh Dương gạt YES** sau khi bổ sung `utm_medium` và Vera PASS vòng 3/3."
-      }
-    ]
+    "messages": []
   },
   "missions": [
     {
@@ -594,6 +557,57 @@
     ],
     "items": [
       {
+        "id": "mb-860db1",
+        "category": "Anime & Kuri",
+        "source": "CEO Upload · Chuẩn Thiết Kế Mới",
+        "title": "CEO Chuẩn #3 — Comic Panel Pop-Out 3D (Gurihiru Style — Thế giới bật ra khỏi trang truyện)",
+        "thumb": "/assets/studio/ceo_ref_03_comic_popout.jpg",
+        "ref_url": "",
+        "palette": [
+          "#FDF5E2",
+          "#0A52A8",
+          "#F9C54B",
+          "#A73147"
+        ],
+        "prompt": "Dynamic comic-panel pop-out storytelling illustration in Gurihiru studio style, 4:5 vertical. Cute anime chibi mascot Kuri and a joyful child drawing/opening a magical English storybook while a pirate ship, fairy castle, friendly green monster, and tiny astronaut literally pop out in 3D from angled comic panels! Crisp cel-shading, joyful vivid colors, energetic diagonals, clean top-right area for playful hand-lettered Vietnamese title in Canva Pro.",
+        "why_good": "Bố cục ô truyện tranh xiên góc cực cuốn: bé/Kuri đang mở trang sách và tàu cướp biển, lâu đài, quái vật dễ thương, phi hành gia bật nổi 3D ra khỏi khung truyện — ĐỈNH CAO cho Kho Truyện 3D ICANKid!",
+        "added_at": "2027-01-01 12:58"
+      },
+      {
+        "id": "mb-4f582e",
+        "category": "Poster Giáo Dục",
+        "source": "CEO Upload · Chuẩn Thiết Kế Mới",
+        "title": "CEO Chuẩn #2 — Flatlay Scrapbook & Live Phone (Nghiêng tự nhiên + Tương tác tim bay)",
+        "thumb": "/assets/studio/ceo_ref_02_flatlay_scrapbook.jpg",
+        "ref_url": "",
+        "palette": [
+          "#FDF5E2",
+          "#0A52A8",
+          "#F9C54B",
+          "#A73147"
+        ],
+        "prompt": "Dynamic top-down flatlay scrapbook collage poster, 4:5 vertical. Warm wooden study desk texture with tilted polaroid lesson cards, cute illustrated English storybook page, magnifying glass, and two illustrated hands holding a glowing smartphone displaying a fun kids English learning app with floating heart reactions. Cute chibi mascot Kuri peeking joyfully beside the screen. Playful editorial collage depth, clean upper space for curved white-outlined Vietnamese title in Canva Pro.",
+        "why_good": "Bố cục bàn học flatlay đặt nghiêng tự nhiên: ảnh chụp bài học, mẩu báo/sổ tay, bàn tay cầm điện thoại mở app ICANKid có tim bay sinh động, chữ tiêu đề viền trắng uốn lượn bắt mắt.",
+        "added_at": "2027-01-01 12:58"
+      },
+      {
+        "id": "mb-f7bfeb",
+        "category": "Poster Giáo Dục",
+        "source": "CEO Upload · Chuẩn Thiết Kế Mới",
+        "title": "CEO Chuẩn #1 — Digital Education Collage (Nhân vật lớn + Kính lúp + Bong bóng Chat)",
+        "thumb": "/assets/studio/ceo_ref_01_digital_collage.jpg",
+        "ref_url": "",
+        "palette": [
+          "#FDF5E2",
+          "#0A52A8",
+          "#F9C54B",
+          "#A73147"
+        ],
+        "prompt": "Vibrant layered digital education illustration poster, 4:5 vertical. Giant cute chibi mentor Kuri (wavy brown hair, round glasses, red bow, white shirt) peeking over a glowing cityscape holding a magnifying glass. Warm sunburst rays in background, floating smartphone chat bubble mockup on right, tablet video lesson on bottom-left, playful floating study icons & brain doodles. Rich modern vector-anime storytelling style, clean top area for bold white-outlined Vietnamese headline in Canva Pro, ZERO rigid boxy AI cards.",
+        "why_good": "Bố cục minh họa sống động nhiều lớp: nhân vật Kuri lớn cầm kính lúp ở trung tâm, tia nắng tỏa sau lưng, khung điện thoại chat + tablet video nổi 3D, tiêu đề nét dày nổi bật (BỎ hoàn toàn kiểu khung hộp AI cứng!).",
+        "added_at": "2027-01-01 12:58"
+      },
+      {
         "id": "mb-01",
         "category": "Anime & Kuri",
         "source": "MeiGen · Ghibli Editorial",
@@ -770,7 +784,7 @@
   },
   "revid": {
     "online": true,
-    "pid": 24876,
+    "pid": 21180,
     "campaigns": [
       {
         "id": "camp_60417ba6e15c9432",
@@ -790,7 +804,7 @@
         "id": "camp_6f856b65981f0061",
         "name": "[Page Kuri] Seeding Group Cấp 3 & 2k9 — Ôn Thi THPT & ĐGNL (Ảnh Kuri)",
         "active": true,
-        "running": true,
+        "running": false,
         "actAs": [
           "61597865202103"
         ],
@@ -855,7 +869,7 @@
         "startAt": "2026-12-30T14:00:00+07:00"
       }
     ],
-    "leadsNew": 43,
+    "leadsNew": 53,
     "leadsSent": 2
   },
   "leadsCrm": {
