@@ -1,5 +1,5 @@
 {
-  "now": "2027-01-01 13:01 GMT+7",
+  "now": "2027-01-01 22:01 GMT+7",
   "office": {
     "online": true,
     "employees": [
@@ -790,7 +790,7 @@
         "id": "camp_60417ba6e15c9432",
         "name": "[Page Kuri] Seeding Group Tiểu Học — Tiếng Anh Trẻ Nhỏ (ICANKid 0đ + Ảnh Kuri)",
         "active": true,
-        "running": false,
+        "running": true,
         "actAs": [
           "61597865202103"
         ],
@@ -804,7 +804,7 @@
         "id": "camp_6f856b65981f0061",
         "name": "[Page Kuri] Seeding Group Cấp 3 & 2k9 — Ôn Thi THPT & ĐGNL (Ảnh Kuri)",
         "active": true,
-        "running": false,
+        "running": true,
         "actAs": [
           "61597865202103"
         ],
@@ -818,7 +818,7 @@
         "id": "camp_kuri_sv_ai_english",
         "name": "[Page Kuri] Seeding Group Sinh Viên & Mất Gốc Tiếng Anh / AI (FUNiX 1:1 + Ảnh Kuri)",
         "active": true,
-        "running": false,
+        "running": true,
         "actAs": [
           "61597865202103"
         ],
@@ -869,7 +869,7 @@
         "startAt": "2026-12-30T14:00:00+07:00"
       }
     ],
-    "leadsNew": 53,
+    "leadsNew": 61,
     "leadsSent": 2
   },
   "leadsCrm": {
@@ -1161,45 +1161,28 @@
     ]
   },
   "metrics": {
-    "date": "2026-12-31",
-    "collectedAt": "2026-12-31T22:00:33.571+07:00",
+    "date": "2027-01-01",
+    "collectedAt": "2027-01-01T22:00:36.545+07:00",
     "facebook_fanpage": {
       "followers": 0,
-      "posts_scanned": 1,
+      "posts_scanned": 0,
       "total_likes": 0,
-      "total_comments": 32,
+      "total_comments": 0,
       "total_shares": 0,
-      "posts": [
-        {
-          "title": "Chào mọi người, mình là Kuri ♡… Xem thêm",
-          "likes": 0,
-          "comments": 32,
-          "shares": 0,
-          "views": 32,
-          "url": "https://www.facebook.com/kurige21/"
-        }
-      ],
+      "posts": [],
       "error": null
     },
     "tiktok": {
-      "total_videos": 2,
-      "total_views": 3,
+      "total_videos": 1,
+      "total_views": 0,
       "total_likes": 0,
       "total_comments": 0,
       "videos": [
         {
           "title": "Chào mọi người, mình là Kuri ♡ Mình lập góc nhỏ này để đồng hành cùng ba mẹ có bé tiểu học",
-          "created": "31 tháng 12, 1:39 CH",
+          "created": "31 tháng 12 2026, 10:54 CH",
           "privacy": "Mọi người",
-          "views": 1,
-          "likes": 0,
-          "comments": 0
-        },
-        {
-          "title": "kuri-intro-tiktok-9x16",
-          "created": "30 tháng 12, 1:26 CH",
-          "privacy": "Mọi người",
-          "views": 2,
+          "views": 0,
           "likes": 0,
           "comments": 0
         }
